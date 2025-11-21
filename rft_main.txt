@@ -1,0 +1,1405 @@
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Contents
+1.	Introduction	1
+1.1.	Invitation to Tender	1
+1.2.	Key terms	1
+1.3.	Form of contract	3
+1.4.	Governing law	3
+2.	Obtaining RFT documentation	3
+2.1.	AusTender, the Australian Government Tender system	3
+3.	Lodging Tender Responses	4
+3.1.	Electronic lodgement	4
+3.2.	Preparing to lodge a Tender response	4
+3.3.	Scanned or imaged material, including Statutory Declarations	5
+3.4.	Lodgement process	5
+3.5.	Late lodgement policy	5
+4.	Additional information and variations to the RFT documentation	5
+4.1.	Requests for Additional Information	5
+4.2.	Amending the RFT	6
+4.3.	Termination, suspension or deferral of the RFT process	6
+4.4.	Errors & alterations	6
+5.	Information management	7
+5.1.	The department’s confidential information	7
+5.2.	Ownership of RFT documents	7
+5.3.	Tenderer’s confidential information	8
+5.4.	Use of Tender response documents	8
+6.	Policy and law	9
+6.1.	Ethical dealing	9
+6.2.	Conflicts of interest	10
+6.3.	Application of law and Commonwealth policy	10
+6.4.	Workplace Gender Equality Act 2012 (Cth)	12
+6.5.	Commonwealth Indigenous Procurement Policy	12
+6.6.	Australian Industry Participation	15
+6.7.	Payment Times Procurement Connected Policy	15
+6.8.	Sustainable Procurement	15
+6.9.	Child Safe Framework	15
+6.10.	Australian and International Standards	15
+7.	Matters concerning this RFT process and Tender responses	15
+7.1.	Covered procurement	15
+7.2.	Public Interest Certificate	16
+7.3.	Tender response requirements	16
+7.4.	Tenderers to inform themselves	16
+7.5.	Disclaimer	17
+7.6.	Offers and acceptance of offer	17
+7.7.	Complaints	18
+8.	General matters	18
+8.1.	Prices, units and language	18
+8.2.	Competitive Neutrality	19
+8.3.	Joint, Part and Alternative Tenders	19
+8.4.	Subcontracting	19
+8.5.	Cooperative procurements	20
+9.	Evaluation of Tenders	20
+9.1.	Evaluation process	20
+9.2.	Minimum Content and Format Requirements	20
+9.3.	Conditions for participation	21
+9.4.	Essential requirements	22
+9.5.	Clarification, short-listing and other information	22
+9.6.	Security, financial, probity and other checks	22
+9.7.	Negotiations with Tenderers	23
+10.	Other Matters	23
+10.1.	Public Statements	23
+10.2.	Additional Rights of the department	24
+10.3.	Coordinated Procurement	24
+10.4.	Publication of contract award	25
+10.5.	Debriefing	25
+Schedule 1	Background and Statement of Requirements	26
+A.	Overview	26
+B.	Services and Essential Requirements	29
+C.	Time Frame	37
+D.	Legislation and Commonwealth Policies	37
+Schedule 2	EVALUATION CRITERIA	38
+Schedule 3	Tender response forms	41
+Schedule 4	SCHEDULE 4: Draft Contract	64
+
+
+Request for Tender in relation to PISA 2029 National Project Manager. 
+Introduction
+Invitation to Tender
+The department invites Tender responses for the provision of National Project Manager (NPM) services for Australia’s participation in the Programme for International Student Assessment (PISA) 2029, in accordance with this Request for Tender (RFT).
+A summary of the department and the requirement for the Services is set out in Schedule 1 [Background and Statement of Requirement].  More detail is set out in the Draft Contract.  In case of any inconsistency, the description of the Services in the Draft Contract prevails. 
+Key terms  
+The following table sets out the details of some key terms used in this RFT:
+Form of contract
+The department proposes to enter into a contract with the successful Tenderer that is substantially in the form of the Draft Contract. Tenderers are advised to examine its terms and conditions when framing their Tender.
+Governing law
+This RFT is to be construed in accordance with, and any matter related to it is to be governed by, the law of the Australian Capital Territory. The courts of that Territory have non-exclusive jurisdiction to decide any matter related to this RFT. 
+Obtaining RFT documentation
+AusTender, the Australian Government Tender system
+Access to and use of AusTender is subject to terms and conditions. In participating in this RFT process, Tenderers must comply with those terms and conditions (see the AusTender Terms of Use (www.tenders.gov.au/?event=public.termsOfUse)) and any applicable instructions, processes, procedures and recommendations as advised on AusTender (www.tenders.gov.au/?event=public.home).
+All queries and requests for technical or operational support must be directed to:
+AusTender Help Desk
+Telephone:  1300 651 698
+Email:  tenders@finance.gov.au
+International: +61 2 6215 1558
+The AusTender Help Desk is available between 9am and 5pm ACT Local Time, Monday to Friday (excluding ACT and national public holidays).
+Lodging Tender Responses
+NOTE: Note that some terms and conditions for lodgement now only appear in the AusTender Terms of Use (www.tenders.gov.au/infolinks/termsofuse). Therefore, all terms and conditions in relation to electronic lodgement contained in the AusTender Terms of Use apply to this RFT and must be read in conjunction with clauses 3.1 to 3.4 of this RFT. 
+Electronic lodgement
+Tender responses must be lodged electronically via AusTender before the Closing Time and in accordance with the Tender response lodgement procedures set out in clauses 3.1 to 3.4 and on AusTender including the AusTender Terms of Use   (https://www.tenders.gov.au/infolinks/termsofuse). 
+It is the responsibility of the Tenderer to ensure it lodges its Tender responses to the correct designated AusTender Approach to Market ID (ATM ID). The department is not required to admit into evaluation any Tender responses lodged to an incorrect ATM ID (including those received by the department at an incorrect ATM ID) or received by other means (e.g. email, post, facsimile or by hand). 
+Preparing to lodge a Tender response
+Tender File Formats, Naming Conventions and Sizes
+The department will only accept Tender responses lodged in Microsoft Word, Microsoft Excel or PDF format.
+The Tender response file name/s should:
+be in English;
+incorporate the Tenderer’s legal entity name; and
+reflect the various parts of the bid they represent, where the Tender response comprises multiple files.
+Tender response files should not exceed a combined file size of 5 megabytes per upload.   
+Scanned or imaged material, including Statutory Declarations
+Scanned images of signed and/or initialled pages within the Tender response, including the Tenderer’s Declarations at Attachment 2 of Schedule 3 [Tender Response Forms], are permitted so long as the combined total file size does not exceed the 5 megabyte limit per upload as specified in clause 3.2.3.  
+The use of scanned or imaged material, where it expands the Tender response file size beyond the 5 megabyte limit per upload, is prohibited.  
+In the event that clarification of a lodged Tender response is required, Tenderers may be required to courier or security post the originals of the signature and/or initialled pages to the department addressed to the Contact Officer at the address specified in clause 1.2.1 within 5 business days following the Closing Time.
+Lodgement process
+If Tenderers have any problem in accessing the AusTender website or uploading a Tender response they must contact the AusTender Help Desk prior to Closing Time.
+Late lodgement policy
+Any Tender will be deemed to be late if it is not lodged in accordance with this RFT.
+Lodgement of Tenders by the Closing Time is entirely the Tenderer’s responsibility. Subject to clause 3.5.3, the department will not admit a late Response to evaluation.
+Responses which are not properly submitted before the Closing Time will not be accepted unless the delay in Response lodgement is as a consequence of mishandling by the department.
+
+Additional information and variations to the RFT documentation
+Requests for Additional Information
+Requests for further information in relation to this RFT must be directed in writing to the Contact Officer by the Deadline for Submission of Tenderers’ Questions. There will be no obligation on the department to respond to questions received after this time.
+Subject to clause 7.7 and 2.1.2, the only point of contact for all matters relating to this RFT and the RFT process is the Contact Officer. 
+The department will determine what response should be given to a Tenderer question to ensure that a Tenderer does not gain any unfair advantage (paragraph 10.8 of the Commonwealth Procurement Rules (CPRs)). The department may circulate Tenderer questions and the department’s response to these questions to all other Tenderers, without disclosing the source of the questions or revealing any confidential information of a Tenderer. Tenderers should identify in their question what, if any, information in the question the Tenderer considers is confidential (see clause 5.3).  Inappropriate identification of information as confidential will be considered by the department when determining what response will be given to a Tenderer’s question.
+The department may publish responses to questions or requests for clarification on AusTender without identifying the source of the question or clarification request. The department will not accept any responsibility if a Tenderer fails to become aware of any further information about this RFT which would have been apparent on AusTender.
+Amending the RFT 
+The department may amend this RFT or vary or suspend the RFT process at any time (including extending the Tender Closing Time). If the department does so prior to the Closing Time, it will issue a formal addendum to the RFT via AusTender notifying of any amendment, variation or suspension. 
+Tenderers should regularly check the AusTender website for any updates or addenda to this RFT.
+If the department amends any aspect of this RFT after the Tender Closing Time, it may seek amended Tender responses.
+Any amendment made to this RFT in accordance with clause 4.2.1 will take precedence over any other version of the RFT or amendment if there is any inconsistency.
+Termination, suspension or deferral of the RFT process
+The department may terminate, suspend or defer the RFT process at any time, or not proceed with any further procurement process, if it determines that no Tender responses submitted represents value for money or that it is not in the public interest to award the contract.
+If the department terminates, suspends or defers the RFT process, it is not liable for any costs or compensation for the preparation or lodgement of a Tender response.
+Errors & alterations
+If a Tenderer believes it has found a discrepancy, error, ambiguity, inconsistency or omission in this RFT or any other information given or made available by the department, the Tenderer should promptly notify the Contact Officer setting out the error in sufficient detail so that the department may take the corrective action, if any, it considers appropriate.
+Tenderers should ensure that any errors or alterations made to a Tender response are clearly identified and, where appropriate, initialled. Any alteration or erasure made to a Tender response that is not clearly identified may result in the Tender response being excluded from consideration.
+Tender responses in which prices are not clearly and legibly stated may be excluded from consideration.
+If the department considers that there are unintentional errors of form in a Tender response, it may request the Tenderer to correct or clarify the error, but will not permit any material alteration or addition to the Tender response. If the department gives a Tenderer an opportunity to correct an unintentional error of form, it will give the same opportunity to all Tenderers in the same position. 
+An unintentional error of form is an error the department is satisfied:
+represents incomplete information not consistent with the Tenderer's intentions and, if relevant, capabilities at the time the Tender was lodged; and
+does not materially affect the competitiveness of the Tender.
+If, after lodgement, a Tenderer becomes aware of any discrepancy, error or omission in its Tender response and wishes to lodge a correction or additional information, that material should be in writing and lodged in the same manner as the Tender response and prior to the Closing Time. 
+Subject to clause 4.4.4, if correcting information is submitted after the Closing Time, the department will treat that information on the same basis as if it were a late tender response.
+Information management
+The department’s confidential information
+Tenderers must not, and must ensure that their employees, agents or subcontractors do not, either directly or indirectly record, divulge or communicate to any person any confidential information concerning the affairs of the department, the Australian Government or a third party acquired or obtained in the course of preparing a Tender response, or any documents, data or information provided by the department and which the department indicates to Tenderers is confidential or which Tenderers know or ought reasonably to know is confidential. 
+The department may at any stage require that all written or electronically stored information (whether confidential or otherwise and without regard to the type of media on which such information was provided to Tenderers) provided to Tenderers (and all copies of such information made by Tenderers) be:
+returned to the department - in which case Tenderers will be required to promptly return all such information to the address identified by the department; or
+destroyed by Tenderers - in which case Tenderers will be required to promptly destroy all such information and provide the department with written certification that the information has been destroyed.
+The department may exclude from further consideration any Tender response lodged by a Tenderer who has engaged in any behaviour contrary to clause 5.1.
+Ownership of RFT documents 
+All documents comprising this RFT remain the property of the department. Each Tenderer is permitted to use them for the purpose only of compiling a Tender response and, where relevant, negotiating the terms of a contract with the department.
+All copyright and other intellectual property rights contained in this RFT are and remain vested in the department and any third party who has given the department permission to incorporate them into this RFT.
+Tenderer’s confidential information 
+Subject to clauses 5.3.2, 5.3.3 and 5.4.3, the department will treat Tender responses as confidential during the RFT process and may use any material contained in a Tender response or otherwise provided by the Tenderer, for the purposes of the RFT process and the preparation, administration and management of any resultant contract.
+The department will not be taken to have breached any obligation to keep Tender responses confidential to the extent that information contained in a response:
+is disclosed by the department in order to administer and conduct this RFT process or to prepare, administer and manage any resultant contract;
+is disclosed by the department to enable effective management, monitoring or auditing of this RFT process and any resultant contract;
+is disclosed by the department to the responsible Minister;
+is disclosed by the department in response to a request by a House or a Committee of the Parliament of the Commonwealth of Australia, the Parliament of a relevant State or Territory, the Australian National Audit Office, or the Commonwealth Ombudsman;
+is disclosed by the department for AusTender reporting or annual departmental reporting purposes;
+is shared by the department within the department, or with another Commonwealth department or agency, where this serves the Commonwealth’s legitimate interests; 
+is authorised or required by law to be disclosed; or
+is in the public domain otherwise than due to a breach of the relevant obligation of confidentiality.
+The department will only treat information contained in, or obtained or generated in performing, any contract entered into with a successful Tenderer as confidential in accordance with the terms of the contract. For the avoidance of doubt, this means that clause 5.3.1 does not extend to such information.
+In considering whether to agree to treat information as confidential under any resultant contract, the department will have regard to the matters covered by guidance found in the Australian Government Procurement Policy website: https://www.finance.gov.au/government/procurement/buying-australian-government/confidentiality-throughout-procurement-cycle
+ (including but not limited to the ‘confidentiality test’ contained in that guidance).
+Tenderers should include in Attachment 8: Statement of Compliance with Draft Contract in Schedule 3 [Tender Response Forms] any request for information that will form part of any resultant contract to be treated as confidential.
+Use of Tender response documents
+All Tender responses become the property of the department upon submission.
+Notwithstanding clause 5.4.1 and without prejudice to anything agreed in any subsequent contract, ownership of intellectual property in the information contained in a Tender response remains unchanged.
+However, the department may use any material contained in a Tender response, or otherwise provided by the Tenderer, for the purposes of the RFT process and the preparation, administration and management of any resultant contract.
+The department may disclose all or part of the Tender documents to a third party for the purposes set out at 5.4.3. The department may obtain appropriate confidentiality undertakings from the third party prior to disclosure. 
+Policy and law
+Ethical dealing
+The Australian Government’s policy is to engage in the highest standards of ethical behaviour and fair dealing throughout the RFT process. The Australian Government requires the same standards from those with whom it deals. 
+Tender responses must be compiled without improper assistance of:
+any current officers, employees, contractors or agents of the department and without the use of information improperly obtained or in breach of an obligation of confidentiality; and
+any officers, employees, contractors or agents of the department within twelve (12) months prior to the RFT release date.
+Tenderers must not:
+engage in misleading or deceptive conduct, or make false or misleading claims or statements, in relation to their Tender response or the RFT process;
+engage in any collusive Tendering, anti-competitive conduct, or any other unlawful or unethical conduct with any other Tenderer, or any other person in connection with the preparation of their Tender response or the RFT process; 
+attempt to solicit information from or influence improperly any current or former officer, employee, contractor or agent of the department or violate any applicable laws or Australian Government policies regarding the offering of inducements in connection with the RFT process; 
+provide any inappropriate gifts or hospitality to any current or former officer, employee, contractor or agent of the department or any other person in connection with the preparation of their Tender response or the RFT process;
+engage in, procure or engage others to engage in, any activity that would result in a breach of the Lobbying Code of Conduct; or
+otherwise act in an unethical or improper manner or contrary to any law.
+The department may exclude from consideration any Tender responses lodged by a Tenderer that, in the department’s reasonable opinion, has engaged in any behaviour contrary to clause 6.1. In addition, the department may refer the matter to relevant Commonwealth, State or Territory authorities. This right is in addition to any other remedies the department may have under law or in any contract with a successful Tenderer.
+Conflicts of interest
+Tenderers should represent and declare in Attachment 2: Tenderer’s Declaration in Schedule 3 [Tender Response Forms] whether, at the time of lodging their Tender response, an actual, potential or perceived conflict of interest concerning itself or a related entity exists, or might arise during the term of the contract or in relation to the Tender response.  
+An actual, potential or perceived conflict of interest means any matter, circumstance, interest, or activity affecting the Tenderer (including the officers, employees, agents and subcontractors of the Tenderer) which may or may appear to impair the ability of the Tenderer to perform the contract diligently and independently.
+A conflict of interest may exist, for example, if:
+Tenderers (including any of their officers, employees, agents and subcontractors) have a relationship (whether professional, commercial or personal) with the department’s personnel involved in the evaluation of Tenders; 
+Tenderers (including any of their officers, employees, agents and subcontractors) have contacted any departmental personnel involved in this RFT process for the purpose of making that departmental personnel an offer of employment; or
+Tenderers (including any of their officers, employees, agents and subcontractors) have a relationship with, and obligations to, an organisation which would affect the performance of the contract or would bring disrepute to or embarrass the department.
+If at any time prior to entering into the contract, an actual, potential or perceived conflict of interest concerning itself or a related entity arises or may arise for any Tenderer, that Tenderer should immediately notify the Contact Officer.
+If an actual, potential or perceived conflict of interest arises, the department may:
+exclude the Tender response from further consideration;
+enter into discussions to seek to resolve the conflict of interest; or
+take any other action it considers appropriate.
+During the life of the contract, and if required by the department, the successful Tenderer may need to organise the completion of conflict of interest declarations (using the department’s template) by its Specified Personnel. See the draft contract for further details.
+Application of law and Commonwealth policy
+Tenderers should familiarise themselves with all relevant Commonwealth legislation and policies relating to the RFT process and the provision of the Services including:
+the Public Governance, Performance and Accountability Act 2013;
+the Criminal Code Act 1995 (Cth);
+the Crimes Act 1914 (Cth);
+the Fair Work Act 2009 (Cth); 
+the Work Health and Safety Act 2011 (Cth);  
+the Government Procurement (Judicial Review) Act 2018 (Cth);
+the Modern Slavery Act 2018 (Cth); 
+the Ombudsman Act 1976 (Cth);
+the Privacy Act 1988 (Cth);
+the Workplace Gender Equality Act 2021 (Cth);
+the Charter of United Nations Act 1945 (Cth); 
+the Charter of United Nations (Dealing with Assets) Regulations 2008 (Cth);
+ the Payment Times Reporting Act 2020 (Cth);
+the National Anti-Corruption Commission Act 2022 (Cth);
+the Australian Industry Participation Policy;
+the Commonwealth Fraud Control Framework;
+the Shadow Economy Procurement Connected Policy;
+the Commonwealth Procurement Rules;  
+the Indigenous Procurement Policy;
+the Commonwealth Child Safe Framework;
+the Protective Security Policy Framework; 
+the Commonwealth Supplier Code of Conduct
+other regulatory frameworks applicable to the Services, including but not limited to relating to labour regulation, workplace health and safety, and environmental impacts; and
+any other legislation or Commonwealth policies identified in Schedule 1 [Background and Statement of Requirements].
+The department requires the successful Tenderers and its personnel to conduct themselves in accordance with:
+the Values and Code of Conduct of the Australian Public Service set out in the Public Service Act 1999; (https://www.legislation.gov.au/Details/C2019C00057
+ and https://www.apsc.gov.au/code-conduct)
+the Australian Government Protective Security Framework (www.protectivesecurity.gov.au); and
+the department’s security instructions as notified to the Tenderer from time to time.
+Successful Tenderers will constitute ‘contracted service providers’ for the purposes of the National Anti-Corruption Commission Act 2022 (Cth) as a result of providing Services under the resulting contract.  
+Workplace Gender Equality Act 2012 (Cth)
+Commonwealth policy prevents the Commonwealth from entering into contracts with suppliers who are non-compliant under the Workplace Gender Equality Act 2012 (Cth) (the WGE Act). The Draft Contract requires that, in performing any contract, a successful Tenderer must: 
+comply with its obligations, if any, under the WGE Act; and
+if the term of the contract exceeds 18 months, provide a current letter of compliance within 18 months from the contract commencement date and following this, annually to the department. 
+Tenderers should note that if during the term of the contract the successful Tenderer becomes non-compliant with the WGE Act, the successful Tenderer must notify the department. For further information about coverage of the WGE Act, contact WGEA on (02) 9432 7000. 
+Tenderers must indicate as part of the tenderer’s response at Schedule 3, Attachment 2 – Tenderer’s Declaration, whether or not the organisation is a ‘relevant employer’ under the WGE Act and, if applicable, provide a current letter of compliance as part of their Tender response, or prior to entering into the contract. 
+Commonwealth Indigenous Procurement Policy
+NOTE TO TENDERERS: Please refer to clauses 6.5.1 to 6.5.4 (and associated tender response documents) only if your proposal is under $7.5 million. 
+Please refer to all clauses in this section (and associated tender response documents) if your proposal is above $7.5 million.
+Tenderers should note that the Commonwealth Indigenous Procurement Policy applies to this procurement. More information on the Indigenous Procurement Policy can be found at https://www.niaa.gov.au/indigenous-affairs/economic-development/indigenous-procurement-policy-ipp. 
+In particular, Tenderers should note the purpose of the Indigenous Procurement Policy is to stimulate Indigenous entrepreneurship and business development, providing Indigenous Australians with more opportunities to participate in the economy (see Indigenous Procurement Policy for further information). 
+In its Tender, each Tenderer is requested to detail how it will increase its: 
+purchasing from Indigenous enterprises (being an organisation that is 50 per cent or more Indigenous owned that is operating a business); and 
+employment of Indigenous Australians, 
+in the delivery of any resultant Contract. 
+Purchases from an Indigenous enterprise may include engagement of an Indigenous enterprise as a subcontractor, and / or use of Indigenous suppliers in the Tenderer's supply chain.
+Definitions
+In this RFT: 
+High Value Contract means a contract subject to the Mandatory Minimum Indigenous Participation Requirements (MMR), which apply where:
+(i)	the Services will be wholly delivered in Australia;
+(ii)	the value of the Services is $7.5 million (GST inclusive) or more; 
+(iii)	more than half the value of the contract is being spent in one or more of the following industry sectors:
+building, construction and maintenance services;
+transportation, storage and mail services;
+education and training services;
+industrial cleaning services;
+farming and fishing and forestry and wildlife contracting services;
+editorial and design and graphic and fine art services;
+travel and food and lodging and entertainment services;
+politics and civic affairs services;
+financial instruments, products, contracts and agreements;
+mining and oil and gas services;
+industrial production and manufacturing services;
+environmental services;
+management and business professionals and administrative services (sub-category exemptions apply);
+engineering and research and technology based services;
+financial and insurance services (sub-category exemptions apply);
+healthcare services;
+personal and domestic services;
+national defence and public order and security and safety services (sub-category  exemptions apply); and
+organisations and clubs; and 
+(iv) the value of the contract is not being spent in one of the following  specific sub-category industry sectors:  
+Lease and rental of property or building;
+Land leases;
+Residential rental;
+Insurance and retirement services;
+Retirement fund;
+Military services and national defence; and
+Military science and research.
+
+Indigenous enterprise means an organisation that is 50 per cent or more Indigenous owned that is operating a business. 
+
+Indigenous Participation Plan means a plan detailing how the Tenderer will meet the Mandatory Minimum Indigenous Participation Requirements (MMR), for the Indigenous Procurement Policy (see Attachment 9 in Schedule 3). 
+
+Indigenous Procurement Policy means the policy of that name, as amended from time to time, available on the Indigenous Procurement Website. 
+
+Indigenous Procurement Website means the website at https://www.niaa.gov.au/indigenous-affairs/economic-development/indigenous-procurement-policy-ipp.
+
+Mandatory Minimum Indigenous Participation Requirements means the requirements set out in section 4.4 of the Indigenous Procurement Policy (and set out in Attachment 9 in Schedule 3 of this RFT).
+
+Remote Area means the areas identified in the map on the Indigenous Procurement Website, as updated from time to time.
+
+Indigenous Procurement Policy
+It is Commonwealth policy to stimulate Indigenous entrepreneurship and business development, providing Indigenous Australians with more opportunities to participate in the economy (see Indigenous Procurement Policy for further information). 
+The Mandatory Minimum Indigenous Participation Requirements (MMR) for Indigenous participation will apply to this procurement process and any resultant contract. 
+In its response to Attachment 9 of Schedule 3 [Tender Forms], each Tenderer is requested to:
+	provide details on whether it is an Indigenous business, has Indigenous employees, or is proposing Indigenous subcontractors to deliver the Services; 
+provide details of its past performance or commitment to increasing Indigenous participation; and
+propose a strategy to meet the requirements of the Indigenous Procurement Policy. 
+A successful Tenderer's Indigenous Participation Plan will be attached to any resultant contract, and the successful Tenderer will be required to comply with and report against the Indigenous Participation Plan for the duration of the resultant contract.
+Remote Area Contracts
+If a component of any resultant contract will be delivered in a Remote Area, this creates an opportunity for that resultant contract to deliver significant Indigenous employment or Indigenous supplier use outcomes in that Remote Area. 
+In its Indigenous Participation Plan, the Tenderer should detail how it will ensure that its provision of the Goods and/or Services will deliver a significant Indigenous employment or supplier use outcomes in the Remote Area.
+NOTE TO TENDERERS: Refer to the Indigenous Procurement Policy and the IPP Guide for Suppliers for examples of options available to ensure any resultant contract will deliver significant Indigenous employment or supplier use outcomes in the Remote Area.
+Australian Industry Participation 
+Not Applicable
+Payment Times Procurement Connected Policy
+Not Applicable 
+Sustainable Procurement
+Not Applicable
+Child Safe Framework 
+If the resultant contract funds services that are provided directly to children, or funds activities that involve contact with children that is a usual part of and more than incidental to the funded activity, the Draft Contract at Schedule 4 requires that a successful Tenderer must comply with the Commonwealth’s Child Safe Framework. 
+Tenderers must indicate in the Tenderer’s response at Attachment 10 of Schedule 3 [Tender Response Forms], how the Tenderer will comply with the Commonwealth’s Child Safe Framework. 
+Australian and International Standards
+Tenderers:
+(a) must ensure that it has capacity to comply with all Australian standards (or in its absence an international standard) applicable to the Services, including any standards specified in clause 6.10.2; and 
+(b) if selected as the successful Tenderer, should note that they may be required to enable the department, or an independent assessor, to conduct periodic audits to confirm compliance with all relevant Australian standards (or in its absence an international standard). 
+For the purposes of clause 6.10.1, the specified standards are:
+Australian Standard AS-EN 301 549 – Accessibility requirements suitable for public procurement of ICT products and services.
+You can also search for applicable Australian Standards here: https://store.standards.org.au/
+Matters concerning this RFT process and Tender responses
+Covered procurement
+This RFT process is not a covered procurement for the purposes of the CPRs and the Government Procurement (Judicial Review) Act 2018 (Cth). 
+Public Interest Certificate
+Information on any public interest certificate that may be issued under the Government Procurement (Judicial Review) Act 2018 in relation to this RFT process will be available on the department’s website (http://www.education.gov.au).
+Tender response requirements
+Tenderers should complete all parts of Schedule 3 (Tender Response Forms), as well as each of the evaluation criteria specified in Schedule 2 [Evaluation Criteria], in their Tender response. The Tenderer’s response to this RFT will form the basis of the evaluation.
+Tenderers to inform themselves
+Information in or regarding this RFT concerning current or past requirements, volumes, location, environment or other relevant matters has been prepared from information available to the department and may not have been independently verified.  Such information may be based on projections from available historical information which may not be accurate and may assume trends or events or other matters that may not be valid or eventuate as and when expected or at all. In addition, the department does not guarantee that this information will remain true at any future point in time.
+The department has no liability to any Tenderer should any information or material provided in respect to this RFT be inaccurate or incomplete or if actual volumes, locations, environments or other relevant matters vary from the department’s current expectations.
+Tenderers are responsible for ensuring that they have:
+examined this RFT, any documents referenced in this RFT and any other information made available by the department to Tenderers for the purpose of Tendering;
+examined all further information which is obtainable by the making of reasonable inquiries relevant to the risks, contingencies, and other circumstances having an effect on their Tender response; 
+satisfied themselves as to the correctness and sufficiency of their Tender responses including pricing information; 
+made their own independent assessments of actual workload requirements under any resultant contract and all prices will be presumed by the department to have been based upon Tenderers’ own independent assessments;
+satisfied themselves as to the terms and conditions of the Draft Contract and its ability to comply with the Draft Contract, subject to its response to Attachment 8: Statement of Compliance with Draft Contract in Schedule 3 [Tender Response Forms]; and
+examined AusTender (www.tenders.gov.au/) including the AusTender Terms of Use (www.tenders.gov.au/infolinks/termsofuse).  
+In preparing their Tender responses, Tenderers should not rely on:
+any representation, letter, document or arrangement, whether oral or in writing, or other conduct as adding to or amending this RFT other than amendments in accordance with clause 4.2.1; or
+any warranty or representation made by or on behalf of the Australian Government, except as are expressly provided for in this RFT.
+Disclaimer
+This RFT is an invitation to treat and is not to be taken to be or relied upon as an offer capable of acceptance by any person or as creating any form of contractual (including a process contract), quasi contractual, restitutionary or promissory estoppel rights, or rights based on similar legal or equitable grounds, whether implied or otherwise.
+Clause 7.5.1 does not apply to:
+the Tenderer’s Declaration (Attachment 2 of Schedule 3) executed by a Tenderer; or
+any other deed or contractual arrangement entered into by the Tenderer, as required by the department from time to time.
+Neither the department, nor its officers, employees, agents or advisers will be liable to any Tenderer or any other person on the basis of any contract or other understanding (including any form of contractual, quasi contractual, restitutionary or promissory estoppel rights or rights based on similar legal or equitable grounds) whatsoever, or in negligence, as a consequence of any matter relating or incidental to this RFT or a Tenderer’s participation in this RFT process, including instances where:
+a Tenderer is not engaged to undertake the provision of the department’s requirements;
+a Tenderer is not invited to participate in any subsequent process as part of or following completion of this RFT process;
+the department varies the RFT process;
+the department elects to enter into a contract for all or any of the Services with any party, whether or not that party was a Tenderer in this RFT process;
+the department decides to terminate the RFT process or not to contract for all or any of the requirements; or
+the department exercises or fails to exercise any of its other rights under or in relation to this RFT.
+Participation in any stage of this RFT or in relation to any matter concerning this RFT will be at each Tenderer’s sole risk, cost and expense. The department will not be responsible in any circumstance for any costs or expenses incurred by any Tenderer arising from a Tenderer’s participation in the RFT process.
+Offers and acceptance of offer
+Lodging a Tender response will constitute an offer by the Tenderer to provide the Services on the terms and conditions set out in the Draft Contract, subject to any exceptions noted in its response to Attachment 8: Statement of Compliance with Draft Contract in Schedule 3 [Tender Response Forms] for a period of not less than the Offer Period. 
+A Tender response is not taken to have been accepted until a formal contract has been executed by the Tenderer and the Australian Government. Notice by the department to any Tenderer that it is, or is not, a preferred or successful Tenderer does not constitute an acceptance or rejection of any Tender response.
+Complaints
+Government Procurement (Judicial Review) Act 2018 (Cth) complaints should be completed by following the Complaints process outlined on the http://www.education.gov.au website. 
+Departmental personnel who manage complaints received under the Government Procurement (Judicial Review) Act 2018 (Cth), will record the complaint and initiate an investigation to determine if the complaint is subject to the GPJR Act.
+The department will acknowledge receipt of the complaint and contact the relevant Tenderer with a view to resolving the complaint as soon as practicable.
+Tenderers should note that where a complaint is received under the GPJR Act, unless a public interest certificate has been issued, the procurement must be suspended while the complaint is being resolved. The Department will notify Tenderers in the event:
+the procurement is suspended; 
+a public interest certificate is issued to allow the procurement process to continue whilst the GPJR complaint is being investigated.
+the procurement is continuing, and if so whether the complaint has been resolved, withdrawn, or there has been a court finding, whether there is a revised Closing Time and, if appropriate, any impacts on the procurement; and /or
+the procurement is discontinued. 
+Complaints will not prejudice a Tenderer’s participation in any of the Department’s future procurement processes.
+
+General matters
+Prices, units and language
+The Tender response must be written in English.
+All measurements must be expressed in Australian legal units of measurement.  
+Tendered prices should be inclusive of:
+GST (as defined in clause 195-1 of the A New Tax System (Goods and Services Tax) Act 1999); and
+all costs, expenses, duties and taxes associated with doing all things necessary for the due and proper completion of the proposed contract.
+Australian Government policy requires Australian Government agencies to effect payment to its suppliers via electronic funds transfer direct to suppliers’ bank accounts, unless exceptional circumstances exist where a supplier has limited access to banking facilities in remote areas. 
+Competitive Neutrality
+Tenderers from the public sector should note that competitive neutrality requires that Government businesses should not enjoy net competitive advantages over their private sector competitors by virtue of public sector ownership.
+Tenderers from the public sector should demonstrate in their pricing that competitive neutrality requirements have been met, including:
+payment of relevant taxes and charges;
+rates of return; and
+cost of funds.
+Joint, Part and Alternative Tenders
+The department will not consider a Tender from a Tenderer that does not exist as a legal entity at the Closing Time.
+The department will not consider Tender responses for only part of the Services, or alternative Tenders that do not fully conform with the Services. 
+The department will not consider joint Tenders.  
+The department will accept Tenders from consortia provided the Tender is submitted by a single legal entity as the lead member of the consortium. A reference to Tenderer in this RFT is a reference to each member of the consortium.
+If a Tenderer submits a consortium Tender, the consortium Tender:
+will be evaluated on the basis of the entities identified in the Tender;
+must include in the Tender, the information sought in the RFT for each member of the consortium;
+must describe in detail the relationship between each member of the consortium and the structure of the proposed management of the consortium, including nominating a single point of contact for all communications in relation to this RFT;
+must nominate a single legal entity (being one of the consortium members) which will, if successful, enter into a contract with the Department at the end of the RFT. This legal entity will be solely responsible for the performance of all obligations contained in any resulting contract irrespective of any consortium arrangement; and
+include other such information that the department requires to undertake a risk assessment of the proposed consortium Tender.
+The department may require written assurances from each member of the consortium to confirm its ability and willingness to perform the Services in the manner outlined in the Tender at any stage prior to the award of a contract. 
+Subcontracting
+Tenderers should provide the details of any subcontractor that they propose to use in providing the Services.
+Tenderers acknowledge that the successful Tenderer will be responsible for:
+including all relevant provisions from their contract with the Australian Government, in any subcontract;
+ the actions of any subcontractor; 
+the delivery of the requirements as set out in Schedule 2 [Background and Statement of Requirements]; and
+obtaining the subcontractor’s agreement to the disclosure of its information in accordance with clause 5.3.
+The department may be required to report the details of any subcontractors engaged by the Tenderer. Tenderers should agree, in the Tenderer’s Declaration at Attachment 2: Tenderer’s Declaration of Schedule 3 [Tender Response Forms], to the public disclosure of the name and details of any subcontracts and subcontractors engaged in providing the Services.
+Cooperative procurements
+Not Applicable
+Evaluation of Tenders
+Evaluation process
+Following the Closing Time, Tender responses will be evaluated in the manner described in this clause 9.
+Tender responses will be evaluated to identify the Tender response that represents best value for money on the basis of the evaluation criteria set out in Schedule 2 [Evaluation Criteria]. As outlined in the Commonwealth Procurement Rules, achieving value for money is the core principle underpinning Australian Government procurement. For this RFT process, the department’s assessment of value for money will include:
+the assessment of Tender responses to the evaluation criteria(s);
+diversity of Tenderers to encourage competition and innovation in the delivery of the Services;
+broadness of coverage to maximise access for individuals, clients and stakeholders;
+considering the benefit of the Tenderer’s response to the Australian economy; and
+considering the risk to the Commonwealth and obtaining the highest possible quality in service delivery.
+Subject to clauses 9.2 to 9.4, Tender responses will be evaluated against the evaluation criteria specified in the table contained in Schedule 2 [Evaluation Criteria].  The department may:
+use material tendered in response to one evaluation criteria in the evaluation of other criteria; and
+consider additional information not provided by a Tenderer in relation to any evaluation criteria.
+If any additional or modified criteria are intended to be applied in evaluating Tender responses, the department will notify Tenderers who will be given an opportunity to respond.
+The department may at any time exclude a Tender response from consideration if it considers that the Tender response is incomplete, clearly not competitive, or fails to comply with any provision of this RFT.  However, the department may consider such Tender responses and seek clarification in accordance with clause 9.5.  
+The department is not bound to accept the lowest priced Tender response.
+Minimum Content and Format Requirements 
+Tender responses must satisfy the minimum content and format requirements. This is a mandatory requirement of the RFT.   
+Subject to clause 4.4.4, the department will exclude a Tender response from further consideration if the department considers that the Tender response does not comply with the following requirements:
+The Tenderer must include an Indigenous Participation Plan in its Tender if the proposal is above $7.5 million (see clauses 6.5);
+NOTE TO TENDERERS: If the minimum content and format requirements set out in clause 9.2.2(a) require Tenderers to submit an Indigenous Participation Plan, refer to Attachment 9 in Schedule 3 (Indigenous Participation) for further information. It is the Tenderers’ sole responsibility to ensure that they allow sufficient time to meet this minimum content and format requirement as (subject to clause 1.8 of the AusTender Terms of Use  (www.tenders.gov.au/infolinks/termsofuse), late Tenders will not be accepted.
+Tender responses are written in English (see clause 8.1.1); 
+measurements are expressed in Australian legal units of measurement (see clause 8.1.2);
+the Tender response includes a fully completed and signed Tenderer’s Declaration substantially in the form of Attachment 2: Tenderer’s Declaration of Schedule 3 [Tender Response Forms]; 
+a Valid and Satisfactory Statement of Tax Record for the Tenderer; or a receipt demonstrating that a Statement of Tax Record has been requested from the Australian Taxation Office for the Tenderer and the Tenderer then provides a Valid and Satisfactory Statement of Tax Record within 4 business days from the Closing Time.
+Conditions for participation 
+Tenderers must satisfy the conditions for participation. This is a mandatory requirement of the RFT.
+Subject to clause 4.4.4, the department will exclude a Tender response from further consideration if the department considers that the Tenderer does not meet the following conditions for participation:
+the Tenderer exists as a legal entity at Closing Time;
+the Tenderer holds either:
+(i) a Valid and Satisfactory Statement of Tax Record by the Closing Time; or
+(ii) a receipt demonstrating that a Statement of Tax Record has been requested from the Australian Taxation Office by the Closing Time and holds a Valid and Satisfactory Statement of Tax Record no later than 4 Business Days after the Closing Time.
+(c) the Tenderer holds a Valid and Satisfactory Statement of Tax Record for any first-tier subcontractor that it proposes, as part of its response, to engage to deliver goods or services with an estimated value of over $4 million (GST inclusive).
+NOTE TO TENDERERS: Tenderers should apply for a Statement of Tax Record and should ensure that their subcontractors apply for a Statement of Tax Record within sufficient time to meet conditions for participation (b) and (c).
+Essential requirements  
+Not Applicable
+Clarification, short-listing and other information
+The department may:
+use any relevant information obtained in relation to a Tender response (provided in the Tender response itself, otherwise through this RFT or by independent inquiry) in the evaluation of Tender responses;
+seek clarification or additional information from any Tenderer for the purposes of Tender evaluation; 
+shortlist one or more Tenderers and seek further information from them; 
+seek presentations from, or interview, Tenderers as part of its evaluation. Tenderers will be notified of any requirements for presentations or interviews prior to them being conducted. At a presentation or interview, the department may ask questions relevant to the evaluation criteria, any issue arising out of the Tenderer’s Tender response, referees’ report, site visits or in relation to any issues arising at the presentation or interview; 
+if in the department’s opinion, a Tenderer has not provided sufficient information in accordance with this RFT to allow the department to determine whether the tendered price constitutes value for money for the department, conduct a cost investigation of tendered prices;
+conduct referee checks; 
+make independent enquiries about any matters that may be relevant to the evaluation of a Tender response; or
+exclude a tender at any point during the evaluation process where it is determined that a Minimum Content and Format Requirement (clause 9.2), a Condition for Participation (clause 9.3) or an Essential Requirement (clause 9.4) is not met.
+Tenderers should nominate in their Tender response a person for the purpose of responding to any clarification requests which may arise during Tender evaluation or receiving other notices during the RFT process. Tenderers should include the name, address and contact details of that person in the form at Attachment 1: Tenderer’s Details in Schedule 3 [Tender Response Forms]. The person nominated by the Tenderer should be authorised to represent and bind the Tenderer in relation to this RFT.
+Security, financial, probity and other checks
+The department may conduct, or engage a third party to conduct, any such security, probity or financial investigations and procedures as it may determine are necessary in relation to Tenderers, their employees, officers, partners, associates, subcontractors or related entities and their officers, employees and subcontractors. 
+On request by the department, Tenderers should promptly provide the department with such information or documentation that it requires in order to undertake such investigations. The department may exclude a Tender response from further consideration if the Tenderer does not promptly provide all reasonable assistance to the department in this regard, or based on the outcomes of the investigations or procedures.
+The Tender evaluation will involve:
+Consideration of any unethical behaviour and/or deficiencies in performance under prior contracts (including failure of the Tenderer to abide by substantive requirements such as confidentiality and conflict of interest provisions);
+The Tender evaluation may involve:
+(a)   visits to some or all Tenderers' sites; 
+demonstrations and/or testing of equipment or systems that are proposed as, or proposed to be used in connection with the Services; 
+discussions with, and/or visits to, customers or subcontractors of some or all Tenderers, whether or not the customers are provided as referees by the relevant Tenderer; and the department making independent enquiries about any matters that may be relevant to the evaluation of a Tender response.
+Negotiations with Tenderers
+Following the Closing Time, the department may:
+(a) enter into negotiations or discussions with one or more Tenderers (including, without limitation, in relation to fees, terms and conditions of the Draft Contract or any other matter); and/or
+(b) discontinue negotiations or discussions with a Tenderer, whether or not the Tenderer has been notified that it is the preferred Tenderer.
+Without limiting clause 9.7.1, during negotiations the department may engage in detailed discussions with the goal of maximising the benefits to the department, as measured against the evaluation criteria.
+Other Matters
+Public Statements
+Except with the prior written approval of the department, Tenderers should not make a statement, issue any document or material or provide any other information for publication in any media, concerning Tender evaluation, the acceptance of any Tender response, commencement of negotiations, creation of a shortlist, or notification that a Tenderer is the preferred Tenderer.
+The department may exclude a Tender response from further consideration if the Tenderer does not comply with the requirement in clause 10.1.1.
+For the avoidance of doubt, participation in the RFT process does not limit a Tenderer’s right to enter into public debate or criticism of the Australian Government, its agencies or personnel.
+Additional Rights of the department
+Without limiting other rights contained in this RFT or limiting its rights at law or otherwise, the department may do any or all of the following at any time:
+seek amended Tender responses or call for new Tenders;
+vary the timing referred to in this RFT; 
+publish any clarification about this RFT via an addendum on AusTender on a non-attributable basis and without disclosing any confidential information of a Tenderer;
+allow or not allow another legal entity to take over a Tender in substitution for the original Tenderer where an event occurs that has the effect of substantially altering the composition or control of the Tenderer or the business of the Tenderer; 
+provide additional information to Tenderers;
+add to, alter, delete or exclude the Services to be supplied; and
+Where negotiations to limit a Tenderer’s liability occur after the nomination of a preferred Tenderer, any additional direct or indirect costs borne by the department arising out of this limitation of liability may be reflected by the department in a commensurate adjustment to the terms of the resultant Contract.
+Without limiting its other rights under this RFT or at law, if the department concludes that a preferred Tenderer has retracted, or attempts to retract, information, representations, agreements or understandings under which material, technical, commercial, financial, corporate, relationship management, legal, contractual or other issues were resolved or understood by the department to be resolved, in whole or in part, during negotiations, the department may disqualify or set aside the preferred Tenderer’s responses and/or exercise any other rights given by this RFT.
+The establishment of a time or date in this RFT does not create an obligation on the part of the department to take any action or create any right in any Tenderer that any action may be taken on the time or date established.
+Coordinated Procurement  
+Without limiting the department’s other rights under this RFT or at law, Tenderers should note that it is Australian Government policy to develop coordinated procurement contracting arrangements for the acquisition of certain goods and services by the Australian Government.
+It is possible that some or all of the department’s requirements may become subject to a coordinated procurement contracting arrangement:
+before the Closing Time;
+after the Closing Time but before a contract is signed with the successful Tenderer(s); or
+during the period of any contract entered into as a result of this RFT.
+If clause 10.3.2(a) applies, the department may discontinue this RFT process. If clause 10.3.2(b) applies, the department may discontinue the RFT process and elect not to enter any contract as a result of this RFT. If clause 10.3.2(c) applies, the department may exercise its rights under the contract to terminate the agreement for convenience without compensation for loss of potential profits.
+Publication of contract award
+The department is required to list the contracts with a consideration of $100,000 or more (including GST) that it entered into during the previous 12 months, or that have not been fully performed, on the department’s website. Further information regarding these requirements are specified in Resource Management Guide No. 403, Meeting the Senate Order for Entity Contracts (February  2017). This document is available at https://www.finance.gov.au/publications/resource-management-guides/meeting-senate-order-entity-contracts-rmg-403
+The department is also required to publish details of agreements it enters into with an estimated liability of $10,000 or more (including GST) on AusTender within 42 days of entering into the contract. Further information about this requirement is specified in Resource Management Guide No. 423, Procurement Publishing and Reporting Obligations (May 2020). This document is available at https://www.finance.gov.au/publications/resource-management-guides/procurement-publishing-reporting-obligations-rmg-423)obligations
+Debriefing
+Tenderers may request a Tender debriefing following the announcement of the RFT process outcomes. Tenderers requiring a debriefing should contact the Contact Officer. The department will determine whether a verbal or written debrief will be provided.
+Tenderers will be debriefed against the evaluation criteria set out in this RFT. A Tenderer will not be provided with information concerning other Tenders, except for publicly available information such as the name of the successful Tenderer and the total price of the winning Tender. No comparisons with other Tenders will be made in any debriefing.
+Background and Statement of Requirements
+Overview
+Structure of the department
+The department is the lead government agency providing national leadership in education policy.
+The department works in collaboration with the States and Territories and has offices and agencies throughout Australia and overseas allowing an active, national and client-focused approach to how we work with you. 
+The department is committed to providing easy and informative access to our services and support programs and working directly with our clients and stakeholders to ensure expectations are met.
+Participation in the Programme for International Student Assessment (PISA) is mandatory and part of Australia’s National Assessment Program as agreed to by all Education Ministers. PISA is one of several national and international student assessments under the department’s delivery strategy for providing support for a range of curriculum, assessment, teaching and wellbeing programs. PISA assesses how well students can apply what they learn in schools to real-life situations and is important to school education in Australia as it provides evidence on the performance of Australian students over time and in comparison to students in other countries.
+In conjunction with the States and Territories, the Commonwealth, as represented by the department, wishes to contract a National Project Manager (NPM) to administer PISA 2029 in Australia. The OECD has engaged its own contractors to implement PISA 2029 at the international level.
+Reconciliation Action Plan: 
+The development of Reconciliation Actions Plans (RAP) can make a difference by building good relationships and respecting the special contribution of Aboriginal and Torres Strait Islander peoples to Australia, and ensuring Indigenous children have the same life opportunities as other Australian children. The department’s https://www.education.gov.au/about-department/reconciliation-action-plan is a major stepping stone towards our continued commitment to Indigenous Australians. The RAP publicly sets out our vision for reconciliation and strategies to achieving this goal. See Reconciliation Australia for more information.
+Summary of Services
+PISA is an international survey which aims to evaluate education systems worldwide by testing the skills and knowledge of 15-year-old students nearing the end of their compulsory education in the three main areas of reading, mathematical and scientific literacy.
+PISA also tests students on a new, innovative domain every cycle. For PISA 2029 this is Media and Artificial Intelligence (AI) Literacy (MAIL). PISA assessment results are supported by a range of contextual data, gathered through student, school, and optional teacher and parent Questionnaires.
+Australia has participated in every PISA cycle since it began in 2000 and Australia will participate in the tenth cycle of PISA in 2029 (PISA 2029). Following PISA 2025, PISA now operates on a four-yearly cycle. 
+Every cycle, a representative sample of Australian students is chosen to participate in PISA that meets the OECD PISA sample requirements. PISA results are used by the OECD to publish international reports and a data base. 
+The successful Tenderer will be providing services as Australia’s NPM and National Centre. Australia’s NPM will coordinate all activities at the national level working closely with the department. The successful Tenderer will work to undertake a range of activities including developing project materials, reviewing international documentation from an Australian perspective, implementation of the computer-based online PISA Field Trial and PISA Main Study in Australian sampled schools, submission of Australia’s data to the OECD/international contractors, and national and international liaison to effectively manage Australia’s involvement in PISA 2029.
+PISA 2029 must be implemented in such a way that:
+Australia’s interests are represented in the content, design and delivery of PISA 2029 test items, other assessment materials and questionnaires.
+Data generated provides reliable estimates of the performance of 15-year-old Australian school students in reading, mathematical and scientific literacy and media and artificial intelligence literacy, at a minimum by the sub-population groups specified at B.1.18. 
+Data generated enables reliable comparisons with the performance of other participating countries and Australia’s results in previous PISA cycles.
+Australia meets the OECD’s international minimum school and student sampling requirements, as well as additional nationally agreed reporting requirements for Australia, as set out at B.1.16. to B.1.19.
+Reporting on Australia’s performance in PISA 2029 is accurate, timely and accessible. 
+The OECD has provided previous NPM documents that may be useful resources when preparing tender responses as the updated version of these documents are not yet available for PISA 2029 - PISA Research Documentation: Survey Implementation Tools | OECD. 
+
+PISA roles and responsibilities
+The successful Tenderer will be the primary organisation coordinating the implementation of PISA 2029 in Australia, known as the NPM or National Centre. Each participating country will nominate a NPM or National Centre. The OECD will provide a PISA 2029 NPM Manual to each country’s NPM (forthcoming). For background, Tenderers can refer to the PISA 2025 NPM Manual part 1 and part 2. Other major contributors are outlined below.
+The OECD PISA Secretariat is responsible for the overall coordination and management of PISA. They manage the relationship with the international contractors, provide secretariat support for the PISA Governing Board (PGB), and prepares the international reports and database for each PISA cycle.
+The PGB is the key decision-making forum for PISA, comprising of representatives from PISA participating countries, including Australia as represented by the department. PGB decisions will inform the department’s contract with the successful Tenderer for PISA 2029. The department will work closely with the successful tenderer and communicate PGB decisions.
+The OECD engages international contractors to manage each PISA cycle, including overall project coordination, PISA sample management, preparation of test and questionnaire items, developing PISA IT systems, data analysis and reporting. The international contractors will provide the successful Tenderer with information to support their role as Australia’s NPM, and the successful Tenderer will be required to cooperate with the international contractor and abide by strict communication and confidentiality protocols. 
+The OECD has established PISA Subject Matter Expert Groups and Questionnaire Expert Groups to provide guidance on the review of assessment and questionnaire frameworks and development of test and questionnaire items. The successful tenderer may need to liaise directly with these expert groups to assist with the review and development process.
+The International Assessments Joint National Advisory Committee (IAJNAC) is the key advisory body to the department and the successful tenderer for the implementation of PISA in Australia, comprising representatives from the department, State and Territory education departments, and independent and Catholic sectors.
+SLOs are representatives from State and Territory education authorities who help facilitate communication between Australia’s NPM and sampled schools.
+Test administrators may be engaged and trained by the successful Tenderer to assist in the administration of the Field Trial and Main Study in schools.
+Funding
+The department enters into and manages the contract with the NPM and is responsible for the payment of the NPM contract price, which equates to 50 per cent of the total cost for PISA 2029. States and Territories will contribute the other 50 per cent of the NPM cost for PISA 2029 through direct arrangement(s) with the successful Tenderer. State and Territory contributions to this funding are calculated according to the Education Ministers Meeting project cost sharing formulae. The department will provide this formulae to the successful Tenderer. 
+For the avoidance of doubt, it will be the successful Tenderer’s responsibility to enter into a separate arrangement(s) with Education Services Australia (ESA), coordinated by the Education Ministers Meeting Secretariat in the department.
+The department is responsible for paying Australia’s annual PISA contribution to the OECD and this should not be included in the Tender response.
+
+
+Services and Essential Requirements
+Description of Services
+The objective of the Services is the administration of PISA 2029 in Australia. The principal objective of PISA 2029 is to provide participating member countries with internationally comparable information on student achievement. This will require the successful Tenderer to administer PISA 2029 in selected Australian schools in accordance with the requirements set by the OECD and the contract with the department resulting from this RFT. For further information, Tenderers can refer to the PISA 2025 Technical Standards (Tenderers should note the OECD will revise this document in advance of PISA 2029).
+The successful Tenderer will be required to: 
+provide overall project administration for Australia’s role in PISA 2029;
+contribute to PISA 2029 assessment item and framework development and review;
+be responsible for day-to-day survey operations for the Field Trial and Main Study; and
+be responsible for data collection, management and analysis, and produce a national report and database. 
+Project administration
+PISA requires extensive cooperation and collaboration between international and national partners. The successful Tenderer will be the primary organisation coordinating the implementation of PISA 2029 in Australia and an important contributor to the broader international program.
+The department plays a key role in representing Australia’s interests in PISA through the PGB and subcommittees. The successful Tenderer will work closely with the department to support Australia’s position for the longer-term planning and development for PISA. In the form of reviewing meeting documents and responding to adhoc questions ahead of PGB meetings. 
+The successful Tenderer will also work closely with State and Territory education authorities, including State Liaison Officers (SLOs) to establish the PISA sampling framework, contacting sampled schools, and responding to issues or concerns raised by sampled schools or jurisdictions.
+The successful Tenderer will be responsible for communicating with sampled schools to provide comprehensive and timely information on each phase of their involvement in PISA, set out in the Tenderer’s communication strategy in the Project Implementation Plan (see B.1.9(a) below). Tenderers should include in their response a communication strategy outlining their approach to communicating with and supporting sampled schools to ensure PISA is delivered successfully.
+Importantly, the successful Tenderer will need to establish and maintain effective relationships with the OECD and its international contractors and relevant expert groups. The relationship between NPMs and international contractors is particularly crucial due to the large number of interdependent tasks that require complex and detailed work to be completed with a high degree of accuracy, frequently to challenging deadlines.
+Australia’s NPM for PISA 2029 will be required to attend and participate in meetings with NPMs of all other participating countries. These meetings are held over a period of four to five days in various locations but most commonly Europe. Tenderers must include costs associated with attending these meetings in the Price Schedule at Attachment 6 of Schedule 3 of this RFT. As actual meeting dates and locations have not been set, Tenderers should provide costings based on attending at least 4 meetings in Paris, France. Tenderers should also have the capacity to engage with NPM meetings and training sessions virtually should the need arise.
+Project documentation will include (and will be specified in the contract with agreed timeframes and formats):
+A Project Implementation Plan in a format to be agreed by the department with annual updates addressing at a minimum the following: project scope, reporting against contract milestones and key activities, timeline, budget, stakeholder engagement, communication strategy, risk management, dependencies, quality assurance, resourcing.
+A Privacy Threshold Assessment (PTA) and (if required) a Privacy Impact Assessment (PIA) in accordance with guidance provided by the department and the Office of the Australian Information Commissioner (OAIC). Tenderers should note that the Web Content Accessibility Guidelines (WCAG) 2.2 (www.w3.org/TR/WCAG22/) applies to this procurement. Any online Services must conform to WCAG 2.2 Level Double A (medium standard).
+Security documentation for Tenderers and project ICT Systems with annual updates, including independent penetration testing and independent assessment of compliance of web accessibility.
+Six-monthly written progress reports to the department, including a Field Trial and Main Study Report that details ;
+Provide a provision of outcomes to the department on the outcomes of international NPM meetings, either via email or at the monthly meeting
+Tenderer’s Fraud Control Plan with annual updates. Tenderers should note that any resultant contract will require the contractor to develop a Fraud Control Plan consistent with the Commonwealth Fraud Control Framework 2017, and will be required to update the Fraud Control Plan at least every 12 months for the life of the contract.
+Tenderer’s Web Accessibility Strategy with annual updates. Tenderers should note that the Web Content Accessibility Guidelines (WCAG) 2.0 (www.w3.org/TR/WCAG20/) applies to this procurement. The online Services must conform to WCAG 2.0 Level Double A (medium standard). 
+A Statement of Compliance for child safety with annual updates.
+Attendance at monthly project meetings with department project officials (via online videoconference).
+Regular email updates and liaison with IAJNAC members on key PISA 2029 implementation issues.
+Reports and forms submitted to the OECD and international contractors as required.
+The department will negotiate final requirements of the Project Implementation Plan and project documentation with the successful Tenderer for inclusion in the resulting contract.
+Review of assessment and questionnaire frameworks and items
+Each PISA cycle, assessment and questionnaire frameworks and items are reviewed. The successful Tenderer will be required to participate in the review/s (led by the international contractor/s) of the PISA 2029 test items for each assessment domain, questionnaire and other assessment materials. The review process may take place in multiple phases. Tenderers can access the PISA 2025 Integrated Design which outlines the assessment and questionnaire design that was used for the PISA 2025 assessment. The successful Tenderer must complete tasks in accordance with the directions and timelines set by the international contractors. The PISA 2029 timeline is not yet available, so Tenderers should refer to the PISA 2025 indicative timeline at Attachment 11 of Schedule 3 of this RFT.
+This will involve the successful Tenderer seeking and incorporating advice from States and Territories and nongovernment representatives of the IAJNAC as directed by the department, reviewing test items and providing expert advice on inclusion, adaptation or omission of test items. The successful Tenderer will have regard to relevance of test items in an Australian context and to current educational theory and curriculum that underpins the assessment frameworks for each assessment domain. 
+The successful Tenderer will also be required to review and provide feedback on assembled Field Trial and Main Study assessments and Questionnaires. Tenderers must also indicate their subject matter expertise or ability to source this expertise in relation to the PISA 2029 assessment domains.
+In providing the services specified above at B.1.12. and B.1.13., the successful Tenderer will be required to obtain approval of comments, input and advice from the department before responding to the OECD or its international contractors. 
+Assessment items will be in a digital format suitable for computer-based online assessment and those tests will use an adaptive design, i.e. (technical standards). The successful Tenderer is required to have or to source expertise in reviewing and providing advice on the considerations that the item and instrument formats present, to ensure they are suitable for an Australian context and that the formatting is applicable for Australian software.  
+PISA 2029 sampling requirements
+Participation in PISA requires strict adherence to the school and student response rates and these must be achieved to ensure Australia’s results can be published without qualification in the international reports. 
+School samples are drawn by international contractors using the contractor’s sampling software. This ensures a representative sample of 15-year-old students is selected for each participating country. The successful Tenderer will need to collate, in a format specified by the international contractors, with Australia’s sampling data, to be sourced from State and Territory education departments and the department, and adhere to the strict procedures and sampling requirements in the PISA Technical Standards. For further information on the sampling process, refer to the PISA 2025 Technical Standards. 
+As with previous PISA cycles, Tenderers should ensure their response will meet the additional sampling requirements to ensure Australian students’ performance in PISA 2029 can be reliably reported by the sub-population groups outlined below.
+State and Territory;
+Sector – government, independent and Catholic (national level);
+Gender (national and state/territory level);
+Language background (national level);
+Geographic location (national);
+First Nations status (national); and
+Socioeconomic background (national and state/territory level).
+The successful Tenderer will be responsible for ensuring Australia meets the PISA 2029 sampling requirements for both the Field Trial and Main Study. Tenderers must propose the sample design, including the approximate distribution of schools and students that will be required to satisfy the reporting requirements outlined above and in the PISA Technical Standards. Tenderers should include in their response consideration of these requirements when proposing sample sizes, processes and their school communication strategy to achieve the required response rate and suggest innovative strategies for improving Australia’s student response rate. Student and school data is available from the Australian Bureau of Statistics at www.abs.gov.au/AUSSTATS/abs@.nsf/mf/4221.0.
+Administration of the Field Trial and Main Study
+Each PISA cycle requires implementation of both a Field Trial and Main Study in each participating country. 
+PISA is an online, computer-based assessment and the successful Tenderer will be responsible for testing and validating the national version of the assessment and questionnaire materials. The successful Tenderer is also responsible for resolving PISA-related operational issues in participating schools. Tenderers should include in their response proposals for how they will assess the IT systems of participating schools to ensure hardware and software requirement are met for administering the PISA assessment and outline proposed responses to technical support for schools and test administrators should the need arise.
+All test sessions must follow the international procedures as outlines in the PISA Technical Standards. Successful Tenderers must ensure all staff, test administrators and/or contractors are provided with the training materials and either in-person or virtual training.
+The purpose of the Field Trial is to validate the operation of Test Items, Questionnaires and other assessment materials for each assessment domain, to ensure the validity of the Main Study. Tenderers should include in their response a plan for implementing the Field Trial according to the specifications below, noting this to subject to confirmation with the international contractors and PISA guidelines.
+The PISA 2029 Field Trial will be conducted over a four-week period in Australia in 40 schools (approximately 3,000 – 3,200 students) from New South Wales, Queensland and Victoria government, Catholic and independent sectors.
+The successful Tender will need consider options for both school-based test administration (where nominated school staff assist with the delivery of the test within the school) and external-based test administration (where the successful Tenderer contracts qualified test administration to deliver the test within the school).
+Outcomes of the Field Trial must be evaluated and reported to the international contractors to contribute international Field Trial results and to the department.
+The purpose of the Main Study is to collect data that is used for the analysis and reporting of PISA 2029 results in Australia, and in contribution to the OECD international PISA database and reports. Tenderers should include in their response a plan for implementing the Main Study according to the specifications below, noting this is subject to confirmation with the international contractors and PISA Guidelines.
+The PISA 2029 Main Study will be conducted over a ten-week period in 740 schools, pending confirmation of sample size and test design (approximately 14,000 students) across all Australian states and territories in government, Catholic and independent sectors.
+Sampled students are required to sit a two-hour computer-based assessment and a half-hour computer-based questionnaire.
+School administrators are required to complete the school questionnaire.
+Tenderers should include in their response information on how they will perform the following tasks in relation to both the Field Trial and Main Study:
+Preparing (including liaising with education authorities to collect relevant student data) and submitting Australia’s school and student sampling data to the international contractor. 
+Testing of the online assessment platform and software, provided by the international contractor, to ensure it works in all IT environments across all education sectors.
+Adapting and verifying of Field Trial instruments and manuals, as per the requirements of international contractors.
+Participating in the coder (scorer) training, provided virtually by the international contractor. 
+Recruiting and training test administrators for delivering tests in schools for the Field Trial and Main Study.
+Preparing information and guidelines for participating schools and students, parents and teachers.
+Liaising with SLOs and schools to coordinate test sessions. This may include innovative approaches to communication strategies and will require careful management of risks and deadline.
+Overseeing the testing period for the Field Trial and Main Study, including coordinating with schools, SLOs and test administrators, monitoring participation rates, and providing assistance or follow up testing sessions where required.
+Administering payments to participating schools to offset costs incurred as a result of their participation. Funding for these payments does not need to be costed in the tender response and will be provided during contract negotiation with the department. Tenderers should include in their response how they will administer payments and associated administration costs for processing payments.
+Coding (Scoring), data entry, and preparing responses for submission to the international contractor, according to the guidelines (forthcoming). 
+Reviewing results and data prior to publication for errors.
+Responding to queries from the international contractor, IAJNAC members or the department throughout the project.
+Adapting and verifying instruments and manuals for the Field Trial only.
+Completing of a non-response bias analysis (if required, based on Australia’s response rate) for the Main Study only.
+International options
+Each PISA cycle has optional assessments or Questionnaires that participating countries may elect to administer in addition to the core PISA components. Their purpose is to gather and analyse internationally comparable data in areas of significant policy interest to some but not all countries, without overloading the core survey.
+International options are administered in the Field Trial and the Main Study. Generally, the international options require the testing cohort to complete a questionnaire, except in the case of Financial Literacy Assessment, which combines a questionnaire and cognitive test. Further information on the design of the Financial Literacy Assessment, please refer to the PISA 2022 Integrated Design. 
+For PISA 2029, the international options will include Questionnaires: an emerging policy questionnaire for students, teacher questionnaires, financial literacy questionnaire and a parent questionnaire. Decisions on what options Australia will participate in will be finalised by mid-2026. Tenderers should submit separate costings to implement the three international options in their response, on the basis that the department and states and territories may elect to participate in one or all three of the international options listed above. 
+The department and successful Tenderer may be required to negotiate in good faith for the possible inclusion of one or more of these international options during the course of the resulting contract.
+Reporting Australia’s results
+The successful Tenderer will be required to prepare a national report reporting Australia’s results in PISA 2029. This report can be released in two volumes, with at least one volume released to coincide with the OECD’s release of international results, date and time not yet available.
+The national report will include Australia’s results in PISA 2029 and trend data across all other PISA cycles, compared internationally across all three assessment domains including the innovative domain, and by the sub-population groups listed at B.1.18. National reports for previous PISA cycles can be found at: www.acer.edu.au.
+The national report should be made available for review by the department and the IAJNAC in advance of the release, exact timing to be determined. Embargoed copies of the final report should be made available to the IAJNAC and the department at least 14 days prior to the public release.
+Additional reporting requirements for Australia’s results include:
+Brief digital format reports to participating schools within 3 months of completing the Main Study. These reports will provide a brief overview of how a participating school performed in the Main Study in a format to be approved by the department.
+A summary report to be released at the same time as the international report highlighting the key results for Australia and jurisdictions.
+Producing and making available online a full de-identified dataset of Australia’s PISA 2029 results, to be made available within three months of the release of the national report. The dataset should include results by all sub-populations outlined at B.1.18. The dataset must enable researchers to access and use the data in a .csv format. It is also desirable to use SPSS Statistics software to create a dedicated SPSS analysis software module for the purpose of analysing the distinct attributes of PISA data. Specifically, the analysis module should create SPSS code that can be used with the latest version of SPSS to conduct statistical analyses, taking into account the complex sample structure of the PISA databases. By way of comparison, this module should have at least the same functionality as the International Association for the Evaluation of Educational Achievement (IEA) “IDB Analyzer” tool (https://www.iea.nl/data-tools/tools).
+On occasion, the successful Tenderer may be required to provide the department and education authorities with additional information, elaboration or clarification of PISA 2029 project status, results and reports until the end of the contract. Such requests are not common, however, at times, responses may be required at short notice and the successful Tenderer must ensure it has sufficient resources to meet such requests.
+Tenderers are encouraged to submit proposals for additional, innovative approaches to disseminating Australia’s PISA 2029 results. Any such proposal should focus on how it would support and encourage various stakeholders to easily access, interpret and share relevant findings from PISA 2029, thereby helping to maximise value for money from Australia’s participation in PISA 2029. Proposals should outline what information would be made available, how it would be delivered, intended audiences, benefits, evidence of capacity to deliver and costings. The decision to develop any new or additional approach to disseminating results, if any, will be negotiated between the successful Tenderer and the department, at the department’s discretion.
+The department, in consultation with the IAJNAC, will determine the arrangements in relation to the release of national reporting products for PISA 2029 including their timing, format, content of media releases and other publicity materials, and arrangements for any publicity events in relation to PISA 2029 in Australia.
+The department will determine how all PISA 2029 reporting materials are branded, and how sources of funding for the project are acknowledged.
+The department has obligations regarding accessibility under both domestic law and government policy. Any documents produced must be provided in multiple formats that have been optimised for accessibility. Note that the Rich Text Format (RTF) is not capable of meeting accessibility requirements and, if used, must be accompanied by at least two additional accessible formats. Optimisation must include: 
+the correct use of structure such as styles in Microsoft Word 
+the inclusion of text alternatives for meaningful images 
+the identification of headers in tables; and 
+the avoidance of inaccessible content types such as text boxes and composite images.
+Guidance on creating accessible documents can be found at the Accessible Digital Office Document Project website: http://adod.idrc.ocad.ca. 
+The department has a Minimum Standards Guide checklist for accessible Microsoft Document as provided in Attachment 1 of Schedule 1 of this RFT.
+Information and Communications Technology (ICT) Security Requirements
+Suppliers delivering ICT systems are required to meet and comply with security requirements outlines in the Australian Government Protective Security Policy Framework (PSPF) and the Australian Government Information Security Manual (ISM), in particular the Essential Eight Strategies to Mitigate Cyber Security Incidents.
+The successful Tenderer will be expected the develop security documentation substantiated with supporting evidence in accordance with the Australian Government PSPF and ISM. The successful Tenderer may be required to provide this documentation to the department to provide assurance that the systems used to support and manage the ICT systems meet the standards outlined in the Australian Government PSPF and ISM (see section 16 of Schedule 1 to the draft contract).
+Security documentation is expected to outline systems, services, and online products of the successful Tenderer and any subcontractor systems, services, and online products. 
+The successful Tenderer must ensure all systems, services, and online products purchased and/or developed or provided by a subcontractor or third party meet the applicable requirements of the Australian Government PSPF and ISM and are, where possible, hosted and maintained onshore (within Australia).
+To ascertain the security of the proposed systems, services, and online products the department may request an independent IRAP/Cyber Security equivalent assessment.
+Tender responses should outline specific details of Tenderers current cyber security approach and implementation supporting adoption and compliance with Australian Government PSPF and ISM.
+The final contract will contain specific mandatory Cyber security requirements.
+Essential Requirements
+Not Applicable
+Timeframe
+The resultant contract is expected to commence in the first half of 2026 and conclude on 30 June 2031.
+The timetable for PISA 2029 will be largely set by the OECD and the international contractors. The contract between the department and the successful tenderer will specify timeframes where known and provide for those that have not yet been confirmed to be set at a later date. Deadlines must be strictly adhered to, particularly in regards to the submission of data and forms to the international contractors. The Field Trial will likely take place in mid 2028, with the Main Study to take place in Quarter 3 2029 (indictive timeframes only).
+Legislation and Commonwealth Policies
+Without limiting clause 6.3 of this RFT, the following legislation and policies are relevant to this RFT:
+Privacy Act 1988 and Australian Privacy Principles (APPs); 
+Workplace Gender Equality Act 2013; 
+Competition and Consumer Act 2010; 
+Archives Act 1983; 
+Working with children requirements, including State and Territory legislation relating to working with children and vulnerable people. 
+EVALUATION CRITERIA
+
+
+
+
+
+Tender response forms
+Tenderers should ensure that their Tender responses include, as a minimum, each of the Tender Response Forms attached to this Schedule 3 [Tender Response Forms].
+
+
+
+
+Attachment 1: Tenderer’s Details
+
+Tenderers should provide full responses in completing the following information to enable the department to clearly identify the entity responding to the RFT:
+
+Attachment 2: Tenderer’s Declaration
+
+I, 
+
+[Insert full name of person signing the declaration]
+of
+
+[Insert address]
+am currently a
+[Insert position /title in Tenderer (for example, Proprietor, Director, Partner, President)]
+of
+[Insert full name of Tenderer] (‘my organisation’)
+and I am authorised to make this declaration on its behalf.
+Offer and Statement of Compliance
+I confirm that:
+The information provided in the Tender Response Forms (including attachments) is true and correct. 
+My organisation has completed all parts of, and answered all of the questions on, the Tender Response Forms submitted to the department; 
+I have read and understood and my organisation agrees to the tendering conditions and the associated material contained in this RFT; 
+I have read and understood the Draft Contract provided with the RFT and, unless otherwise specified in the Tender Response Forms, my organisation agrees in principle with every clause contained in the Draft Contract including any details provided in the schedules or annexures to the Draft Contract;
+The information provided in the Tender Response Forms constitutes an offer (Offer) to the department to provide the Services on the terms and conditions set out in the Draft Contract, subject to any exceptions specified in the Tender Response Forms, and this Offer remains valid and open for acceptance by the department for the Offer Period; 
+
+My organisation undertakes not to withdraw, vary or otherwise compromise the Offer during the Offer Period;
+
+If my organisation is the successful Tenderer and directed by the department, my organisation will execute a contract in the form set out at Schedule 4 [Draft Contract], subject to any exceptions specified in the Tender Response Forms, without entering into further negotiation; 
+My organisation understands that the department will have the right (but will not be obliged) to act in reliance upon the contents of the Tender Response Forms, including its attachments. 
+Confidentiality
+My organisation will not, and will ensure that its employees, agents or subcontractors do not, either directly or indirectly record, divulge or communicate to any person any confidential information concerning the affairs of the department, the Australian Government or a third party, acquired or obtained in the course of preparing a Tender response, or any documents, data or information provided by the department and which the department indicates to Tenderers is confidential or which Tenderers know or ought reasonably to know is confidential.
+Conflict of Interest
+To the best of my knowledge, having made all reasonable enquiries, there are no circumstances or relationships which constitute or may constitute an actual, potential or perceived conflict of interest relating to this Tender or my organisation’s obligations under any contract resulting from this RFT, other than:
+NOTE TO TENDERERS: Insert list or, where no conflict exists, write ‘none’.
+My organisation undertakes to advise the department in writing immediately upon becoming aware of any actual, potential or perceived conflicts of interest in respect of the RFT, its tender or the provision of the Services.
+Workplace Gender Equality Act 2012
+Under Australian Government procurement policy, you are obliged to indicate whether or not your organisation is covered by the Workplace Gender Equality Act 2012 (Cth) (the WGE Act). Your organisation is covered by the WGE Act if it is a ‘relevant employer’, defined as being a non-public sector employer (including higher education institutions, trade unions and not-for-profit organisations) of 100 or more employees in Australia. For information about the coverage of the WGE Act, contact the Workplace Gender Equality Agency on (02) 9432 7000. 
+c	(a) Yes, my organisation is a relevant employer. I have attached a current letter of compliance as part of this submission which indicates my compliance with the Workplace Gender Equality Act 2012.
+c 	(b) Yes, my organisation is a relevant employer. I will be providing a current letter of compliance prior to contract. 
+c 	(c) No, my organisation is not a relevant employer. 
+Compliance with Indigenous Procurement 
+I declare the following:
+my organisation has or has had [^NIL OR SPECIFY NUMBER^] contracts with the Commonwealth that included the Commonwealth Indigenous Procurement Policy Mandatory Minimum Indigenous Participation Requirements (MMR); 
+for the contracts referred to in clause 13a of this declaration (if any), my organisation has: 
+              c	fully met / 
+        c		partially met / 
+        c		not met / 
+        c		not applicable as Nil contracts undertaken, 
+the Indigenous Procurement Policy Mandatory Minimum Indigenous Participation Requirements (MMR);
+the Indigenous enterprises referred to in the Indigenous Participation Plan submitted as part of the Tender are 50 per cent or more Indigenous owned; and
+NOTE TO TENDERERS: If you are an incorporated joint venture, where the joint venture is at least 25 per cent Indigenous owned, include the following.
+
+my organisation is a joint venture that is 50 per cent or more Indigenous owned and is registered with Supply Nation.
+My organisation represents that if it is the successful Tenderer and its Satisfactory Statement of Tax Record is or will be no longer be Valid at the time any contract will be entered into with the department, it will, if requested by the department, provide the department with a renewed Valid and Satisfactory Statement of Tax Record prior to the contract being entered into. 
+My organisation acknowledges that if it is the successful Tenderer it will be required to:
+hold a Valid and Satisfactory Statement of Tax Record for the duration of any contract entered into with the department and, on request by the department, provide to the department a copy of any such Statement of Tax Records;
+ensure that any first-tier subcontractor it engages to deliver any part of the Services with an estimates value of over $4 million (including GST) holds a Valid and Satisfactory Statement of Tax Record for the duration of any subcontract in relation to those goods or services; and
+retain a copy of all Statement of Tax Records held by any first-tier subcontractor   and, on request by the department, provide to the department a copy of any such Statement of Tax Records.
+My organisation acknowledges that if it is the successful Tenderer and it does not comply with the requirements outlined in clause 15(a) that it will be in breach of the contract.
+Confirmation
+I confirm that my organisation:
+
+has compiled this Tender response without the improper assistance of any departmental employee and without the use of information obtained unlawfully or in breach of an obligation of confidentiality to the department; 
+upholds the highest standards of ethical behaviour and has not contravened clause 6.1 of the RFT;
+is not currently named as non-compliant with the Workplace Gender Equality Act 2012 (Cth), nor are any of its proposed subcontractors;
+is not insolvent, bankrupt, in liquidation, or under administration or receivership, nor are any of its proposed subcontractors;
+has the capacity to tender and enter into a contract in the form of the Draft Contract and there is no restriction under any relevant law to prevent it from tendering; 
+consents to the public disclosure of the name and details of any subcontracts and subcontractors engaged to assist my organisation in providing the Services; and
+consents to the department undertaking checks in accordance with this RFT. 
+
+Criminal Code
+
+I am aware that under Division 137 of the Criminal Code Act 1995 (Cth), giving false or misleading information is a serious offence.
+
+
+Signature of the person making the declaration:
+
+
+On the: 
+	[insert date]
+
+Signature of witness:
+
+
+Printed full name, address and occupation of person before whom the declaration is made:
+Attachment 3: Service Delivery
+Tenderers should explain in detail how they would provide the Services to meet the high standards required by the department, including the procedures and processes it would implement to perform and manage the Services.  Tenderers are also referred to the requirements set out in Schedule 1 [Background and Statement of Requirements] Item B.
+Tenderers should provide details of its proposed approach to: 
+A.	using Indigenous enterprises in its supply chain; and 
+B.	the employment of Indigenous Australians.
+Tenderers should provide details of their past performance and/or demonstrate commitment in relation to increasing Indigenous participation, including, where relevant, their past compliance with any Mandatory Minimum Indigenous Participation Requirements (MMR).
+NOTE TO TENDERERS: A Tenderer that has no past experience with any Mandatory Minimum Indigenous Participation (MMR) requirements will not be disadvantaged by this alone. Its response will be assessed on other actions it has taken in the past to increase Indigenous participation and on its proposed Indigenous Participation Plan.
+
+Australian and International Standards  
+Tenderers must provide details, or appropriate evidence, of its capacity to comply with all Australian standards (or in its absence an international standard) applicable to the Services, including any standards specified in clause 6.7.2 of this RFT. 
+
+Capacity to meet regulatory frameworks
+Tenderers must provide a statement on its capacity to comply with all regulatory frameworks applicable to the Services (including, but not limited to, employment, including ethical employment practices, workplace health and safety, and environmental). Tenderers may also include relevant documentation supporting the statement.
+
+Ethical Behaviour
+The department may consult internal and external sources regarding the Tenderer’s relevant experience and performance history including consideration of any unethical behaviour and/or deficiencies in performance under prior contracts.
+The Tenderer must provide a statement of its relevant experience and performance history in providing Services to the Australian Government and any instances of unethical behaviour or deficiencies in performance under prior contracts.
+Consideration of broader economic benefits in procurement
+Please describe the extent to which the Australian economy will benefit if the Tenderer is successful in response to this RFT.
+
+Attachment 4: Tenderer’s Experience
+
+Tenderers should provide details of their past performance, ethical conduct and experience in providing services similar to the Services.  
+Tenderers should provide, in the format outlined below:
+contact details for at least two recent clients of the Tenderer who are prepared to act as referees and who have a direct working knowledge of the Tenderers capabilities and capacities in relation to services similar to the Services; and
+a brief description of the services supplied by the Tenderer to each referee.
+
+
+
+Attachment 5: Specified Personnel and Subcontractors
+Specified Personnel
+
+Tenderers should provide details of any key personnel proposed to be used in providing the Services including:
+
+If any of the specified personnel are former employees of the department, provide relevant details, including length of employment and position/s.
+Subcontractors
+Tenderers should provide information of any subcontractors proposed to be used in providing the Services, including:
+
+Attachment 6: Price Schedule
+
+Tenderers should provide pricing information in their Tender response. Tenderers should detail all assumptions made in providing pricing information.
+Except for the expenses outlined in clause 3 below, tendered prices should be inclusive of:
+GST (as defined in the A New Tax System (Goods and Services Tax) Act 1999 (Cth)); 
+all costs of complying with this RFT; and 
+all costs, expenses, duties and taxes associated with doing all things necessary for the due and proper completion of the proposed contract.
+No expenses will be separately reimbursable under the contract for the Services.
+Payment for the fee for the Services is to be linked to the performance of certain tasks or work described in the table below. Tenderers should provide pricing information in accordance with the table below:
+
+
+Attachment 7: Financial and Credentials Information Form
+
+
+
+The Financial and Credentials Information Form will follow after this page. 
+
+
+Financial and Credentials Information Form
+Purpose of this form
+The purpose of this form is to obtain information in order to assess, in the opinion of the department, your organisation’s financial viability and its financial ability to meet its obligations if the department enters into a contract with your organisation. This form is part of the department’s response to the provisions of the Public Governance, Performance and Accountability Act 2013, which requires that the accountable authority of the department to govern the department in a way that promotes the efficient, effective, economical and ethical use and management of public resources. 
+
+Please note: any missing, incomplete, inaccurate or illegible details may delay assessment of your Tender response or result in it being eliminated from consideration, therefore please ensure you read and complete each question. 
+
+
+Attachment 8: Statement of Compliance with Draft Contract
+Tenderers submit their Tender responses on the basis that they comply with all clauses of the RFT. In the case of the Draft Contract, Tenderers’ compliance is subject to any exceptions noted in its response to this Schedule.
+Tenderers should indicate compliance with each provision of the Draft Contract including all schedules and attachments, taking into account any amendments to those provisions that may have been issued by the department during the RFT process.  Tenderers should note that the extent of non-compliance will be a factor in the department’s risk assessment of Tenderers during the Tender evaluation process.  The compliance statement will form the basis for any contract negotiations that may occur with a Tenderer.
+In respect of the compliance statement, Tenderers should indicate their level of compliance with each provision using one of the terms “complies”, “does not comply”, “partially complies” and “not applicable”.  These terms have the following meanings:
+The Tenderer will be taken to be and assessed as compliant with any clause, schedule or attachment which it does not list in the compliance statement.  Tenderers may group provisions where the response is the same for each of those provisions. For example, ‘Clauses 3.1 to 3.15 – Does Not Comply’, or ‘Schedule 1 - Complies’.
+Where a Tenderer does not comply or only partially complies with a provision, the extent of non-compliance should be stated in full in the compliance statement. In this case, the Tenderer should then provide:
+a.    specific reasons for the partial or non-compliance; and
+specific language of any proposed amendments, including any deletions or additional provisions.
+In accordance with clause 5.3.5, Tender responses should also include in their compliance statement any request that information be treated as confidential following the award of a contract to it. The Department will make an assessment of a request for information to be kept confidential, in accordance with its obligations in the Commonwealth Procurement Rules and in accordance with the guidance on Confidentiality throughout the Procurement Cycle at www.finance.gov.au/procurement.
+Successful Tenderers will be required to have certain insurances when a contract is to be awarded.  The required insurance is set out in the Draft Contract.  The Tender’s compliance statement should identify whether or not they have the required insurances.  The following format should be used in completing the compliance statement:
+Compliance with Draft Contract
+Request to keep Information Confidential
+(a)	Information contained in contract:
+Information obtained or generated in performing contract:
+Insurance 
+Attachment 9: Indigenous Participation Plan
+
+NOTE TO TENDERERS: 
+a. Each Tenderer must submit an Indigenous Participation Plan with its Tender response. The Indigenous Participation Plan should address: 
+(i) how the Tenderer intends on meeting the Mandatory Minimum Indigenous Participation Requirements (MMR) for the Indigenous Procurement Policy;
+(ii) the Tenderer's current rate of Indigenous employment and supplier use; 
+(iii) the Tenderer's commitment to Indigenous participation. Some examples of the activities an organisation can take to demonstrate its commitment to Indigenous participation are set out in paragraph 4.7.1 of the Indigenous Procurement Policy; and 
+(iv) if any part of the contract will be delivered in a Remote Area, how the Tenderer will ensure that its provision Services will deliver significant Indigenous employment or supplier use outcomes in that Remote Area. 
+
+b. The Mandatory Minimum Indigenous Participation Requirements (MMR), can be met at: 
+(i) the contract-based level (see clause (c) below); or 
+(ii) the organisation-based level (see clause (d) below). 
+
+c. To meet the Mandatory Minimum Indigenous Participation Requirements (MMR) at the contract-based level, by the end of the initial term of the contract: 
+(i) at least 4 per cent of the full time equivalent Australian-based workforce deployed on the contracted project must be Indigenous Australians, on average over the initial term of the contract; or 
+(ii) at least 4 per cent of the value of the work performed under the contract must be subcontracted to Indigenous enterprises, on average over the initial term of the contract; or 
+(iii) a minimum percentage of the full time equivalent Australian-based workforce deployed on the contracted project must be Indigenous Australians, and a minimum percentage of the value of the work performed under the contract must be subcontracted to Indigenous enterprises, so that both minimum percentages add up to 4 per cent, on average over the initial term of the contract. 
+
+d. To meet the Mandatory Minimum Indigenous Participation Requirements (MMR), MMR at the organisation-based level, by the end of the initial term of the contract: 
+(i) at least 3 per cent of the full time equivalent Australian-based workforce of the contractor must be Indigenous Australians, on average over the initial term of the contract; or 
+(ii) at least 3 per cent of the value of the contractor’s Australian supply chain must be subcontracted to Indigenous enterprises, on average over the initial term of the contract; or 
+(iii) a minimum percentage of the full time equivalent Australian-based workforce must be Indigenous Australians, and a minimum percentage of the value of the contractor’s supply chain must be subcontracted to Indigenous enterprises, such that both minimum percentages add up to 3 per cent on average over the initial term of the contract. 
+
+e. The Mandatory Minimum Indigenous Participation Requirements (MMR) MMR can be met directly or through subcontracts. 
+
+f. The successful Tenderer's Indigenous Participation Plan will be attached to the resultant contract, and the successful Tenderer will be required to comply with and report against the Indigenous Participation Plan during the term.
+
+INDIGENOUS PARTICIPATION PLAN 
+[INSERT NAME OF TENDERER] 
+1.	This is an Indigenous Participation Plan submitted as part of the Tender in response to [INSERT RFT NUMBER] (RFT). 
+2.	If selected as the contractor following evaluation of Tenders received in response to the RFT, [TENDERER] will meet the Mandatory Minimum Indigenous Participation Requirements for the purposes of the Indigenous Procurement Policy: 
+at the contract-based level, in which regard at least: 
+•	[INSERT] percentage of [TENDERER'S] full time equivalent Australian-based workforce deployed on the contracted project must be Indigenous Australians over the Initial Term; 
+•	[INSERT] percentage of the value of the work performed under the Contract will be subcontracted to Indigenous enterprises over the Initial Term;
+at the organisation-based level, in which regard at least: 
+•	[INSERT] percentage of [TENDERER'S] full time equivalent Australian-based workforce will be Indigenous Australians over the Initial Term; 
+•	[INSERT] percentage of the value of [TENDERER'S] Australian supply chain will be subcontracted to Indigenous enterprises over the Initial Term. 
+NOTE TO TENDERERS: Select which option(s) apply based on the requirements set out in clauses (b), (c) and (d) in the NOTE TO TENDERERS above. 
+
+3.	To meet the Mandatory Minimum Indigenous Participation Requirements for the purposes of the Indigenous Procurement Policy, [TENDERER] will undertake the following [Tenderer to insert details of how it will meet the Mandatory Minimum Indigenous Participation Requirements (which may include details of its current workforce/supply chain] at either/both the contract/organisation level, and how it will go about meeting the requisite percentages to meet the Mandatory Minimum Indigenous Participation Requirements. Tenderers should note that the Mandatory Minimum Indigenous Participation Requirements are averages over the initial term of any resultant contract, and will accordingly need to detail their approach to achieving the specified targets over the initial term:
+
+
+
+
+
+
+
+4.	[TENDERER's] rate of Indigenous employment and supplier use as at Closing Time is:
+
+
+
+
+
+
+5.	[TENDERER] demonstrates its commitment to Indigenous participation as follows:
+
+
+
+
+
+
+6	[TENDERER] will meet the Mandatory Minimum Indigenous Participation Requirements:
+directly; or
+through subcontracts. 
+[Tenderer to detail its approach to meeting the Mandatory Minimum Indigenous Participation Requirements directly or through subcontracts.]
+
+
+
+
+
+Attachment 10: Commonwealth Child Safe Framework
+
+CHILD SAFE POLICY REQUIREMENTS
+
+If the Tenderer proposes to conduct services that are provided directly to children, or involve contact with children that is a usual part of and more than incidental to the funded activity, it must detail:
+(a) 	how it has implemented, or will implement, the National Principles for Child Safe Organisations;
+(b) 	its risk management strategies to manage the risks of harm or abuse to children; and
+(c) 	its training and compliance regime to ensure that all child-related personnel are aware of, and comply with, relevant legislative requirements; and
+(d)  whether child-related personnel hold or will hold working with children checks. including background checks, the Tenderer’s risk management strategy and mandatory reporting requirements.
+
+
+
+
+
+
+2. The Tenderer is to provide a copy of the Tenderer’s risk assessment that identifies:
+(a)	the level of responsibility for children; and
+(b)   the level of potential harm or abuse to children.
+
+
+
+
+
+
+
+
+
+SCHEDULE 4: Draft Contract
+The Draft Contract follows after this page.
+
+
+Request for Tender
+in relation to the Programme for International Student Assessment (PISA) 2029 National Project Manager
+RFT PRN. ESE25/7148 
+Assessment domains
+means the three subject areas (reading, mathematical and scientific literacy) and the innovative subject area (Media and AI Literacy in 2029) in the PISA;
+AusTender 
+means the Australian Government procurement information system at AusTender (www.tenders.gov.au/);https://www.tenders.gov.au/
+Shadow Economy Procurement Connected Policy
+
+
+
+
+Business day
+means the Shadow economy – increasing the integrity of government procurement: Procurement connected policy guidelines March 2019 available at https://treasury.gov.au/publication/p2019-t369466 
+in relation to the doing of any action in a place, any day other than a Saturday, Sunday or public holiday in that place;
+Closing Time
+4:00pm ACT local time on 21 November 2025 or as otherwise notified by the department;
+Contact Officer
+All enquiries regarding this Request for Tender must be sent to:
+International Assessment and Measurement Team
+50 Marcus Clarke Street ACT 2601
+Education - PISA Australia <Education-PISAAustralia@education.gov.au>;
+
+Deadline for Submission of Tenderers’ Questions
+4:00pm ACT local time five (5) calendar days before the Closing Time; 
+The department
+means the Department of Education (or such other agency or department that may administer this RFT on behalf of the Australian Government) and, where the context so admits, includes its officers, delegates, employees and agents;
+Draft Contract
+the document set out in Schedule 4: Draft Contract;
+Field Trial
+means a test of the performance of logistics of testing procedures and test items and questionnaires that takes place prior to the Main Study;
+Innovative domain
+means each PISA cycle includes an innovative domain which measures skills or knowledge considered important but haven’t been measured in PISA before. For PISA 2029 the innovative domain is Media and Artificial Intelligence (AI) Literacy;
+International Assessments Joint National Advisory Committee or IAJNAC
+the key advisory body to the department for supporting Australia’s participation in student sample international assessments under the National Assessment Program;
+International contractors
+the organisation/s contracted to the OECD to conduct PISA 2029;
+International options
+means non-mandatory, opt-in components of PISA 2029 offered to all participating countries;
+Main Study
+means the period of time set by the OECD for countries to administer PISA 2029 test items and questionnaires;
+OECD
+the Organisation for Economic Cooperation and Development;
+Offer Period
+three (3) months after the Closing Time;
+PISA Governing Board or PGB
+the key decision-making body for PISA, comprising of representatives of participating countries and economies;
+Questionnaires
+means surveys administered to students, teachers and school leaders as part of the PISA 2029 Field Trial or Main Study to collect contextual information;
+RFT process
+the procurement itself;
+Satisfactory 
+means meets the conditions set out in Part 6.b of the Black Economy Procurement Connected Policy or, if the circumstances in Part 6.c of the Black Economy Procurement Connected Policy apply, the conditions set out in Part 8.b of the Black Economy Procurement Connected Policy;
+Services
+the services set out in the Draft Contract;
+State Liaison Officer or SLO
+the representatives nominated by State and Territory education authorities who help facilitate communication between the selected schools and Australia’s PISA 2029 NPM;
+Statement of Tax Record
+means a statement of tax record issued by the Australian Taxation Office following an application made in accordance with the process set out at https://www.ato.gov.au/Business/Bus/Statement-of-tax-record/?page=1#Requesting_an_STR ;
+Subject Matter Expert Groups
+the groups which provide international technical expertise and advise on instrument development to the international contractors;
+Tender 
+
+Tenderer
+any Tender submitted in response to this RFT;
+
+any entity which submits a Tender (or, where the context requires, is proposing to submit a Tender) and, where the context so admits, includes its officers, delegates, employees and agents;
+
+Tender Details
+The name of this Tender is “Request for Tender PISA 2029 National Project Manager ESE25/7148”;
+
+Test items
+means the questions and tasks that are administered to students in the cognitive assessment portion of the PISA 2029 Field Trial or Main Study;
+Valid
+means valid in accordance with Part 7.e of the Black Economy Procurement Connected Policy. 
+Item
+Evaluation Criteria
+**
+Weighting
+Information to be provided by Tenderer
+Scored technical evaluation criteria
+Scored technical evaluation criteria
+Scored technical evaluation criteria
+Scored technical evaluation criteria
+1.
+Service Delivery
+How the Tenderer would provide the Services, including the Tenderer’s proposed approach to meeting the requirements of the Services as outlined in Schedule 1 [Background and Statement of Requirements] Item B.
+If applicable, the Tenderer’s proposed approach to:
+Using Indigenous enterprises in its supply chain; and
+The employment of Indigenous Australians.
+50%
+Completed Attachment 3: Service Delivery and Attachment 9: Indigenous Participation of Schedule 3 [Tender Response Forms]
+2.
+Tenderer’s experience
+The Tenderer’s past performance and experience in providing similar services to the Services
+35%
+Completed Attachment 4: Tenderer’s Experience, of Schedule 3 [Tender Response Forms]
+
+3.
+Specified Personnel and Subcontractors
+The personnel who would perform the Services (including any subcontractors)
+15%
+Completed Attachment 5: Specified Personnel and Subcontractors, of Schedule 3 [Tender Response Forms]
+Item
+Evaluation Criteria
+Evaluation Criteria
+Information to be provided by Tenderer
+Unscored evaluation criteria
+Unscored evaluation criteria
+Unscored evaluation criteria
+Unscored evaluation criteria
+4.
+Pricing
+All costs, fees, allowances and charges associated with the implementation and completion of contract obligations
+Pricing
+All costs, fees, allowances and charges associated with the implementation and completion of contract obligations
+Completed Attachment 6: Price Schedule, of Schedule 3 [Tender Response Forms]
+5.
+Financial viability and corporate governance
+The Tenderer’s financial viability and the extent to which it demonstrates sound corporate and governance structures
+Financial viability and corporate governance
+The Tenderer’s financial viability and the extent to which it demonstrates sound corporate and governance structures
+Completed Attachment 7: Financial and Credentials Information Form,  of Schedule 3 [Tender Response Forms]
+6.
+Contractual Compliance 
+The Tenderer’s level of compliance with the Draft Contract.
+Contractual Compliance 
+The Tenderer’s level of compliance with the Draft Contract.
+Completed Attachment 8: Statement of Compliance with Draft Contract, of Schedule 3 [Tender Response Forms]
+7.
+Ethical Behaviour
+The Tenderer’s relevant experience and performance history including consideration of any unethical behaviour and/or deficiencies in performance under prior contracts.
+Ethical Behaviour
+The Tenderer’s relevant experience and performance history including consideration of any unethical behaviour and/or deficiencies in performance under prior contracts.
+Completed Attachment 3: Service Delivery of Schedule 3 [Tender Response Forms]
+
+8.
+Benefit to the Australian Economy
+The extent to which the Tenderer will provide an economic benefit to the Australian Economy.
+Benefit to the Australian Economy
+The extent to which the Tenderer will provide an economic benefit to the Australian Economy.
+Completed Attachment 3: Service Delivery of Schedule 3 [Tender Response Forms] 
+ 9
+Other risks 
+Any other risks inherent in the Tenderer and its Tender response including without limitation:
+any actual or perceived conflict of interest; 
+other risks identified in evaluating the Tenderer and the Tender response; and
+ethical conduct considerations.
+Other risks 
+Any other risks inherent in the Tenderer and its Tender response including without limitation:
+any actual or perceived conflict of interest; 
+other risks identified in evaluating the Tenderer and the Tender response; and
+ethical conduct considerations.
+Completed Tender Response Forms in Schedule 3 [Tender Response Forms], including (but not limited to) Attachment 2: Tenderer’s Declaration
+Full legal name of Tenderer:
+
+
+Full legal name of Tenderer:
+
+
+Trading or business name:
+
+
+Trading or business name:
+
+
+Tenderer’s country of tax residency: 
+
+
+Information to assist you to identify this information is available at
+https://treasury.gov.au/policy-topics/taxation/country-tax-residency-disclosures.
+
+Tenderer’s country of tax residency: 
+
+
+Information to assist you to identify this information is available at
+https://treasury.gov.au/policy-topics/taxation/country-tax-residency-disclosures.
+
+Ultimate parent entity’s country of tax residency:
+
+
+If the Tenderer is associated with an ultimate parent entity, the Tenderer should insert that ultimate parent entity’s country of tax residency. (Complete with: 
+“AS ABOVE” if same as Tenderer’s country of tax residency; or
+“NOT APPLICABLE” if no ultimate parent entity exists)
+Ultimate parent entity’s country of tax residency:
+
+
+If the Tenderer is associated with an ultimate parent entity, the Tenderer should insert that ultimate parent entity’s country of tax residency. (Complete with: 
+“AS ABOVE” if same as Tenderer’s country of tax residency; or
+“NOT APPLICABLE” if no ultimate parent entity exists)
+Tenderer’s Contact for Liaison and Notices, who is authorised to represent and legally bind the Tenderer:
+
+Name:
+Position:
+Postal Address:
+Telephone:
+E-mail: 
+Tenderer’s Contact for Liaison and Notices, who is authorised to represent and legally bind the Tenderer:
+
+Name:
+Position:
+Postal Address:
+Telephone:
+E-mail: 
+If a company
+If a company
+Australian Company Number / Australian Business Number details:
+
+
+
+Australian Company Number / Australian Business Number details:
+
+
+
+If a trustee (if the Tenderer is a trustee or tendering as a trustee)
+If a trustee (if the Tenderer is a trustee or tendering as a trustee)
+Name of trust:
+
+
+
+Name of trust:
+
+
+
+If a partnership
+If a partnership
+Full names of all partners:
+
+
+
+Full names of all partners:
+
+
+
+If a sole trader
+If a sole trader
+Full name of the individual:
+
+
+
+Full name of the individual:
+
+
+
+If a consortium
+If a consortium
+Is the Tenderer proposing to deliver the Services as part of a consortium? (Y/N)
+
+If yes, who is the lead member of the consortium?
+
+
+
+If yes, who is the lead member of the consortium?
+
+
+
+If yes, please attach the formal legal basis underpinning the formation of and governing the operation of, the consortium. 
+
+If yes, please attach the formal legal basis underpinning the formation of and governing the operation of, the consortium. 
+
+If other
+If other
+Full organisation name:
+
+
+
+Full organisation name:
+
+
+
+Legal Status:
+
+
+
+Legal Status:
+
+
+
+Name:
+
+Address:
+
+Occupation:
+Date:
+
+
+Contact Details of Referee
+(Daytime phone number and email)
+Brief Description of Work
+Date/s undertaken
+
+
+
+
+
+
+
+
+
+Name
+Qualifications
+Experience
+Expected level of participation on project
+
+
+
+
+
+
+
+
+Name and ACN/ABN
+
+Address
+Expected work to be carried out by the subcontractor
+
+
+
+
+
+
+
+
+Fee (excl. of GST) 
+GST component
+Fee (incl. of GST)
+Description of milestone/phase/deliverable 
+
+
+
+Development of Implementation Plan including a PIA and ICT Security requirements.
+
+
+
+Travel costs to attend NPM meetings.
+
+
+
+Project administration tasks, including preparation of contract reporting materials, attendance at monthly meetings and OECD training sessions.
+
+
+
+Compilation and submission of Australia’s sampling framework data and preparation of sampling forms and materials.
+
+
+
+Completion of Field Trial and related activities (coding, data cleaning, submission of data to OECD and international contractors).
+
+
+
+Completion of Main Study and related activities (coding, data cleaning, submission of data to OECD and international contractors).
+
+
+
+Drafting and publication of National Report and National Database release.
+
+
+
+Administration of payments to participation schools (only administrative costs for processing payments should be included here).
+
+
+
+Participation in optional teacher questionnaire.
+
+
+
+Participation in optional parent questionnaire.
+
+
+
+Participation in optional emerging priorities student questionnaire. 
+
+
+
+TOTAL
+complies
+means that the Tenderer will comply without amendment
+does not comply
+means that the Tenderer will not comply 
+partially complies
+means that the Tenderer will comply partially  
+not applicable
+means that the provision does not apply to the Tenderer or is to be completed (e.g. the schedule item dealing with fees).
+Clause/schedule/attachment
+Nature of compliance
+Specific reasons for partial or non-compliance
+Proposed wording of any amendment to the provision
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Item
+Period of Confidentiality
+Reason why it is necessary to keep information confidential
+
+
+
+
+
+
+
+
+
+
+
+Item
+Period of Confidentiality
+Reason why it is necessary to keep information confidential
+
+
+
+
+
+
+
+
+
+Type
+Level ($)
+Certificate of Currency attached 
+Public liability insurance
+
+
+Workers Compensation Insurance
+
+
+Professional Indemnity Insurance
+
+

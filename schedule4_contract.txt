@@ -1,0 +1,1457 @@
+
+
+
+
+
+CONTRACT TERMS
+Parties
+This Contract is made between and binds the following parties:
+  (the Customer)
+  
+ (the Supplier)
+Context
+This Contract is made in the following context:
+The Customer requires the provision of certain services.
+The Supplier has fully informed itself about the Customer’s requirements in relation to those services.
+The parties have agreed that the Supplier will perform the Services for the Customer on the terms and conditions set out in this Contract.
+Operative Provisions
+
+Interpretation
+Definitions
+In this Contract, unless the context indicates otherwise:
+
+Interpretation
+In this Contract, unless the contrary intention appears:
+words importing a gender include any other gender;
+words in the singular include the plural and words in the plural include the singular;
+clause headings are for convenient reference only and have no effect in limiting or extending the language of provisions to which they refer;
+words importing a person include a partnership and a body whether corporate or otherwise;
+a reference to dollars is a reference to Australian dollars;
+a reference to any Legislative provision includes any statutory modification, substitution or re-enactment of that Legislation;
+if any word or phrase is given a defined meaning, any other part of speech or other grammatical form of that word or phrase has a corresponding meaning;
+a reference to an Item is a reference to an Item in Schedule 1;
+the Schedules and any Attachments form part of this Contract;
+the meaning of general words is not limited by specific examples introduced by including, for example or similar expressions;
+if any conflict arises between any part of the Schedules and any part of an Attachment, the relevant Schedule prevails; and
+a reference to writing is a reference to any representation of words, figures or symbols, whether or not in a visible form.
+Guidance on construction of Contract
+This Contract represents the parties’ entire agreement in relation to the subject matter, at the time this Contract was executed.  
+This Contract supersedes all tendered offers, prior representations, communications, agreements, statements or understandings, whether oral or in writing.
+As far as possible all provisions of this Contract will be construed so as not to be void or otherwise unenforceable.
+If anything in this Contract is void or otherwise unenforceable then it will be severed and the rest of this Contract remains in force.
+A provision of this Contract will not be construed to the disadvantage of a party solely on the basis that it proposed that provision.
+Precedence of documents
+This Contract is comprised of:
+clauses 1 to 28 (inclusive) of this Contract;
+the Schedule(s); and
+the Attachment(s).
+If there is ambiguity or inconsistency between the documents comprising this Contract, the document appearing higher in the list in clause 1.4.1 will have precedence. 
+Term of the Contract
+This Contract commences on the Commencement Date and continues until the Completion Date, unless otherwise extended or terminated in accordance with this Contract. 
+The Customer may, at its absolute discretion, offer the Supplier an extension of the Term of this Contract for one or more Extended Service Periods up to the maximum total period specified in Item 5.3 by giving Notice to the Supplier not less than 20 Business Days prior to the Completion Date.
+If:
+the Customer offers the Supplier an extension of the Term of this Contract under clause 1.5.2; and
+the Supplier accepts the offer, 
+the Term of this Contract will be extended in accordance with the offer. 
+Provision of Services
+Principal obligations of Supplier
+The Supplier must:
+perform the Services as specified in Item 2;
+undertake, coordinate and deliver the Services, including all work necessary and incidental for proper and due completion of the Services (whether or not specified);
+perform the Services diligently, effectively, to a high professional standard and in a manner that does not bring the Services into disrepute;
+provide, or develop and deliver to the Customer the Contract Material specified in Item 3;
+adopt relevant best practice and comply with all applicable Australian standards (or in its absence an applicable International standard), including those specified in Item 4; 
+comply with all applicable industry standards and guidelines, and any Customer or Commonwealth policies, standards or guidelines specified in Item 4;
+meet all Milestones, and comply with the time frames for the performance of the Services specified in Item 5.4; 
+ensure that the Supplier's Personnel (including Specified Personnel) exercise skill, care and diligence and perform the Services to a high professional standard and in accordance with relevant best practice, including any Commonwealth and industry standards;
+obtain all approvals and licences necessary to perform the Services in accordance with this Contract; 
+submit invoices, and any required supporting documents, in the manner specified in Item 6; and
+comply with all other requirements specified in Schedule 1.
+Except where otherwise specified, the Supplier is responsible for the provision of all resources and equipment necessary for performance of the Services.
+Records management
+The Supplier must:
+maintain proper business and accounting records; and
+keep copies of all certifications, licences and records confirming compliance with any other regulatory requirements,
+relating to the supply of the Services and the performance of this Contract, including records:
+enabling the amounts payable by the Customer under this Contract to be determined and verified, including any pass through costs or reimbursable expenses; and
+confirming compliance with all applicable regulatory requirements or Australian or international standards.
+The Supplier must not transfer, or permit the transfer of custody or ownership, or allow the destruction, of any Commonwealth record (as defined in the Archives Act 1983 (Cth)) without the prior written consent of the Customer.
+All Commonwealth records, including any held by subcontractors, must be protected at all times from unauthorised access use by a third party, misuse, damage and destruction. Commonwealth records must be retained for the periods set out in the Archives Act 1983 (Cth)) or delivered to the Customer after the finalisation of this Contract as directed by the Customer.
+The Supplier must ensure that it keeps all records relating to this Contract in accordance with any applicable regulatory or statutory requirements and in any event for a period of at least seven (7) years after the expiration or earlier termination of this Contract.
+The Supplier acknowledges that unauthorised disclosure of security-classified information is an offence. Legislation (including, but not limited to, the Crimes Act 1914 (Cth) and the Criminal Code Act 1995 (Cth)) contains provisions relating to the protection of prescribed official information and sets out the penalties for the unauthorised disclosure of that information.
+Liaison 
+The Supplier must:
+liaise with the Project Officer, or any other person nominated by the Department, as reasonably required by the Customer; and
+comply with all reasonable requests or directions issued by, or from, the Customer. 
+The parties will each nominate one of their Personnel to liaise with each other on day−to−day, routine matters.
+The Supplier must authorise a representative and the Customer will authorise the Project Officer to:
+clarify the operation of, or resolve disagreements about, the terms of this Contract;
+issue, or take receipt of, notices under this Contract; and
+act as their representatives in the dispute processes described in clause 13.
+The Supplier must provide information and reports to the Customer:
+at the times and in the manner required by this Contract; and
+as may reasonably be required by the Customer.
+If the Supplier becomes aware of a change, or proposed change, to its Personnel or the overall structure of its organisation which may impact upon its capacity to deliver the Services, the Supplier must inform the Customer immediately in writing.
+Subcontractors
+With the exception of any approved subcontractors specified in Item 8, the Supplier must not subcontract the performance of any part of the Services without the Customer’s prior written approval.
+The Customer may impose any conditions it considers appropriate when giving its approval under clause 2.4.1.
+The Supplier must make available to the Customer (if requested) details of all subcontractors engaged in the performance of the Services.
+The Supplier acknowledges, and must inform all subcontractors that, the Customer may publicly disclose the names of any subcontractors engaged in the performance of the Services.
+The Supplier must ensure that any subcontract it enters into for the performance of any part of the Services, imposes on the Supplier the requirements set out in the Supplier Pay On-Time or Pay Interest Policy (https://www.finance.gov.au/publications/resource-management-guides/supplier-pay-time-or-pay-interest-policy-rmg-417) as if a reference to a non-corporate Commonwealth entity in that policy is a reference to the Supplier.
+The Supplier must not enter into a subcontract for the performance of any part of the Services with a subcontractor:
+who is a ‘relevant employer’ under the Workplace Gender Equality Act 2012 (Cth) (WGE Act), unless that subcontractor has provided the Supplier with a current letter of compliance from the Workplace Gender Equality Agency;
+listed as a terrorist under section 15 of the Charter of the United Nations Act 1945 (Cth); and 
+that does not have a Valid and Satisfactory Statement of Tax Record if required in accordance with clause 24. 
+that has unethical behaviour and/or deficiencies in performance under prior contracts (including failure to abide by substantive requirements such as confidentiality or conflict of interest provisions).
+If the Supplier receives notification of non-compliance with the WGE Act from a subcontractor approved under this clause 2.4, then the Supplier must immediately provide details of that non-compliance to the Customer.
+The Customer may revoke approval of a subcontractor for performance of Services under this Contract (including any subcontractor identified in Item 8) on any reasonable ground by giving written notice to the Supplier. On receipt of the notice the Supplier must, at its own cost, promptly cease using that subcontractor and arrange their replacement with Personnel or another subcontractor acceptable to the Customer. 
+Subcontracts to which the Payment Times Procurement Connected Policy (PT PCP) applies 
+Not Applicable
+Specified Personnel and Personnel 	
+The Supplier must ensure that the Specified Personnel perform work in relation to the Services in accordance with this Contract.
+If Specified Personnel are unable to perform the work as required under clause 2.6.1, the Supplier must notify the Customer immediately.
+The Supplier must, at the request of the Customer acting in its absolute discretion, remove Personnel (including Specified Personnel) from work in relation to the Services.
+If clause 2.6.2 or clause 2.6.3 applies, the Supplier will provide replacement Personnel acceptable to the Customer at no additional cost and at the earliest opportunity.
+The Supplier is responsible for all payments to its Personnel providing Services under this Contract, including payment by way of salary, remuneration or commissions, bonuses, annual leave, long service leave, personal leave, termination, redundancy, taxes, superannuation or worker's compensation premiums and liabilities.
+Extension of provisions to subcontractors and Personnel
+The Supplier must ensure that:
+its subcontractors and Personnel comply with all relevant requirements of the Contract; and
+any contract entered into in connection with this Contract imposes all relevant requirements of this Contract on the other party. In relation to subcontracts, that agreement must also contain a clause requiring the subcontractor to impose all relevant requirements of this Contract on any secondary subcontractors.
+The Supplier must exercise any rights it may have against any of its subcontractors, Personnel or third parties in connection with a requirement of this Contract in accordance with any direction by the Customer.
+Responsibility of Supplier
+The Supplier is fully responsible for the performance of the Services and for ensuring compliance with the requirements of this Contract, and will not be relieved of that responsibility because of any:
+involvement by the Customer in the performance of the Services;
+subcontracting of the Services or any approval of a subcontractor or imposition of any conditions by the Customer under clause 2.4;
+acceptance by the Customer of Specified Personnel; or
+payment made to the Supplier on account of the Services.
+Conduct of Supplier
+The Supplier must, at all times, act:
+in good faith towards the Customer and its Personnel; and 
+in a manner that maintains the good reputation of the Customer, its Personnel and the Services. 
+The Supplier must not engage in any practice that dishonestly or improperly manipulates the Services with the intention of maximising payments to, or otherwise obtaining a benefit for, the Supplier, a Related Body Corporate, or any other person. 
+No exclusivity
+The Supplier acknowledges that it is not the exclusive provider of services of the type provided under this Contract and that the Customer may, from time to time and at its absolute discretion, procure such services from other service providers or may provide the services itself.
+Key Performance Indicators 
+General 
+The Supplier must ensure that it meets or exceeds the KPIs.
+The Supplier must report on performance against the KPIs and/or Milestones in the manner and at the times specified in Schedule 1. 
+The Supplier acknowledges that the Customer may regularly monitor the Supplier's performance against the KPIs and/or Milestones, including by obtaining independent feedback.
+The Supplier must meet with the Customer to report on the Supplier's performance against the KPIs and/or Milestones in accordance with Schedule 1.
+The Supplier acknowledges that the Customer may assess the appropriateness of the KPIs and/or Milestones and may update the KPIs and/or Milestones from time to time if the Customer reasonably considers it to be appropriate. The Customer will provide the Supplier with reasonable written notice of any such amendments to the KPIs and/or Milestones.
+If the KPIs and/or Milestones are updated in accordance with clause 3.1.5, the Supplier must meet or exceed such updated KPIs and/or Milestones. 
+Assessment of the Services against the KPIs
+If the Customer considers that the Supplier has not met one or more of the KPIs and/or Milestones, the Customer may provide the Supplier with notice of that fact and include reasons for the failure to meet the KPIs and/or Milestones. 
+If the Customer notifies the Supplier that it has not met one or more of the KPIs and/or Milestones or any other obligation or service standard requirement under this Contract, the Supplier must, in accordance with the timeframe specified in the notice: 
+take all necessary steps to rectify the failure, including, if directed by the Customer, re-performance of the Services at the Supplier's cost; 
+give notice to the Customer when the failure has been rectified; and 
+if required by the Customer, allow the Customer to repeat the assessment against the relevant KPI(s) and/or Milestone(s).
+Monitoring and evaluation
+Monitoring performance 
+The Customer will monitor, measure and evaluate the Supplier's performance against the requirements of this Contract in accordance with Schedule 1, including, without limitation, and as relevant, the KPIs and/or Milestones and any representations in the Supplier's response to the request for tender for this Contract.
+For the purposes of clause 4.1.1, the Customer may rely on data collected from any source. 
+The Customer may, at any time it determines, including after the Completion Date, undertake a performance assessment of the Supplier's performance, including against the KPIs and/or Milestones set out in Schedule 1.
+The Customer will consider any mitigating circumstances relating to the Supplier's performance, including a failure to meet a KPI, a Milestone, or other failure to perform the Services. Failure to provide, or inability to secure, adequate and/or appropriately trained resources to deliver the Services will not be considered a mitigating circumstance. 
+If the performance assessment identifies performance issues, the Customer will provide the Supplier with an opportunity to take remedial action. The Customer may require the Supplier to develop a Remediation Plan in accordance with clause 5 to rectify the performance issues. The Customer will monitor the Supplier's implementation of the Approved Remediation Plan.  
+This clause 4.1 does not in any way limit the Customer's rights under this Contract or at law, including rights to take remedial action against the Supplier, arising out of the monitoring, measuring, evaluating or reviewing of the Supplier's performance under this clause 4, or otherwise.
+Evaluation activities 
+The Supplier acknowledges and agrees that:
+evaluation activities may be undertaken by the Customer for the purposes of evaluating the Services, including the Supplier's performance, and may include:
+monitoring, measuring and evaluating the delivery of the Services by the Supplier;
+the Customer, or an independent evaluator nominated by the Customer, interviewing the Supplier's Personnel and any subcontractors; and
+the Supplier giving the Customer, or an independent evaluator nominated by the Customer, access to the Supplier's premises and Materials; and
+the Supplier will fully cooperate with the Customer in relation to all such activities.
+Remediation of underperformance
+Obligation to prepare Remediation Plan 
+If:
+the Supplier fails to meet any one or more KPIs and/or Milestones;
+the Supplier fails to meet a Milestone Date; or 
+the Customer identifies performance issues in the course of a performance assessment conducted in accordance with clause 4.1, 
+the Customer may issue a notice (Remediation Plan Notice) to the Supplier requiring the Supplier to submit a draft Remediation Plan in accordance with the time period specified in the Remediation Plan Notice.
+If the Customer issues a Remediation Plan Notice under clause 5.1.1, the Supplier must, with the time period specified in the Remediation Plan Notice, submit to the Customer a draft Remediation Plan setting out how and when the Supplier will address the underperformance in performing the Services and address, at a minimum, the following items: 
+an analysis of the root cause of the underperformance;
+current mitigations in place to ensure no escalation of the underperformance; 
+the key activities to be completed to resolve the underperformance; 
+the date of completion of the key activities; 
+the resources dedicated to the rectification of the underperformance; 
+plans to ensure there will be no recurrence of the underperformance; and 
+any other items specified in the Remediation Plan Notice.
+If the Supplier submits to the Customer a draft Remediation Plan, the Customer may:
+approve the draft Remediation Plan, in which case the draft Remediation Plan will become the Approved Remediation Plan; or 
+acting reasonably, request amendments to the draft Remediation Plan, in which case the Supplier must make the amendments and resubmit the draft Remediation Plan for the Customer's approval, within two (2) Business Days following receiving the request. If approved by the Customer, the amended draft Remediation Plan will become the Approved Remediation Plan.
+The Supplier must comply with the Approved Remediation Plan. 
+If the Supplier fails to comply with the terms of an Approved Remediation, then the Customer may terminate this Contract under clause 17.2.
+Publicity
+Customer's right to publicise the Services
+The Customer may, by any means, publicise and report on the Services and on the awarding of this Contract to the Supplier, including the Supplier's name, the amounts of any payments made, or expected to be paid to the Supplier, and a description of the Services.
+Acknowledgement and promotion
+The Supplier must market and promote the Services and deal with enquiries relating to the provision of the Services, in accordance with the obligations set out in Schedule 1 and as otherwise required by the Customer during the Term of this Contract. 
+The Supplier must, in all publications, and in all promotional, publicity and advertising Materials or activities of any type undertaken by, or on behalf of, the Supplier relating to the Services or this Contract:
+comply with any promotion and style guidelines issued by the Customer;
+use badging and signage as notified by the Customer;  
+acknowledge the financial and other support the Supplier has received from the Commonwealth; and
+deliver to the Customer (at the Customer's request and the Supplier's cost) copies of all promotional, publicity and advertising Materials that the Supplier has developed for the purposes of this Contract.
+Publicity consent
+If the Supplier photographs, films or records individuals (in any medium) for the purposes of creating promotional, publicity or advertising Materials relating to the Services or this Contract, the Supplier must ensure that each individual consents to:
+participating in the creation of such Material; and 
+the use and publication of such Material (in any medium) by the Customer, the Commonwealth and the Customer's agents (such as any photographer, interviewer, creative agency or media organisation).  
+Fees, allowances and assistance
+Principal obligations of Customer
+Subject to this Contract, the Customer must:  
+pay the fees in the instalments specified in Item 10;
+pay the allowances and meet the costs specified in Item 11;
+make all payments as and when specified in Item 6; and
+provide facilities and assistance as specified in Item 12.
+Payment
+The Supplier must provide a correctly rendered invoice to the Customer for the fees in accordance with the requirements in Item 6. 
+The Customer will only be liable to make payments under clause 7.1.1 subject to:
+the receipt of a correctly rendered invoice for an amount properly due under this Contract; 
+the claim for payment being accompanied by any other relevant documentation necessary to establish, to the Customer's reasonable satisfaction, that the claim for the particular Milestone Payment is in accordance with Schedule 1 of this Contract; and
+completion, to the Customer's reasonable satisfaction, of the relevant part of the Services to which the payment relates.
+Not Applicable
+Not Applicable 
+Not Applicable
+Customer’s rights to defer payment
+The Customer will be entitled (in addition and without prejudice to any other right it may have) to defer payment or reduce the amount of any payment if and for so long as: 
+the Supplier has not completed, to the satisfaction of the Customer, that part of the Services to which the payment relates; or 
+the Supplier is otherwise in breach of its requirements under this Contract.
+Taxes, duties and government charges
+Except as provided by this clause 7.4, the Supplier must pay all taxes, duties and government charges imposed or levied in Australia or overseas in connection with the performance of this Contract.
+Unless otherwise indicated, the fees and all other consideration for any supply made under this Contract is exclusive of any GST imposed on the supply.
+If one party (the supplier) makes a taxable supply to the other party (the recipient) under this Contract, on receipt of a tax invoice from the supplier, the recipient will pay without setoff an additional amount to the supplier equal to the GST imposed on the supply in question.
+No party may claim or retain from the other party any amount in relation to a supply made under this Contract for which the first party can obtain an input tax credit or decreasing adjustment.
+Superannuation
+This Contract is entered into on the understanding that the Customer is not required to make any superannuation contributions in connection with this Contract, unless stated to the contrary in Item 10.
+Recovery of overpayment
+If, at any time, an overpayment occurs for any reason (including where an invoice is found to have been incorrectly rendered after payment) then this amount must be repaid to the Customer within 20 Business Days of a written notice from the Customer, or dealt with as directed in writing by the Customer.
+An overpayment may be recovered from the Supplier, including by offsetting that overpayment against any amount subsequently due to the Supplier under this Contract or any other arrangement between the parties.
+If an overpayment is not repaid to the Customer, the General Interest Charge Rate is payable on the amount after the expiry of the 20 Business Days' notice referred to in clause 7.6.1, until the amount is paid in full.
+An amount owed to the Customer under clause 7.6.1 and any interest amount owed under clause 7.6.3 is recoverable by the Customer as a debt due to the Customer by the Supplier without further proof of the debt.
+Interest 
+Not Applicable 
+Not Applicable 
+Not Applicable 
+Intellectual Property Rights
+Use of Commonwealth Material
+The Customer must provide Commonwealth Material to the Supplier as specified in Item 13.
+The Customer grants (or will procure) a royalty-free, non-exclusive licence for the Supplier to use, reproduce and adapt the Commonwealth Material solely for the purposes of providing the Services.
+The Supplier must use the Commonwealth Material strictly in accordance with any conditions or restrictions set out in Item 13, and any direction from the Customer.
+Rights in Contract Material
+Intellectual Property Rights in all Contract Material vests or will vest in the Customer.
+Clause 8.2.1 does not affect the ownership of Intellectual Property Rights in:
+any Commonwealth Material incorporated in Contract Material; or
+any Existing Material.
+The Supplier grants to (or will procure for) the Customer a perpetual, irrevocable, royalty-free, world-wide, non-exclusive licence (including a right of sub-licence) to use, reproduce, adapt, modify, perform, distribute, communicate and exploit any Existing Material for any purpose.   
+The Supplier acknowledges and agrees that the licence granted in clause 8.2.3 includes a right for the Customer to licence the Existing Material to the public under an Open Access Licence.
+The Supplier must, on request by the Customer, create, sign, execute or otherwise deal with any document necessary or desirable to give effect to this clause 8.2.
+The Supplier warrants that:
+it is entitled; or
+it will be entitled at the relevant time,
+to deal with the Intellectual Property Rights in the Contract Material in the manner provided for in this clause 8.2.
+Moral Rights 
+In this clause 8.3:
+Where the Supplier is a natural person and the author of the Contract Material, the Supplier consents to the performance of the Permitted Acts by the Customer or any person claiming under or through the Customer (whether occurring before or after the consent is given).
+Where clause 8.3.2 does not apply, the Supplier must obtain from each author of any Contract Material a written consent which extends directly or indirectly to the performance of the Permitted Acts by the Customer or any person claiming under or through the Customer (whether occurring before or after the consent is given) and, on request, to provide the executed original of any such consent to the Customer.
+This clause 8.3 does not apply to any Commonwealth Material incorporated in the Contract Material.
+Confidential Information 
+Confidential Information not to be disclosed
+Subject to clause 9.3, a party must not, without the prior written consent of the other party, disclose any Confidential Information of the other party to a third party.
+In giving written consent to the disclosure of Confidential Information, a party may impose such conditions as it thinks fit, and the other party agrees to comply with these conditions.
+Written undertakings
+The Supplier must, on request by the Customer at any time, to arrange for the Personnel to give a written undertaking in a form acceptable to the Customer relating to the use and non-disclosure of Confidential Official Information.
+If the Supplier receives a request under clause 9.2.1, it must promptly arrange for all such undertakings to be given.
+Exceptions to obligations
+The obligations on the parties under this clause 9 will not be taken to have been breached to the extent that Confidential Information:
+is disclosed by a party to its Personnel to enable that party to comply with obligations, or to exercise rights, under this Contract;
+is disclosed to a party's internal management personnel, solely to enable effective management or auditing of Contract related activities;
+is disclosed by the Customer to the responsible Minister;
+is disclosed by the Customer in response to a request by a House or a Committee of the Parliament of the Commonwealth of Australia or the Parliament of the State or Territory, the Commonwealth Ombudsman, or the Australian National Audit Office;
+is shared by the Customer within the Customer's organisation, or with another agency, where this serves the Commonwealth's legitimate interests;
+is authorised or required by law to be disclosed; or 
+is in the public domain otherwise than due to a breach of this clause 9.
+Period of confidentiality
+The obligations under this clause 9 continue, notwithstanding the expiry or termination of this Contract:
+in relation to an item of information described in Item 15, for the period set out in respect of that Item; and 
+in relation to any information which the parties agree in writing after the Commencement Date is to constitute Confidential Information for the purposes of this Contract, for the period agreed by the parties in writing in respect of that information. 
+No reduction in privacy obligations
+Nothing in this clause 9 derogates from any obligation which either party may have either under relevant privacy Legislation and standards, including the Privacy Act as amended from time to time, or under this Contract, in relation to the protection of Personal Information.
+Security 
+Interpretation
+In this clause 10 regardless of whether or not the first letter of any word is capitalised, 'asset', 'Australian Government Information Security Manual', 'confidentiality', 'conflict of interest', 'ICT system', 'information security', 'need-to-know', 'personnel security', 'physical security', 'protective security', 'resources', 'security classified information', 'security breach', 'security clearance' and 'security incident', have the meaning given to them in the Protective Security Policy Framework. 
+Compliance with PSPF
+The Supplier must, and must ensure the Supplier's Personnel, comply with:
+the security requirements detailed in the Protective Security Policy Framework as minimum standards (to the extent applicable to the Services);
+any security requirements specified at Item 16; and
+any additional security requirements notified by the Customer from time to time, including any changes to the requirements referred to in this clause 10.2.1. Such other security requirements must be complied with from the date specified in the notice, or if none is specified, within five Business Days of receipt of the notice.
+Supplier's security obligations 
+The Supplier and its Personnel who require access to Official Information and/or the Customer's Assets in order to perform their role, comply with obligations, or to exercise rights, under this Contract must: 
+have and maintain an appropriate security clearance as specified in Item 16; and
+attend any security training provided by the Customer.  
+The Supplier must ensure that Personnel without the required security clearance do not access Official Information and/or the Customer's Assets.  
+The Supplier acknowledges that if any Supplier Personnel loses their security clearance or causes a Security Incident, the Department may:
+after consultation with the Supplier, require the replacement of that person; or 
+immediately terminate this Contract for cause under clause 17.2.  
+The Supplier must not, and ensure its Personnel do not, perform the Services outside Australia without the Customer’s prior written approval.
+Official Information
+In relation to Official Information, the Supplier must:
+if and when requested by the Customer, arrange for it and its Personnel to promptly execute a declaration of interest and deed of non-disclosure, in a form reasonably required by the Customer, relating to the use and non-disclosure of Official Information in connection with the Contract;
+promptly notify and disclose to the Customer any conflict of interest affecting it or its Personnel or subcontractors that may impact on security in the performance of the Supplier's obligations with respect to Official Information under the Contract;
+promptly inform, and keep informed, its Personnel in respect of all of the Customer's security requirements and the Supplier's security obligations under the Contract, including that the obligation to maintain confidentiality of Official Information is ongoing (notwithstanding termination or expiry of this Contract or the Personnel's involvement with the Contract); 
+ensure that its Personnel have and use systems that comply with all applicable requirements of the Australian Government Information Security Manual (https://www.asd.gov.au/cyber-security), for the electronic processing, storage, transmission and disposal of Official Information; 
+ensure that its Personnel have and use systems that comply with all applicable requirements of the Australian Signals Directorate's Strategies to Mitigate Cyber Security Incidents (https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/strategies-mitigate-cyber-security-incidents); and 
+implement, and ensure that its Personnel implement, appropriate security procedures in compliance with its obligations under this clause 10 and if, and when requested by the Customer, provide details of such procedures to the Customer. 
+Security classification
+Unless otherwise notified by the Customer, the highest level of security classification of Official Information that the Supplier will have access to under this Contract is that specified in Item 16. 
+Security checks
+The Customer may undertake any security checks it considers appropriate of the Supplier or its Personnel.
+Security breaches
+The Supplier must notify the Customer immediately on becoming aware of any actual or suspected Security Incident or Cyber Incident. 
+The Supplier agrees that if a Security Incident or Cyber Incident occurs, the Supplier will immediately comply with all directions and procedures of the Customer in order to address the Security Incident or Cyber Incident, including by:
+notifying the Australian Cyber Security Centre, or any other relevant body, as required by the Customer;
+obtaining evidence about how, when and by whom the Supplier's information system and/or the Customer Data has or may have been compromised, providing it to the Customer on request, and preserving and protecting that evidence for a period of up to 12 months;
+implementing any mitigation strategies to reduce the impact of the Security Incident or Cyber Incident or the likelihood or impact of any future similar incident; and
+preserving and protecting Customer Data (including as necessary reverting to any backup or alternative site or taking other action to recover Customer Data).
+The Supplier acknowledges that if any Supplier Personnel causes a Security Incident or Cyber Incident, the Customer may immediately terminate this Contract for fault under clause 17.2.
+Consequences of breach
+The Supplier acknowledges that any failure to fully comply with any of its obligations under clauses 9 and 10 may, for the purposes of clause 17.2.1, be treated by the Customer in its absolute discretion as a failure that is not capable of remedy.
+Dealing with Copies and access to documents
+Actions at end of Contract
+The Supplier must, on expiration or termination of this Contract, deal with all Copies as directed by the Customer, subject to any requirement of law binding on the Supplier.
+Access to documents 
+In this clause 11.2, 'document' and 'Commonwealth contract' have the same meaning as in the Freedom of Information Act 1982 (Cth).
+The Supplier acknowledges that this Contract is a Commonwealth contract.
+Where the Customer has received a request for access to a document created by, or in the possession of, the Supplier or any subcontractor that relates to the performance of this Contract (and not to the entry into this Contract), the Customer may at any time by written notice require the Supplier to provide the document to the Customer and the Supplier must, at no additional cost to the Customer, promptly comply with the notice. 
+The Supplier must include in any subcontract relating to the performance of this Contract provisions that will enable the Supplier to comply with its obligations under this clause 11.2.
+Liability
+Proportionate liability regimes excluded
+To the extent permitted by law, the operation of any legislative proportionate liability regime is excluded in relation to any claim against the Supplier under or in connection with this Contract.
+Joint and several liability
+To the extent permitted by law, where more than one entity is bound by this Contract as the Supplier (including where the Supplier is a partnership), each of those entities is jointly and severally liable for the performance of all of Supplier's obligations under this Contract.  
+Indemnity
+The Supplier indemnifies the Customer from and against any:
+cost or liability incurred by the Customer;
+loss of or damage to property of the Customer; or
+loss or expense incurred by the Customer in dealing with any claim against it including legal costs and expenses on a solicitor/own client basis and the cost of time spent, resources used or disbursements paid by the Customer,
+arising from either:
+a breach by the Supplier of this Contract; or
+an act or omission involving fault on the part of the Supplier or its Personnel or subcontractors in connection with this Contract.  
+The Supplier’s liability to indemnify the Customer under clause 12.3.1 will be reduced proportionately to the extent that any act or omission involving fault on the part of the Customer or its Personnel contributed to the relevant cost, liability, loss, damage or expense.
+The right of the Customer to be indemnified under this clause 12.2 is in addition to, and not exclusive of, any other right, power or remedy provided by law, but the Customer is not entitled to be compensated in excess of the amount of the relevant cost, liability, loss, damage or expense.
+In this clause 12, 'fault' means any negligent or unlawful act or omission or wilful misconduct, including fraud.  
+Dispute resolution
+Procedure for dispute resolution
+For any dispute arising under this Contract, the parties agree that its representatives will, at all times, act with complete propriety, fairly and in accordance with the highest professional standards.  Both parties agree to deal with claims promptly, not causing unnecessary delay and act ethically and cooperatively to resolve disputes.
+For any dispute arising under this Contract both the Supplier and the Customer agree to comply with paragraphs (a) to (f) of this clause 13.1 sequentially:
+The Project Officer and the Supplier will try to settle the dispute by direct negotiation.
+If not resolved within five (5) Business Days, the party claiming that there is a dispute under this Contract will give the other party a notice setting out the nature of the dispute and propose a solution. The date the dispute notice is issued will be the Notice Date.
+Within ten (10) Business Days of the Notice Date, each Contract Manager will nominate a more senior representative (Representative) who has not had prior direct involvement in the dispute. Unless the proposed solution is acceptable to both Representatives, the Representatives will meet within ten (10) Business Days of the Notice Date and try to settle the dispute by direct negotiation.
+Failing settlement within twenty (20) Business Days of the Notice Date, unless the parties agree to continue the mediation process for a further period agreed by the parties, the Customer will, without delay, refer the dispute to an appropriately qualified mediator agreed by the Representatives.  If the parties are not able to agree on a mediator, the Customer will refer the dispute to the chairperson of an accredited mediation organisation to appoint a mediator, for mediation to commence within thirty (30) Business Days of the Notice Date or such other period as agreed by the parties.
+For the mediation process, both parties agree to appoint nominees who are available to attend the mediation as a priority activity and have the authority to bind the relevant party. The nominees must act in good faith to genuinely attempt to resolve the dispute.
+If the dispute is not resolved within sixty (60) Business Days of the Notice Date, either the Supplier or the Customer may commence legal proceedings or, by agreement, continue the mediation process for a period agreed by the parties.
+Costs
+The costs of a mediator will be shared equally between the parties. The Customer and the Supplier will otherwise each bear their own costs associated with the dispute resolution.
+Continued performance
+Despite the existence of a dispute, the Supplier will (unless requested in writing by the Customer not to do so) continue its performance under this Contract.
+Exemption
+This procedure for dispute resolution does not apply to:
+action by the Customer under or purportedly under clause 17.1;
+action by either party under or purportedly under clause 17.2; or
+legal proceedings by either party seeking urgent interlocutory relief.
+Complaints
+Government Procurement (Judicial Review) Act 2018
+The Government Procurement (Judicial Review) Act 2018 protects the rights of suppliers or potential suppliers to government agencies.
+Please refer to the Department of Education Complaints website (https://www.education.gov.au/about-department/contact-us/complaints) for guidance on how you can lodge a complaint under the Act, or to lodge a general procurement complaint.
+Notification of Significant Events
+Notification of Significant Events
+The Supplier must immediately issue the Customer a Notice on becoming aware of a Significant Event.
+The Notice issued under clause 15.1.1 must provide a summary of the Significant Event, including the date that it occurred and whether any Specified Personnel or other personnel engaged in connection with the Goods and/or Services were involved.
+The Customer may notify the Supplier in writing that an event is to be considered a Significant Event for the purposes of this clause, and where this occurs the Supplier must issue a Notice under clause 15.1.1 in relation to the event within three (3) Business Days of being notified by the Customer.
+Where reasonably requested by the Customer, the Supplier must provide the Customer with any additional information regarding the Significant Event within three (3) Business Days of the request.
+If requested by the Customer, the Supplier must prepare a draft remediation plan and submit that draft plan to the Customer’s Contract Manager for approval within ten (10) Business Days of the request.
+A draft remediation plan prepared by the Supplier under clause 15.1.5 must include the following information:
+how the Supplier will address the Significant Event in the context of the Goods and/or Services, including confirmation that the implementation of the remediation plan will not in any way impact on the delivery of the Goods and/or Services or compliance by the Supplier with its other obligations under the Contract; and
+how the Supplier will ensure events similar to the Significant Event do not occur again; and
+any other matter reasonably requested by the Customer.
+The Customer will review the draft remediation plan and either approve the draft remediation plan or provide the Supplier with the details of any changes that are required. The Supplier must make any changes to the draft remediation plan reasonably requested by the Customer and resubmit the draft remediation plan to the Customer for approval within three (3) Business Days of the request unless a different timeframe is agreed in writing by the Customer. This clause 15.1.7 will apply to any resubmitted draft remediation plan.
+Without limiting its other obligations under the Contract, the Supplier must comply with the remediation plan as approved by the Customer. The Supplier agrees to provide reports and other information about the Supplier’s progress in implementing the remediation plan as reasonably requested by the Customer.
+A failure by the Supplier to comply with its obligations under this clause will be a material breach of the Contract. The Customer’s rights under this clause are in addition to and do not otherwise limit any other rights the Customer may have under the Contract. The performance by the Supplier of its obligations under this clause will be at no additional cost to the Customer.
+National Anti-Corruption Commission Act 2022 (Cth) Requirements
+NACC Act requirements
+The Supplier acknowledges that in providing the Goods and/or Services to the Customer under the Contract, it is a contracted service provider for the purposes of the National Anti‑Corruption Commission Act 2022 (Cth) (NACC Act).
+The Supplier must comply with any reasonable request, policy or direction issued by the Customer and otherwise cooperate with the Customer in relation to any action taken by the Customer required or authorised by the NACC Act.
+Termination or reduction in scope of Services
+Termination for convenience
+The Customer may by notice, at any time and in its absolute discretion, terminate this Contract or reduce the scope of the Services immediately.
+The Supplier must, on receipt of a notice of termination or reduction:
+stop or reduce work as specified in the notice;
+take all available steps to minimise loss resulting from that termination or reduction; and
+continue work on any part of the Services not affected by the notice.
+The Customer's liability to pay under this clause 17.1 is subject to the Supplier's strict compliance with this clause 17.1. 
+In the event of termination under this clause 17.1.1:
+the Customer will be liable only to:
+subject to clause 17.1.4.b, make any payments that are payable under this Contract to the Supplier before the effective date of termination;  
+reimburse any expenses the Supplier unavoidably incurs relating entirely to Services not covered under clause 17.1.4.a.i, subject to the Supplier's full and proper substantiation of those expenses to the Customer's complete satisfaction; and
+any payments that are payments in advance will, as determined by the Customer at its absolute discretion, abate to the extent that they relate to the conduct of the Services after the date on which the termination takes effect; 
+The Customer will not be liable to pay amounts under clauses 17.1.4.a.i and 17.1.4.a.ii which would, added to any fees already paid to the Supplier under this Contract, together exceed the fees set out in Item 10.
+In the event of a reduction in the scope of the Services under this clause 17.1.1, the Customer’s liability to pay fees or allowances, meet costs or provide facilities and assistance under clause 7 will be reduced to reflect the reduced costs incurred by the Supplier in providing the remaining Services, unless otherwise agreed in writing by the parties.  
+The Supplier will not be entitled to compensation for loss of prospective profits.
+Termination for fault
+If a party fails to satisfy any of its obligations under this Contract, then the other party - if it considers that the failure is:
+not capable of remedy - may, by notice, terminate this Contract immediately; or
+capable of remedy - may, by notice, require that the failure be remedied within the time specified in the notice and, if not remedied within that time, may terminate this Contract immediately by giving a second notice.
+The Customer may also by notice terminate this Contract immediately (but without prejudice to any prior right of action or remedy which either party has or may have) if the Supplier:
+being a corporation – subject to any applicable requirement of the Corporations Act 2001 (Cth), comes under one of the forms of external administration referred to in chapter 5 of the Corporations Act 2001 (Cth), or has an order made against it for the purpose of placing it under external administration; or
+being an individual - becomes bankrupt or enters into a scheme of arrangement with creditors.
+Not Applicable 
+Not Applicable
+Not Applicable
+Notices
+Format, addressing and delivery
+A notice under this Contract is only effective if it is in writing, and dealt with as follows:
+if given by the Supplier to the Customer - addressed to the Project Officer at the address specified in Item 18 or as otherwise notified by the Customer; or
+if given by the Customer to the Supplier - given by any of the Customer’s Personnel to any of the Supplier’s Personnel.
+A notice is to be:
+signed by the person giving the notice and delivered by hand; or
+signed by the person giving the notice and sent by pre-paid post; or
+transmitted electronically by the person giving the notice by electronic mail.
+When effective
+A notice is deemed to be effected:
+if delivered by hand - upon delivery to the relevant address;
+if sent by post - upon delivery to the relevant address;
+if transmitted electronically - upon actual receipt by the addressee.
+A notice received after 5.00 pm, or on a day that is not a Business Day in the place of receipt, is deemed to be effected on the next Business Day in that place.
+Modern slavery
+Not Applicable
+Definitions
+In this clause 19:
+The Supplier must take reasonable steps to identify, assess and address risks of Modern Slavery practices in the operations and supply chains used in the provision of the Services.
+If at any time the Supplier becomes aware of Modern Slavery practices in the operations and supply chains used in the performance of this Contract, the Supplier must as soon as reasonably practicable take all reasonable action to address or remove these practices, including where relevant by addressing any practices of other entities in its supply chains.
+Australian Industry Participation Plan
+Not Applicable 
+Indigenous Procurement Policy 
+Indigenous Procurement Policy
+It is Commonwealth policy to stimulate Indigenous entrepreneurship and business development, providing Indigenous Australians with more opportunities to participate in the economy. 
+The Supplier must use its reasonable endeavours to increase its: 
+purchasing from Indigenous Enterprises; and 
+employment of Indigenous Australians, 
+in the delivery of the Services.
+Purchases from Indigenous enterprises may be in the form of engagement of an Indigenous Enterprise as a subcontractor, and use of Indigenous suppliers in the Supplier’s supply chain. 
+Reporting ^optional provision where the contract is not a High Value Contract^
+The Supplier must provide written reports and evidence of its compliance with clause 21.1 every year during the Term of this Contract. 
+Contract value exceeding $7.5 million during the term ^optional provision where the contract is not a High Value Contract at commencement^
+If at any time during the Term of this Contract the value of this Contract exceeds $7.5 million (GST inclusive), then this Contract will become subject to the Indigenous participation requirements for the purposes of the Indigenous Procurement Policy, in which case the Supplier must:
+within 20 Business Days of the date from which this Contract value exceeds $7.5 million, develop an Indigenous Participation Plan (as that term is defined in the Indigenous Procurement Policy) that addresses: 
+how the Supplier will meet the Mandatory Minimum Indigenous Participation (MMR) requirements for the Indigenous Procurement Policy;
+the Supplier’s current rate of Indigenous employment and supplier use; 
+the Supplier’s commitment to Indigenous participation; and 
+if any part of this Contract is being or will be delivered in a Remote Area (as that term is defined in the Indigenous Procurement Policy), how the Supplier will ensure that its provision of the Services will deliver significant Indigenous employment or supplier use outcomes in that Remote Area; and
+submit the draft Indigenous Participation Plan to the Customer for its review and approval.
+Upon approval of the draft Indigenous Participation Plan under this clause 21.3, the Supplier must in performing its obligations under this Contract:
+comply with the Indigenous Participation Plan;
+report against its compliance with the Indigenous Participation Plan quarterly during the remainder of the term and in accordance with any requirements of the Customer, including but not limited to online submission; and 
+comply with any directions issued by the Customer in relation to the Supplier’s implementation of the Indigenous Participation Plan.
+Indigenous Procurement Policy ^ High Value Contracts only^
+Application and definitions 
+In this clause:
+It is Commonwealth policy to stimulate Indigenous entrepreneurship and business development, providing Indigenous Australians with more opportunities to participate in the economy. 
+The Supplier must use its reasonable endeavours to increase its:
+purchasing from Indigenous Enterprises; and 
+employment of Indigenous Australians, 
+in the delivery of the Services.
+Purchases from Indigenous enterprises may be in the form of engagement of an Indigenous Enterprise as a subcontractor, and use of Indigenous suppliers in the Supplier's supply chain.
+Without limiting clause 22.1.3, the Supplier must comply with the Indigenous Participation Plan.
+The Supplier must submit a written report to the Customer via the IPPRS on its compliance with the Indigenous Participation Plan to the Customer:
+at least once every quarter during the Term of this Contract;
+within 5 Business Days after the Completion Date (End of Term Report); and
+in accordance with any requirements of the Customer, including but not limited to online submission.
+The End of Term Report must identify whether the Supplier:
+met the Mandatory Minimum Indigenous Participation (MMR) requirements specified in the Indigenous Participation Plan; and
+otherwise complied with the Indigenous Participation Plan.
+If the Supplier did not meet the Mandatory Minimum Indigenous Participation Requirements (MMR) or did not comply with the Indigenous Participation Plan it must provide an explanation for its non-compliance.
+Throughout the Term of this Contract, the Supplier is responsible for managing the Supplier’s access to the IPPRS including by managing the:
+enabling of its authorised Personnel’s access; and 
+disabling of its authorised Personnel’s access.
+The Supplier must comply with all reasonable directions issued by the Customer in relation to the Supplier’s implementation of the Indigenous Participation Plan.
+If the Customer considers, in its absolute discretion at any time during the Term of this Contract, that it has concerns in relation to the Supplier’s:
+compliance with the Indigenous Participation Plan; or 
+overall ability to meet the Mandatory Minimum Indigenous Participation Requirements (MMR) as set out in the Indigenous Participation Plan, 
+the Customer may require that the Supplier provide additional detail in relation to its implementation of and overall ability to comply with the Indigenous Participation Plan. 
+Without limiting its other rights under this Contract or at law, any material failure by the Supplier to: 
+implement the Indigenous Participation Plan; or 
+comply with a direction issued by the Customer under clause 22.1.9,
+will be a breach of this Contract, and the Customer may terminate this Contract in accordance with clause 17.2.
+Notwithstanding any other clause of this Contract, the Supplier acknowledges and agrees that the reports it submits under this clause 22: 
+will be recorded in the IPPRS, a central database that is able to be accessed by Commonwealth entities and may be made publicly available; 
+will not be considered to be the Supplier's Confidential Information; and 
+may be used by Commonwealth entities for any purpose, including for evaluation of an offer by the Supplier to provide goods and/or services to a Commonwealth entity.
+Indigenous Procurement Policy 
+Indigenous Procurement Policy
+Not Applicable 
+Shadow Economy
+Definitions
+In this clause 24:
+Obligations
+The Supplier warrants that at the Commencement Date, it holds a Valid and Satisfactory Statement of Tax Record.
+The Supplier must hold a Valid and Satisfactory Statement of Tax Record at all times during the Term of this Contract and, on request by the Customer, provide to the Customer a copy of any such Statement of Tax Record.
+Without limiting its other rights under this Contract or at law, any failure by the Supplier to comply with the requirements outlined in clauses 24.2.1 and 24.2.2 will be a breach of this Contract. 
+The Supplier must ensure that any first tier subcontractor engaged to deliver goods and/or services with an estimated value of over $4 million (GST inclusive) holds a Valid and Satisfactory Statement of Tax Record at all times during the term of the relevant subcontract. 
+The Supplier must retain a copy of any Statement of Tax Record held by any first tier subcontractor in accordance with clause 24.2.4 and must, on request by the Customer, provide to the Customer a copy of any such Statement of Tax Record.
+The Supplier warrants that in relation to any first tier subcontractor it has engaged to deliver the Services with an estimated value of over $4 million (GST inclusive) that the Supplier either:
+provided a Valid and Satisfactory Statement of Tax Record for the subcontractor as part of its response for the approach to market that resulted in the entry of this Contract; or
+holds a Satisfactory Statement of Tax Record for the subcontractor that was Valid at the time of entry into the subcontract by the Supplier and the subcontractor.
+If the Supplier, is a partnership, the Supplier will ensure that if a new partner joins the partnership that a Valid and Satisfactory Statement of Tax Record for the partner is provided to the Customer as soon as possible after they become a partner to the partnership.
+Work health and safety
+General
+The Supplier must, in carrying out this Contract, comply with:
+all relevant Legislation, codes of practice and national standards relating to work health and safety, including in relation to consultation, representation and participation; and
+all applicable policies and procedures relating to work health and safety,
+including those that apply to the Customer’s premises when using those premises.
+The Supplier acknowledges that it will meet its obligations under this clause 25 solely at its own cost and expense, and without charge to or reimbursement from the Customer or the Commonwealth. 
+In the event of any inconsistency between any of the policies and procedures referred to in clause 25.1.1, the Supplier will comply with those policies and procedures that produce the highest level of health and safety.
+Work health and safety – WHS Management Plan
+Not Applicable
+Privacy 
+Supplier's obligations in relation to privacy 
+The Supplier acknowledges that it is a 'contracted service provider' within the meaning of section 6 of the Privacy Act, and must in respect of the performance of the Services:
+use or disclose Personal Information obtained during the course of performing the Services, only for the purposes of this Contract or where otherwise permitted under the Privacy Act
+maintain reasonable safeguards against loss, unauthorised access, use, modification or disclosure and other misuse of Personal Information held in connection with this Contract;
+not do any act or engage in any practice that would breach an APP if done or engaged in by an agency;
+except where this clause 26 expressly requires the Supplier to comply with an APP that applies only to an organisation, carry out and discharge the obligations contained in the APPs as if it were an agency under the Privacy Act;
+to co-operate with reasonable demands or inquires made by the Australian Information Commissioner or the Customer in relation to the management of Personal Information;
+notify individuals whose Personal Information the Supplier holds that complaints about the Supplier’s acts or practices may be investigated by the Australian Information Commissioner who has power to award compensation against the Supplier in appropriate circumstances;
+unless expressly authorised or required under this Contract, not engage in any act or practice that would breach:
+APP 7 (direct marketing);
+APP 9 (adoption, use or disclosure of government related identifiers); or 
+Any registered APP code that is applicable to the Supplier;
+to the extent required by law and in performing this Contract, comply with the APPs and in particular Australian Privacy Principle 12 relating to access to records;
+immediately notify the Customer if the Supplier becomes aware of a breach or possible breach of any of the obligations contained in, or referred to in, this clause 26, whether by the Supplier or any subcontractor;
+not to transfer relevant Personal Information outside of Australia, or to allow parties outside Australia to have access to it, without the Customer's written prior consent;
+comply with any directions, rules, guidelines, determinations or recommendations of the Australian Information Commissioner, to the extent that they are not inconsistent with the requirements of this clause 26; 
+consent to the Supplier’s name being published in reports by the Information Commissioner; and
+ensure that any of the Supplier's Personnel who are required to deal with Personal Information for the purposes of this Contract are made aware of, and undertake in writing to observe, the APPs (or a registered APP code, where applicable), and the Supplier's other obligations set out in this clause 26.
+The Supplier will not, by reason of this clause 26, be bound by any provision of the Privacy (Australian Government Agencies – Governance) APP Code 2017.
+Unless such act or practice is expressly authorised by this Contract, no clause in this Contract will be interpreted so as to authorise the Supplier or its subcontractors to engage in an act or practice that would breach an APP if done or engaged in by the Customer.
+The Supplier must immediately notify the Project Officer if it becomes aware:
+of a breach or possible breach of any of its obligations under this clause 26;
+that an Eligible Data Breach in relation to Personal Information received, created or held by the Supplier for the purposes of this Contract has or may have occurred;
+that a disclosure of Personal Information may be required or authorised by law; or
+of an approach to the Supplier by the Australian Information Commissioner or by an individual claiming that their privacy has been interfered with.
+Where one party notifies the other party that an Eligible Data Breach in relation to Personal Information received, created or held by the Supplier for the purposes of this Contract has or may have occurred, the Supplier must:
+carry out an assessment in accordance with the requirements of the Privacy Act; 
+take all reasonable action to mitigate the risk of the Eligible Data Breach causing serious harm to any of the individuals to whom the Personal Information relates; 
+take all other action necessary to comply with the requirements of the Privacy Act (including preparing a statement for the Australian Information Commissioner and notifying affected individuals about the Eligible Data Breach where required); and
+take any other action as reasonably directed by the Customer or the Australian Information Commissioner.
+The Supplier must ensure that any subcontract entered into for the purpose of this Contract contains provisions to ensure that the subcontractor has the same awareness and obligations as the Supplier under this clause 26 (including the requirements in relation to subcontracts).
+Commonwealth Supplier Code of Conduct
+Compliance with the Commonwealth Supplier Code of Conduct
+For the purposes of this clause, ‘Commonwealth Supplier Code of Conduct’ or ‘Code’ means the Commonwealth Supplier Code of Conduct, as published on 1 July 2024, as updated from time to time.
+The Supplier must comply with, and ensure that its Personnel and subcontractors comply with, the Code in connection with the performance of this Contract.
+The Supplier must:
+periodically monitor and assess its, and its Personnel’s and subcontractors’ compliance with the Code; and
+on request from the Customer, promptly provide information regarding:
+the policies, frameworks, or systems it has established to monitor and assess compliance with the Code; and
+the Supplier’s compliance with clause 27.1.2.
+The Supplier must immediately issue the Customer a notice on becoming aware of any breach of clause 27.1.2. The notice must include a summary of the breach, the date that the breach occurred, and details of the Personnel and subcontractors involved.
+If the Customer identifies a possible breach of clause 27.1.2, it may issue the Supplier a notice, and the Supplier must, within three (3) Business Days of receiving the notice, either:
+if the Supplier considers a breach has not occurred: advise the Customer that there has not been a breach and provide information supporting that determination; or
+if the Supplier considers that a breach has occurred: issue a notice under clause 27.1.4 and otherwise comply with its obligations under this clause 27.
+Notwithstanding clause 27.1.5, a Customer may notify the Supplier in writing that it considers that the Supplier has breached clause 27.1.2, in which case the Supplier must issue a notice under clause 27.1.4 and otherwise comply with its obligations under this clause 27.
+A failure by the Supplier to comply with its obligations under any part of this clause will be a material breach of the Contract.
+Nothing in this clause or the Code limits, reduces, or derogates from the Supplier’s other obligations under the Contract. The Customer’s rights under this clause are in addition to and do not otherwise limit any other rights the Customer may have under the Contract. The performance by the Supplier of its obligations under this clause will be at no additional cost to the Customer.
+The Supplier agrees that the Customer or any other Commonwealth agency may take into account the Supplier’s compliance with the Code in any future approach to market or procurement process.
+General provisions and compliance with laws and Commonwealth policies
+Workplace Gender Equality 
+The Supplier must comply with its obligations, if any, under the Workplace Gender Equality Act 2012 (Cth) (WGE Act).
+If the Supplier becomes non-compliant with the WGE Act during the Term of this Contract, the Supplier must promptly notify the Customer.
+The Supplier must provide a current letter of compliance from the Workplace Gender Equality Agency within 18 months from the Commencement Date and, following this, annually to the Customer.
+Compliance with the WGE Act does not relieve the Supplier from its responsibility to comply with its other obligations under this Contract.
+ Web accessibility 
+In this Contract:
+In providing the Services and unless otherwise notified by the Customer, the Supplier must comply with the Double A (medium standard) of web accessibility in accordance with the Web Content Accessibility Guidelines.
+In providing the Services, the Supplier must comply with any reasonable web accessibility requirements notified by the Customer from time to time, and any web accessibility requirements identified in Item 23.
+The Customer may, by written notice, request the Supplier engage an independent party to assess whether the Services are compliant with Double A (medium standard) of web accessibility in accordance with the Web Content Accessibility Guidelines. The Supplier will be liable for the cost of the independent assessment.
+Child safety
+In this clause: 
+Option 1
+Not Applicable
+Not Applicable
+Option 2
+The Supplier must:
+comply with all Relevant Legislation relating to the employment or engagement of Child-Related Personnel in relation to the Services, including all necessary Working With Children Checks however described; and
+ensure that Working With Children Checks obtained in accordance with this clause 28.3.4 remain current and that all Child-Related Personnel continue to comply with all Relevant Legislation for the duration of their involvement in the Services.
+The Supplier must in relation to the Services:
+implement the National Principles for Child Safe Organisations;
+ensure that all Child-Related Personnel implement the National Principles for Child Safe Organisations;
+complete and update, at least annually, a risk assessment to identify the level of responsibility for Children and the level of risk of harm or abuse to Children;
+put into place and update, at least annually, an appropriate risk management strategy to manage risks identified through the risk assessment required by this clause 28.3.5;
+provide training and establish a compliance regime to ensure that all Child-Related Personnel are aware of, and comply with:
+the National Principles for Child Safe Organisations;
+the Supplier’s risk management strategy required by this clause 28.3.5;
+Relevant Legislation relating to requirements for working with Children, including Working With Children Checks; and
+Relevant Legislation relating to mandatory reporting of suspected child abuse or neglect, however described.
+provide the Commonwealth with an annual statement of compliance with clause 28.3.4, in such form as may be specified by the Commonwealth.
+With reasonable notice to the Supplier, the Commonwealth may conduct a review of the Supplier’s compliance with this clause 28.3.
+The Supplier must:
+notify the Commonwealth of any failure to comply with this clause 28.3;
+co-operate with the Commonwealth in any review conducted by the Commonwealth of the Supplier’s implementation of the National Principles for Child Safe Organisations or compliance with this clause 28.3; and
+promptly, and at the Supplier’s cost, take such action as is necessary to rectify, to the Commonwealth’s satisfaction, any failure to implement the National Principles for Child Safe Organisations or any other failure to comply with this clause 28.3.
+When Child Safety Obligations may be relevant to a subcontract, the Supplier must ensure that any subcontract entered into by the Supplier for the purposes of fulfilling the Supplier’s obligations under this Contract imposes on the subcontractor the same obligations regarding Child Safety that the Supplier has under this Contract. Each subcontract must also require the same obligations (where relevant) to be included by the subcontractor in any secondary subcontracts.
+Compliance with Legislation
+The Supplier must comply with any Legislation applicable to its performance of this Contract, including any relevant regulatory frameworks including but not limited to those relating to employment, work health and safety, and environmental.
+Without limiting clause 28.4.1, the Supplier must ensure that it complies with the Archives Act 1983 (Cth), the Disability Discrimination Act 1992 (Cth) and, where applicable to the Services, the Disability Standards for Education 2005 (Cth).
+The Supplier acknowledges that the giving of false or misleading information to the Commonwealth is a serious offence under section 137.1 of the schedule to the Criminal Code Act 1995 (Cth). 
+The Supplier acknowledges that its attention has been drawn to the fact sheet referred to in Item 21, which provides details of some Legislation that may be applicable to the performance of this Contract.
+Audit and access
+The Supplier:
+must maintain and ensure its subcontractors maintain, proper business and accounting records relating to the supply of the Services and performance of this Contract;
+must not, without the prior written consent of the Customer, transfer, or permit the transfer of, custody or ownership, or allow the destruction, of any Commonwealth record (as defined in the Archives Act 1983 (Cth));
+must, if requested by the Customer, return all Commonwealth records at the conclusion of this Contract, including any held by subcontractors, to the Customer;
+must provide to the Customer, or its nominee, access to the Supplier’s, or its subcontractor’s premises, Personnel, computer systems, documents and other records, and all assistance reasonably requested, for any purpose associated with this Contract or any review of the Supplier’s or the Customer’s performance under this Contract, and
+permit the Customer, or its nominee, to inspect and take copies of any records or other Material.
+Unless the access is required for an urgent purpose, the Customer will provide reasonable prior notice to the Supplier. If requested by the Supplier, the Customer may agree to reimburse the Supplier’s substantiated reasonable additional cost involved in complying with an urgent request.
+When exercising the rights referred to in this clause 28.5, the Customer must require its nominees to comply with reasonable safety and security procedures in place at the Supplier’s or its subcontractor’s premises.
+Without detracting from their statutory powers, the Auditor-General and Australian Information Commissioner (including their delegates) are authorised as nominees of the Customer for the purposes of this clause 28.5.
+During any audit, the Supplier will (unless requested in writing by the Customer not to do so) continue their performance under this Contract. 
+The Supplier must ensure that any subcontract entered into by the Supplier for the purposes of fulfilling the Supplier’s obligations under the contract imposes on the Subcontractor the same obligations regarding Audit and Access that the Supplier has under the Contract. Each subcontract must also require the same obligations (where relevant) to be included by the Subcontractor in any secondary subcontracts.
+Insurance
+The Supplier must:
+effect and maintain the insurance specified in Item 20; and
+on request, to provide proof of insurance acceptable to the Customer.
+This clause 28.6 continues in operation for so long as any obligations remain in connection with this Contract.
+Extension of provisions to subcontractors and Personnel
+In this clause 28.7.1: 
+The Supplier must ensure that:
+its subcontractors and Personnel comply with all relevant Requirements; and
+any contract entered into in connection with this Contract imposes all relevant Requirements on the other party.
+The Supplier must exercise any rights it may have against any of its subcontractors, Personnel or third parties in connection with a Requirement in accordance with any direction by the Customer.
+Conflict of interest
+The Supplier warrants that, to the best of its knowledge after making diligent inquiry, at the Commencement Date no Conflict exists or is likely to arise in the performance of the Services.
+If required by the Department, the Supplier will ensure that:
+all Specified Personnel complete a Conflict of Interest Declaration and provide it to the Department;
+any Conflicts relating to Specified Personnel are declared to the Department; and
+any steps which the Department requires to be taken by the Supplier or its Specified Personnel to mitigate identified Conflicts relating to Specified Personnel are promptly taken.
+If, during the period of this Contract a Conflict arises, or appears likely to arise, the Supplier must:
+notify the Customer immediately;
+make full disclosure of all relevant information relating to the Conflict; and
+take any steps the Customer reasonably requires to resolve or otherwise deal with the Conflict.
+Any breach of clause 28.8 will be considered a breach not capable of remedy for the purposes of clause 17.2.
+Relationship of parties
+The Supplier is not by virtue of this Contract an officer, employee, partner or agent of the Customer, nor does the Supplier have any power or authority to bind or represent the Customer.
+The Supplier must:
+not misrepresent its relationship with the Customer; and
+not engage in any misleading or deceptive conduct in relation to the Services.
+In all dealings related to this Contract, the parties must: 
+communicate openly with each other and cooperate in achieving the contractual objectives; 
+act honestly and ethically; 
+comply with reasonable commercial standards of fair conduct; 
+consult, cooperate and coordinate activities to identify and address any overlapping work health and safety responsibilities aimed at ensuring the health and safety of workers and workplaces; and 
+comply with all reasonable directions and procedures relating to work health and safety, record keeping and security in operation at each other’s premises or facilities whether specifically informed or as might reasonably be inferred from the circumstances.
+Waiver
+A failure or delay by a party to exercise any right or remedy it holds under this Contract or at law does not operate as a waiver of that right.
+The exercise or partial exercise by a party of any right or remedy it holds under this Contract or at law does not prevent any other exercise or partial exercise of that right or remedy by the party.
+Variation
+A variation of this Contract is binding only if agreed in writing and signed by the parties.
+Novation and assignment
+The Supplier cannot novate its obligations and must not assign its rights under this Contract without the prior written approval of the Customer. No novation is complete without a formal arrangement to novate or assign, signed by both the Supplier and the Customer.
+The Supplier will promptly provide any details reasonably required by the Customer to enable a complete assessment of the proposed new Supplier’s ability to perform this Contract, which may cover all issues assessed in the original approach to market, including confirming that this Contract’s value for money outcomes will not be diminished by any proposed novation or assignment of any rights or obligations under this Contract prior to giving consent. In giving consent, the Customer may impose any conditions it considers appropriate.
+The Customer reserves the right to decline consent based on its assessment.
+The Customer reserves the right to terminate this Contract as a result of any unapproved action the Supplier may take in relation to novation or assignment.
+Survival
+Unless the contrary intention appears, the expiry or earlier termination of this Contract will not affect the continued operation of any provision relating to:
+overpayment;
+Intellectual Property Rights;
+confidentiality;
+security;
+privacy;
+dealing with copies and access to documents;
+books and records;
+audit and access;
+an indemnity,
+or any other provision which expressly or by implication from its nature is intended to continue.
+Applicable law
+This Contract is to be construed in accordance with, and any matter related to it is to be governed by, the law of the State or Territory specified in Item 22. 
+The courts of that State or Territory specified in Item 22 will have non-exclusive jurisdiction to decide any matter arising out of this Contract.
+SCHEDULE 1 - CONTRACT DETAILS
+Purpose and Objective of Services
+The principal purpose and objective of the Services is to administer PISA 2029 in Australia in order to provide the Commonwealth Government, each State and Territory government and the OECD with internationally comparable information on school student achievement. This requires the delivery of computer-based assessment in three core assessment domains (reading, mathematical and scientific literacy) and one innovative domain (Learning in the Digital World) of a sample of students, as well as the collection of background information about students, teachers, and the schools they attend using contextual questionnaires. 
+Services
+(see clause 2.1.1.a)
+	
+Evaluation 
+The Customer may engage a third party to undertake an evaluation of the Services.
+The Supplier must fully cooperate and assist with any evaluation undertaken by the Customer or a third party engaged by the Customer in relation to the Services, including but not limited to provision of any Contract Material and Existing Material, and access to the Supplier’s Personnel, the Supplier’s subcontractors and persons accessing the Services.
+Required Contract Material
+(see clause 2.1.1.b)
+^
+Policies, Standards and Guidelines
+(see clause 2.1.1.e)
+Applicable Australian and International standards
+Not Applicable
+Customer or Commonwealth policies, standards or guidelines
+Not Applicable
+Commencement and Time-frame
+(see clause 2.1.1.e)
+Commencement Date: 
+Completion Date: 30 June 2032
+Maximum total period for any Extended Service Periods: 1 year
+Timeframe: 
+[Note to Tenderers: this item will be developed based on the OECD timeframe (see the Request For Tender at Schedule 1, Item C)].   
+The Services must be provided in accordance with the following table:
+Invoicing and Payment
+(see clauses 2.1.1.h & 7.1.1.c)
+Invoices:
+Invoices will be issued by the Supplier within five Business Days of completion of the relevant Milestone in the table in Item 5.4].
+To be correctly rendered, invoices must include the following information:
+the words “tax invoice” stated prominently;
+the Supplier’s name;
+the Supplier’s ABN;
+the Customer’s name and address;
+the date of issue of the tax invoice;
+the title of this Contract and the Contract number or purchase order number (if any);
+details of fees, allowances and costs including the items to which they relate;
+the total amount payable (including GST, if applicable);
+the GST amount shown separately (if applicable); and
+written certification in a form acceptable to the Customer that the Supplier has paid all remuneration, fees or other amounts payable to its Personnel and/or subcontractors involved in performance of this Contract.
+All claims for allowances or costs must be supported by receipts or other documentation which clearly substantiate the Supplier’s entitlement to those allowances or costs.
+An invoice is not correctly rendered where:
+it includes amounts that are not properly payable under this Contract or are incorrectly calculated; or
+it relates to a payment in relation to which the Customer has exercised its rights under clause 7.2 of this Contract.
+All invoices must be addressed to the Project Officer.
+Project Officer
+(see clause 2.3)
+The Project Officer is the person for the time-being holding, occupying or performing the duties of ^insert position^, currently ^insert name^, available on telephone number ^insert number^ or via the address set out in Item 18.
+Subcontractors
+(see clause 2.4)
+The Supplier may subcontract the performance of parts of the Services as follows:
+
+
+Specified Personnel
+(see clause 2.6)
+[The Supplier agrees that the following work, ^insert details^ will be undertaken by ^insert name^.]
+Or;
+[The Supplier agrees that all work under this Contract will be undertaken by ^insert name^.]
+Clause 28.8.2 applies:    □  Yes    □   No
+Fees
+(see clauses 7.1.1.a, i & ii)
+The total fee for the Service is $^insert amount^, (GST exclusive) payable by the following instalments:
+[Note to Tenderers: the Milestone descriptions will be developed based on Schedule 1 [Background and Statement of Requirements] of the Request For Tender and the Tender Response of the successful Tenderer]. 
+If relevant, the Customer will make superannuation contributions for the benefit of the Supplier in accordance with the Superannuation Guarantee (Administration) Act 1992 (Cth).
+The Supplier must provide the Customer with details of a complying superannuation fund to enable the Customer to make superannuation payments.
+Note: 	In addition to each milestone, payment also requires submission of all relevant progress reports and completion of the Supplier’s obligations under this Contract to date to the Customer’s satisfaction. 
+The Customer and the Supplier acknowledge the Supplier and each State and Territory government will arrange for additional payments to be made to the Supplier in relation to the Services. For the avoidance of doubt, it is the Supplier’s responsibility to enter into any separate arrangement(s). Under no circumstances will the Customer be liable for those additional payments, and any arrangement(s) for any additional payment will not, in any way, reduce the Supplier’s obligations under this Contract for the delivery of the Services. 
+Allowances and Costs
+(see clause 7.1.1.b)
+Facilities and Assistance
+(see clause 7.1.1.d)
+Not Applicable
+Use of Commonwealth Material
+(see clause 8.1)
+Not Applicable
+Existing Material
+(see clause 8.2.2)
+
+Confidential Information
+(see clause 9)
+
+Customer’s Confidential Information 
+
+Not Applicable
+
+Supplier's Confidential Information 
+
+Not Applicable
+Security 
+(see clause 10)
+Level of classification of Official Information
+Unofficial, Official, and Official: Sensitive, as prescribed in the Australia Government PSPF.
+Official Information
+Not Applicable
+Additional Security Requirements
+Information and Communications Technology (ICT) Security Requirements 
+“ICT Systems” means the Information and Communication Technology (ICT) systems, services and software used by the Supplier, its Personnel, and its Subcontractors, for the delivery of Services under this Contract.
+Compliance with PSPF and ISM 
+The Supplier must ensure that: 
+It complies with all applicable requirements of the Commonwealth’s Protective Security Policy Framework for ICT Systems, specifically Policy 11: Robust ICT Systems.
+It complies with all applicable requirements of the Commonwealth’s Information Security Manual (ISM) or equivalent standards for its ICT Systems. 
+It complies with all applicable requirements for the Australian Cyber Security Centre (ASCS) Essential Eight Strategies to Mitigate Cyber Security Incidents. 
+Managed and cloud systems 
+The Supplier must demonstrate that ICT systems are hosted and maintained within Australia unless a notice has been provided by the Customer to accept the use of offshore ICT systems. 
+The Supplier must demonstrate that ICT systems containing information classified as Official – Sensitive or greater, are hosted within certified data centre facilities and by Certified Service Providers who have received certification under the Hosting Certification Framework (HCF). 
+The Supplier must ensure that its Personnel and its Subcontractors do not store any data (including Personal Information) on cloud or managed ICT Systems unless the Supplier has first notified the Customer and authorisation has been provided by the Customer. 
+The Customer may require an IRAP (Infosec Registered Assessors Program) or equivalent assessment to be undertaken by the Supplier. 
+Where the Customer accepts the use of offshore ICT systems, evidence is provided to the Customer of IRAP equivalent assessment and/or certification. 
+Continuous Monitoring 
+The Supplier must demonstrate they are monitoring activity on their systems and services by implementing the guidance, as set out in the ISM – Guidelines for system monitoring. Effective and appropriate ongoing system monitoring of the ICT systems can include but is not limited to network services, host resources, run-scripts, plugins, parallelised service checks, host hierarchies, log files and rotations, and data storage. 
+The Supplier must ensure there is effective and appropriate ongoing platform level support of the ICT Systems including but not limited to regular maintenance, security updates, and security patches. 
+Vulnerability assessments and penetration tests are undertaken by the Supplier for ICT Systems used to deliver work under this Contract.
+Privileged user access 
+The Supplier must ensure that multi-factor authentication (MFA) is used to authenticate all privileged users of any cloud or hosted ICT system used for the provision of the Services. 
+Development 
+Development of ICT systems adheres to the software development guidelines as described within the Commonwealth’s Information Security Manual and the Open Web Application Security Project (OWASP) guides (https://owasp.org). 
+Authorisation 
+The Customer may request security documentation to conduct an Authorisation assessment in relation to any of the Supplier’s ICT Systems. This assessment informs the decision made by the Customer for an Authorisation to Operate (ATO). 
+For the purposes of the assessment, the Customer may request the Supplier submit any Security Documentation, any Contract Material, and any Existing Material. If a request is made, the Supplier must submit the requested documentation by the date specified by the Customer in a notice. 
+The Supplier and its Personnel must fully cooperate and support the Customer during the assessment process. 
+If, as a result of the assessment process and/or through vulnerability assessments or penetration tests, the Customer identifies that the Supplier’s ICT Systems do not meet any requirements of this Contract, the PSPF or ISM, then the Supplier must, by the date specified by the Customer in a notice, rectify the Supplier’s ICT Systems to the Customer’s satisfaction, at the Supplier’s cost. 
+Security Documentation 
+Where requested by the Customer the Supplier must submit to the Customer, by the date specified by the Customer in a notice, the following security documentation (as described in the ISM) in relation to the Supplier’s ICT Systems: 
+System Overview 
+High-level architecture document including geographical component location 
+System Security Plan & System Security Plan Annex 
+Continuous Monitoring Plan (includes vulnerability and patch management) 
+Incident Response Plan 
+Most recent copies of Vulnerability Assessments and/or Penetration Tests (where relevant) 
+Any additional documentation (e.g. Standard Operation Procedures) that demonstrate how the suppliers secure the systems and/or data. 
+The Supplier must review the Security Documentation at least annually and submit updates of the Security Documentation to the Customer, by the date specified by the Customer in a notice. 
+Privacy Requirements, Directions, Guidelines, Determinations, and Recommendations
+(see clause 26)
+
+In relation to Personal Information received, created or held by the Supplier for the purposes of this Contract, the Supplier must:
+not transfer Personal Information outside Australia, or to allow parties outside Australia to have access to it, without the prior written approval of the Project Officer;
+ensure that any person who the Supplier allows to access Personal Information is made aware of, and undertakes in writing, to observe the Australian Privacy Principles as if they were the Customer;
+co-operate with reasonable directions or inquiries made by an Information Officer or the Project Officer in relation to the management of Personal Information;
+if requested by the Customer, at the end of this Contract, return all Contract Material containing Personal Information to the Project Officer, or de-identify, delete or destroy that Material in the presence of a person authorised by the Project Officer or as otherwise instructed by the Project Officer; 
+consent to the Supplier’s name being published in reports by the Information Commissioner; and
+Customer’s Address for Notices
+(see clause 18.1.1.a)
+
+Fraud Control
+The Supplier acknowledges that Fraud is a serious offence.
+Within one month of the Commencement Date, the Supplier must prepare a Fraud Control Plan that is consistent with the Commonwealth Fraud Control Framework 2017 (Fraud Control Plan) and provide a copy of the Fraud Control Plan to the Customer.
+The Supplier must review and update the Fraud Control Plan at least every six months over the Term of this Contract, or whenever there is a significant change in the structure or activities of the Supplier. The Supplier must provide the Customer with details of any review and a copy of any update to the Fraud Control Plan.
+The Supplier must:
+take all reasonable steps to prevent and detect Fraud in relation to the performance of this Contract; and
+ensure its Personnel and subcontractors do not engage in any Fraud in relation to this Contract.
+If the Supplier becomes aware of:
+any Fraud or suspected Fraud in relation to this Contract; or
+any Fraud or suspected Fraud not related to this Contract but which has had or may have an effect on the performance of this Contract,
+then it must:
+within 5 Business Days, report the matter to the Customer, the Customer’s Fraud investigation team (fraud@education.gov.au), and all appropriate law enforcement and regulatory agencies; and
+if directed by the Customer and at its own cost, investigate the Fraud or suspected Fraud in accordance with any directions or standards required by the Customer.
+The Supplier acknowledges the occurrence of Fraud will constitute a breach of this Contract.
+If an investigation finds that the Supplier or its Personnel or subcontractors have committed Fraud, or the Supplier has failed to take reasonable steps to prevent Fraud by its Personnel or subcontractors, the Supplier must reimburse or compensate the Customer in full.
+The Customer may, at its absolute discretion, investigate any Fraud in relation to this Contract. The Supplier must co-operate and provide all reasonable assistance at its own cost with any such investigation. Clause 28.5 applies to any such investigation.	
+Insurance
+(see clause 28.6)
+Required insurance:
+workers’ compensation as required by law;
+public liability insurance to a value of $10 million or more per claim; and
+professional indemnity insurance to a value of $5 million or more per claim.
+Applicable Legislation
+The Supplier must familiarise itself with all relevant Commonwealth Legislation and policies that may apply to the delivery of the Services including:
+the Crimes Act 1914 (Cth);
+the Criminal Code Act 1995 (Cth);
+the Fair Work Act 2009 (Cth); 
+the Freedom of Information Act 1982 (Cth);
+the Modern Slavery Act 2018 (Cth);
+the Ombudsman Act 1976 (Cth);
+the Privacy Act 1988 (Cth);
+the Public Governance, Performance and Accountability Act 2013 (Cth);
+the Work Health and Safety Act 2011 (Cth); 
+the Government Procurement (Judicial Review) Act 2018 (Cth);
+the Workplace Gender Equality Act 2021 (Cth);
+the Charter of United Nations Act 1945 (Cth); 
+the Charter of United Nations (Dealing with Assets) Regulations 2008 (Cth);
+ the Payment Times Reporting Act 2020 (Cth); 
+the National Anti-Corruption Commission Act 2022 (Cth);
+the Australian Industry Participation Policy;
+the Commonwealth Fraud Control Framework;
+the Shadow Economy Procurement Connected Policy;
+ the Commonwealth Procurement Rules;
+ the Indigenous Procurement Policy;
+the Commonwealth Child Safe Framework;
+the Protective Security Policy Framework;
+any other Legislation or Commonwealth policies as notified to the Supplier from time to time.
+The Customer requires the Supplier and its Personnel to conduct themselves in accordance with: 
+the Values and Code of Conduct of the Australian Public Service as set out in the Public Service Act 1999 (Cth) (see also: https://www.apsc.gov.au/working-aps/integrity); and
+the Customer’s security instructions as notified to the Supplier from time to time. 
+Applicable Law
+(see clause 28.14)
+Australian Capital Territory
+Web Accessibility
+(see clause 27.2)
+
+The Supplier must, by the date specified in Item 5.4, submit a draft web accessibility strategy (Accessibility Strategy) to the Customer for the Customer’s approval.
+The Accessibility Strategy must, at a minimum, detail:
+the types of Contract Material that will require web accessibility;  
+any other Material used in delivery of the Services that will require web accessibility;
+how the Supplier will ensure that it complies, and its subcontractors comply, with the Double A (medium standard) of web accessibility in accordance with the Web Content Accessibility Guidelines in delivery of the Services;
+timelines and any key activities for the above requirements; 
+any applicable requirements contained in the Customer’s policies relating to web accessibility;
+any other requirements relating to web accessibility notified by the Customer prior to submission of the Accessibility Strategy; and
+The Supplier must consult and cooperate with the Customer in preparing the Accessibility Strategy, and the Supplier must incorporate in the Accessibility Strategy any applicable requirements contained in the Customer’s policies relating to web accessibility.
+The Supplier must ensure that the Accessibility Strategy is informed by, and incorporates where applicable, the World Wide Web Access: The Disability Discrimination Act Advisory Notes (https://www.humanrights.gov.au/world-wide-web-access-disability-discrimination-act-advisory-notes-ver-41-2014), which outline the expectations of the Australian Human Rights Commission with respect to the accessibility of online information, goods and services. 
+The Accessibility Strategy must not be inconsistent with this Contract, in the case of any inconsistency the requirements contained in this Contract prevail.
+Upon submission of the Accessibility Strategy, the Customer may, at its absolute discretion, approve the strategy or require the Supplier to make amendments to the strategy. The Supplier must make any amendments to the Accessibility Strategy within the timeframe specified by the Customer.
+Once approved, the approved Accessibility Strategy forms part of this Contract and the Supplier must fully comply with the approved Accessibility Strategy. 
+The approved Accessibility Strategy is in addition to the requirements specified in clause 28.2 of this Contract.
+
+
+
+
+
+Executed by:
+NOTE: Choose the appropriate signature block for the Supplier from the alternatives below and delete the others. 
+Where Supplier is an individual use the following:
+
+Where Supplier is a company under the Corporations Act 2001 use the following:
+Where Supplier is a company and will execute by affixing a company seal:
+
+
+
+
+
+
+
+
+
+
+
+Where Supplier is a company and the Contract will be executed by power of attorney:
+
+	
+Where Supplier is a partnership use the following:
+
+
+Where Supplier is an incorporated association use the following:
+
+
+
+
+
+
+
+Annexure A – Conflict of Interest Declaration Form
+
+Conflict of Interest Declaration Form
+                           (Specified Personnel)
+1. Definitions
+For the purposes of this Conflict of Interest Declaration Form, these terms have the following meaning:
+Conflict of Interest means any matter, circumstance, interest, or activity affecting the Declarant which may or may appear to impair the ability of the Supplier to provide the Services to the Customer diligently and independently;
+Contract means the contract between the Supplier and the Customer described in section 3 of this declaration below;
+Customer means the Commonwealth of Australia as represented by the Department of Education;
+Declarant or I refers to the person described in section 2 of this declaration below;
+Services means the services to be delivered by the Supplier to the Customer under the Contract;
+Specified Personnel means the personnel set out in item 9 of the Contract who are to perform all or part of the work constituting the Services on the Supplier’s behalf; and
+Supplier means the entity engaged by the Customer to deliver Services under the Contract.
+
+2. Declarant’s Details 
+ 
+3. Contract Details 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4. Declaration 
+ 
+I declare that: 
+ 
+o	The Specified Personnel do not have any matters that would give rise to a Conflict of Interest. 
+ 
+OR 
+ 
+o	Specified Personnel have matters that may give rise to a Conflict of Interest (listed in section 5).  
+ 
+I further declare that I have advised the Specified Personnel that they must make a further declaration to the Supplier as soon as practicable should any Conflict of Interest arise during the period in which I/they are required to perform as Specified Personnel in relation to the provision of Services by the Supplier under the Contract. I/the Specified Personnel agree to comply with any direction given by the Customer in relation to the management of such Conflict of Interest. 
+ 
+The Specified Personnel have read, understood, and will comply with the requirements of the department’s Conflict of Interest Policy and Fraud Control Policy (as amended from time to time). 
+ 
+ 
+Supplier Endorsement  
+I warrant that I am a person with the legal authority to bind the Supplier named above.  
+The Supplier warrants, in relation to the Declarant/s that to the best of its knowledge, after making diligent inquiry, and as of the date set out below: 
+o	no Conflict of Interest exists or is likely to arise in the performance of the Services; or 
+o	the only Conflict of Interest that exists is as described in section 5 below. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5. Declared Conflicts of Interest 
+[Name of Specified Personnel] has declared the below Conflict of Interest/s: 
+[description] 
+[description] 
+[description] 
+[description],  
+ 
+and, in order to manage the Conflict of Interest described above, I have implemented the following mitigation strategies: 
+ 
+[description]. 
+ 
+
+
+
+
+
+ 
+
+
+
+
+
+Approved Remediation Plan
+means a Remediation Plan approved by the Customer pursuant to clause 5;
+Attachment
+means a document attached to this Contract or incorporated by reference in a Schedule, and includes an Attachment as amended or replaced from time to time by agreement in writing between the parties;
+Australian Information Commissioner
+means the person appointed under section 14 of the Australian Information Commissioner Act 2010 (Cth);
+Australian Privacy Principle or APP
+has the same meaning as it has in section 6 of the Privacy Act;
+Business Day
+means a weekday that is not a Saturday, Sunday or public holiday in the place specified in Item 22;
+Child
+means a person under the age of 18 years, and 'Children' has a similar meaning;
+Child Safety Obligations 
+means those obligations relating to the protection of the safety of Children which are set out in clause 28.3; 
+Commencement Date
+means the date specified in Item 5.1 or if no date is specified, the date on which the last party executes this Contract;
+Commonwealth Material
+means any Material:
+provided by the Customer to the Supplier for the purposes of this Contract; or
+derived at any time from the Material referred to in paragraph a;
+Completion Date
+means the date specified in Item 5.2;
+Confidential Information
+means information that:
+is by its nature confidential;
+is designated by a party as confidential and is described in Item 15; 
+is agreed in writing by the parties after the Commencement Date as being confidential; or 
+a party knows or ought to know is confidential,
+but does not include information that:
+is or becomes public knowledge otherwise than by breach of this Contract or any other confidentiality obligation; or
+is in the possession of the receiving party without restriction in relation to disclosure before the date of receipt; or
+has been independently developed or acquired by the Supplier without breach of any obligation of confidence;  
+Conflict
+means any matter, circumstance, interest, or activity affecting the Supplier, its Personnel or subcontractors which may or may appear to impair the ability of the Supplier to provide the Services to the Customer diligently and independently;
+Conflict of Interest Declaration
+means a declaration in the form of Annexure A, or as otherwise required by the Department;
+Contract 
+means this agreement between the Customer and the Supplier, as amended from time to time in accordance with clause 28.11, and includes its Schedules and any Attachments;
+Contract Material
+means any Material:
+created for the purposes of this Contract;
+provided or required to be provided to the Customer as part of the Services; or
+derived at any time from the Material referred to in paragraphs a or b;
+Copy
+means any document, device, article or medium in which Commonwealth Material, Contract Material, or Official Information is embodied;
+Customer Data
+includes: 
+any Personal Information held by the Supplier in relation to this Contract; 
+all Commonwealth Material; and
+all data and information relating to the Customer, and its operations, facilities, customers, Personnel, assets and programs (including Personal Information) in whatever form that information may exist and whether entered into, stored in, generated by or processed through software or equipment by or on behalf of the Customer;
+Customer’s Assets
+means assets belonging to (even in the possession of the Supplier or the Supplier’s subcontractors) or in the possession of the Customer;
+Cyber Incident
+means a single or series of unwanted or unexpected cyber security events that have a significant probability of compromising business operations and threatening information security. This includes denying, disrupting or theft of information on ICT systems and where the confidentiality, integrity or availability of a system or the information stored, processed or communicated by it may be affected;
+Eligible Data Breach
+has the same meaning as it has in section 6 of the Privacy Act;
+Existing Material
+means any Material, except Commonwealth Material, which is in existence at the Commencement Date or which is developed independently of this Contract and which is incorporated in, supplied with or as part of, or required to be supplied with or as part of, the Contract Material and includes, but is not limited to, Material specified in Item 14;
+Extended Service Period
+Extended Service Period
+means any period of time from the Completion Date;
+General Interest Charge Rate
+General Interest Charge Rate
+means the interest charge determined under section 8AAD of the Taxation Administration Act 1953 (Cth) on the day that payment is due. Details of the General Interest Charge Rate are available from the Australian Taxation Office website; 
+GST
+GST
+has the meaning that it has in the A New Tax System (Goods and Services Tax) Act 1999 (Cth);
+Indigenous Enterprise
+Indigenous Enterprise
+means an organisation that is 50% or more Indigenous owned that is operating a business;
+Indigenous Procurement Policy
+Indigenous Procurement Policy
+means the Indigenous Procurement Policy of the Commonwealth, details of which are available at https://www.niaa.gov.au/resource-centre/indigenous-affairs/indigenous-procurement-policy 
+Information Officer
+Information Officer
+means any of the information officers appointed under the Australian Information Commissioner Act 2010 (Cth) when performing privacy functions as defined in that Act;
+Intellectual Property Rights
+Intellectual Property Rights
+includes:
+all copyright (including rights in relation to phonograms and broadcasts);
+all rights in relation to inventions, plant varieties, trademarks (including service marks), designs and circuit layouts; and
+all other rights resulting from intellectual activity in the industrial, scientific, literary or artistic fields,
+but does not include:
+Moral Rights;
+the non-proprietary rights of performers; 
+Item 
+Item 
+means an item in Schedule 1; 
+Key Performance Indicators (KPIs)
+Key Performance Indicators (KPIs)
+means the standards of service which the Supplier must achieve in providing the Services, as specified in Item 2;
+Legislation
+Legislation
+means a provision of a statute or subordinate legislation of the Commonwealth, or of a State, Territory or local authority;
+Material
+Material
+means anything in relation to which Intellectual Property 
+Rights arise;
+Milestone
+Milestone
+means a key performance obligation for the Supplier under this Contract as set out in Items 2 and 5.4;
+Milestone Date
+Milestone Date
+means the date for achievement of a Milestone as set out in Items 2 and 5.4; 
+Milestone Payment 
+Milestone Payment 
+means a payment of an amount set out in Item 10 in respect of a Milestone;
+Moral Rights
+Moral Rights
+means the following non-proprietary rights of authors of copyright Material:
+the right of attribution of authorship;
+the right of integrity of authorship; and
+the right not to have authorship falsely attributed;
+Official Information
+Official Information
+has the meaning given in the Protective Security Policy Framework, as amended or replaced from time to time, and available at https://www.protectivesecurity.gov.au/; 
+Open Access Licence
+Open Access Licence
+means a licence to the public on broad open access terms that allows any member of the public to perform a wide range of acts in respect of the Material subject to certain restrictions. An Open Access Licence includes any Customer or Commonwealth open access licence and any Creative Commons Attribution licence (see http://creativecommons.org.au/learn-more/licences);
+Personal Information
+Personal Information
+has the same meaning as it has in section 6 of the Privacy Act;
+Personnel
+Personnel
+means:
+in relation to the Supplier - any natural person who is an officer, employee, agent or professional advisor of the Supplier or of its subcontractors; and
+in relation to the Customer - any natural person, other than a person referred to in paragraph a, who is an officer, employee, agent or professional advisor of the Commonwealth;
+Privacy Act
+Privacy Act
+means the Privacy Act 1988 (Cth);
+Project Officer
+Project Officer
+means the person specified (by name or position) in Item 7 or any substitute notified to the Supplier;
+Protective Security Policy Framework or PSPF
+Protective Security Policy Framework or PSPF
+means the Australian Government's protective security requirements for the protection of its people, information and assets, including the Protective Security Protocols and the PSPF Protective Security Governance Guidelines - Security of Outsourced Services and Functions, as amended or replaced from time to time, and accessible at: https://www.protectivesecurity.gov.au/;
+Related Body Corporate 
+Related Body Corporate 
+a 'related body corporate' within the meaning given to that term in section 50 of the Corporations Act 2001 (Cth). Related Companies has a corresponding meaning; 
+Remediation Plan
+Remediation Plan
+means the plan prepared by the Supplier in accordance with clause 5; 
+Schedule
+Schedule
+means a schedule to this Contract and includes a schedule as amended or replaced from time to time by agreement in writing between the parties;
+Security Incident
+Security Incident
+means an actual or suspected security breach, violation, contact or approach from those seeking unauthorised access to Official Information;
+Services
+Services
+means the services described in Item 2 and includes the provision to the Customer of the Material specified in Item 3; 
+Significant Event
+Significant Event
+any adverse comments or findings made by a court, commission, tribunal or other statutory or professional body regarding the conduct or performance of the Supplier or its officers, employees, agents or Subcontractors that impacts or could be reasonably perceived to impact on their professional capacity, capability, fitness or reputation; or
+ 
+any other significant matters, including the commencement of legal, regulatory or disciplinary action involving the Supplier or its officers, employees, agents or Subcontractors, that may adversely impact on compliance with Commonwealth policy and legislation or the Commonwealth’s reputation.
+Specified Personnel
+Specified Personnel
+means the Personnel specified in Item 9 as required to perform all or part of the work constituting the Services; 
+Term of this Contract
+Term of this Contract
+means the period described in clause 1.5.1, and as extended under clause 1.5.3; and
+WHS Laws
+WHS Laws
+means the Work Health and Safety Act 2011 (Cth) and any regulations made under that Act.
+Permitted Acts
+means any of the following classes or types of acts or omissions:
+using, reproducing, adapting or exploiting all or any part of the Contract Material, with or without attribution or authorship;
+supplementing the Contract Material with any other Material;
+using the Contract Material in a different context to that originally envisaged;
+releasing the Contract Material to the public under an Open Access Licence; 
+using the Contract Material in advertising, merchandising or promotional purposes of any kind; and
+incorporating the Contract Material into a website, mobile application, video production, digital resource, or other multi-media resource,
+but does not include false attribution or authorship.
+Modern Slavery
+has the meaning given to that term in the Modern Slavery Acts and includes all other slavery-like practices;
+Indigenous Participation Plan
+means the plan set out at Schedule [3] to this Contract; and
+Indigenous Procurement Policy Reporting Solution (IPPRS)
+means the online portal where contractors report on their progress against their Mandatory Minimum Indigenous Participation (MMR) requirements under the Commonwealth’s Indigenous Procurement Policy. 
+Indigenous Procurement Policy
+means the Indigenous Procurement Policy of the Commonwealth, details of which are available at  https://www.niaa.gov.au/resource-centre/indigenous-affairs/indigenous-procurement-policy 
+Shadow Economy Procurement Connected Policy
+means the Shadow economy – increasing the integrity of government procurement: Procurement connected policy guidelines March 2019 available at Shadow Economy Procurement Connected Policy – Increasing the integrity of government procurement | Treasury.gov.au
+Satisfactory
+means meets the conditions set out in Part 6.b of the Shadow Economy Procurement Connected Policy or, if the circumstances in Part 6.c of the Shadow Economy Procurement Connected Policy apply, the conditions set out in Part 8.b of the Shadow Economy Procurement Connected Policy;
+Statement of Tax Record
+means a statement of tax record issued by the Australian Taxation Office following an application made in accordance with the process set out at https://www.ato.gov.au/Business/Bus/Statement-of-tax-record/?page=1#Requesting_an_STR; and 
+Valid
+means valid in accordance with Part 7.e of the Shadow Economy Procurement Connected Policy.
+Web Content Accessibility Guidelines
+means the Web Content Accessibility Guidelines (WCAG) 2.0 available at http://www.w3.org/TR/WCAG20/.
+Child-Related Personnel
+means officers, employees, contractors, agents and volunteers of the Supplier involved with the Services who as part of that involvement may interact with Children;
+National Principles for Child Safe Organisations
+means the National Principles for Child Safe Organisations, which were endorsed by the Council of Australian Governments in February 2019 (available at: https://childsafe.humanrights.gov.au/national-principles or as otherwise published by the Australian Government);
+Relevant Legislation
+means Legislation in force in any jurisdiction where any part of the Services may be carried out; and
+Working With Children Check or WWCC
+means the process in place pursuant to Relevant Legislation to screen an individual for fitness to work with Children.
+Requirement
+means an obligation, condition, restriction or prohibition binding on the Supplier under this Contract.
+Milestone description
+Milestone Date
+1. ^insert^
+^insert^
+2. ^insert^
+^insert^
+Part of the Services being subcontracted
+Subcontractor
+Additional conditions 
+^insert^
+^insert^
+^insert^
+Milestone description 
+Milestone Payment (ex GST)
+1. ^insert^
+^insert^
+2. ^insert^
+^insert^
+Physical address ^insert^
+
+Postal address ^insert^
+
+Email ^insert^
+
+Fraud
+means dishonestly obtaining a benefit from the Commonwealth or causing a loss to the Commonwealth by deception or other means.
+
+
+SIGNED for and on behalf of the Commonwealth of Australia as represented by the Department of Education by:
+
+
+
+
+
+
+
+Signature 
+
+
+Signature of witness
+
+
+
+
+Full name of signatory
+
+
+
+
+Full name of witness
+Date 
+
+
+ 
+SIGNED by:
+
+
+
+
+
+
+
+Signature 
+
+
+Signature of witness
+
+
+
+
+Full name of signatory
+
+
+
+
+Full name of witness
+Date 
+
+
+
+EXECUTED by ^insert company name^, ^insert company ACN^, in accordance with the requirements of section 127 of the Corporations Act 2001 (Cth) by:
+
+
+
+
+
+
+
+Signature of director
+
+
+Signature of director/secretary 
+
+
+
+
+Full name of director
+
+
+
+
+Full name of director/secretary
+Date 
+
+
+
+THE COMMON SEAL of ^insert company name^, ^insert company ACN^ the affixing of which was witnessed by:
+
+
+
+
+
+
+
+Signature of director
+
+
+Signature of director/secretary 
+
+
+
+
+Full name of director
+
+
+
+
+Full name of director/secretary
+Date 
+
+
+
+SIGNED for and on behalf of ^insert company name^, ^insert company ACN^  by:
+
+
+
+
+
+
+
+Signature 
+
+
+Signature of witness 
+
+
+
+
+Full name of signatory
+
+
+
+
+Full name of witness
+Date 
+
+
+
+ 
+who is authorised by Power of Attorney ^Number or Date^ ^insert details of registration (if any)^ and who declares that ^he/she^ has at the time of execution of this document no notice of its revocation.
+
+
+
+SIGNED by:
+
+
+
+
+
+
+
+Signature of partner
+
+
+Signature of witness 
+
+
+
+
+Full name of partner
+
+
+
+
+Full name of witness
+Date 
+
+
+
+
+who by signing warrants that they have authority to bind ^insert name of each co-partner(s) of partnership^
+
+
+
+SIGNED for and on behalf of ^insert Association name^, ^insert ABN^, by:
+
+
+
+
+
+
+
+Signature of Committee Member
+
+
+Signature of witness
+
+
+
+
+Full name of Committee Member
+
+
+
+
+Full name of witness
+Date 
+
+
+ 
+Full Name: 
+ 
+ 
+Email Address: 
+ 
+ 
+Contact Number: 
+ 
+ 
+Contract no. or Content Manager file no.: 
+ 
+ 
+Supplier: 
+ 
+ 
+Name of Specified Personnel 
+Signature of Specified Personnel 
+Job Role (please select the best fit for your role from the APS Job Role column in this spreadsheet). This is used for internal departmental reporting 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+……………… 
+ ……………… 
+Name 		  Name of Endorser 
+Signature S    Signature of Endorser 
+Date	Date 

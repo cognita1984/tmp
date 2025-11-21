@@ -1,0 +1,580 @@
+
+Department of Education
+Updated May 2024
+Creating Accessible documents
+By following the recommendations in this guide, the department can ensure documents are created to meet the needs of all who read them.
+Some rules are mandatory – they set a minimum standard for all documents. While other rules are recommended – these rules should be followed where possible to get the most accessible result.
+All staff should follow these rules when creating new documents.
+The Minimum Standards Guide was compiled by the Accessible and Inclusive Content Working Group within the Department of Employment, Skills, Small and Family Business.
+These rules have been adopted by the Department of Education and align with guidance set out in the Australian Government Style Manual. This Guide does not guarantee that following these steps will make a document fully accessible – it just ensures documents are created meeting a set of minimum accessibility standards.
+This guide may be regularly updated so please ensure you view this version online for the latest guidance.
+Note: This guide has been updated to reflect making Word documents accessible in the Microsoft Office 365 Desktop application. 
+For assistance on how to implement some of these steps in older or other versions, please visit the Make your Word documents accessible to people with disabilities page of the Microsoft Support website for assistance.
+
+
+Version History
+
+Microsoft Word accessibility checklist
+Use the accessibility checklist to make your Microsoft Word document as accessible as possible.
+Microsoft Word has an inbuilt accessibility checker which covers some of the topics, however the most accurate way is to manually check each process. This checker will not pick up all issues so a manual check using the list below is required.
+More detailed information on this checklist can be found within this document.
+Additional notes
+This checklist is a simple checklist and covers many things to improve a word document to ensure it makes information easily accessible to all users of all abilities. Further explanation of many of these rules is available in this document.
+However, this document does not take into account all guidance from the Australian Government Style Manual. This manual has several recommendations on how government should write content accessibility and consistently for all people.
+Please visit the Australian Government Style Manual for more information.
+Microsoft Word Accessibility Checker
+Requirement: Recommended
+Description
+Microsoft Word has an inbuilt tool that checks how accessible a document is, known as the Accessibility Checker.
+This tool can help you to find accessibility problems but will not identify all issues. The best way to ensure that your document meets accessibility standards is to use the department’s Microsoft Word accessibility checklist and manually check each item.
+How to
+To run the accessibility checker:
+Select the File menu
+Select ‘Check for Issues’
+Select ‘Check Accessibility’
+The Accessibility Checker pane will appear with the results. The results may be comprised of errors warnings or tips.
+More information
+For a full description of what each of these mean, and how to address them please visit the Rules for the Accessibility Checker page of the Microsoft Support website.
+Alt text on images
+Requirement: Mandatory
+Description
+Alt text (Alternative text) is a brief written description of images and non-text content, allowing screen readers to make visual content accessible. The below steps are applicable to the Microsoft Office 365 Desktop application. 
+For older or other versions of Microsoft Word, please visit the Adding Alt text page of the Microsoft Support website for assistance.
+Non-text content includes:
+images, photographs
+charts, graphs or diagrams
+smart Objects/SmartArt/Shapes
+maps
+icons.
+How to
+Apply Alt text to Microsoft Word and Microsoft Office documents.
+Images
+Select the object and right click and select ‘Edit Alt text’. Add your descriptive text in the ‘Description’ field only.
+Note: Word may add an auto alt text description, but this should always be checked as this is not always accurate. All images should have their alt text checked before a document is finalised.
+Decorative images
+Where an image or visual element is for decorative purposes only, write ‘decorative’ in the Alt text field. Many screen readers will recognise this and skip reading out the non-descriptive text, making it a better user experience.
+Alternatively in Microsoft 365 you can tick the ‘Mark as decorative’ check box.
+For more information, visit the Alt text page on the Microsoft Support website.
+Charts, Smart objects, Diagrams
+Many smart objects, charts and graphs contain multiple elements that can be difficult to follow for people using a screen reader and should be flattened as a single image. A flattened image with descriptive Alt text ensures a clearer description. To flatten an image:
+Select the outer container of the image and right click.
+Select ‘Copy’.
+Right click on an area of the page where the image should be placed.
+Select the icon of an image which when hovering over it states, ‘paste as image’.
+This will insert a flattened image and the old interactive image can be removed.
+Alt text should then be added (as per above instructions) to describe what the image contains.
+Trouble shooting
+If a brief description cannot accurately describe the element, there are two ways around this:
+Describe the visual element within the content of the document. The Alt text can then state ‘Refer to body of document’ or similar.
+Describe the visual element but ‘float’ the image over the top, hiding the text.
+Note: Alt text should not contain more than 120 characters. If longer alt text is required, information should be added to the document text.
+For more information of how to write Alt Text, visit the Writing Alt Text page of the Microsoft Support website.
+How to test
+Run the Microsoft Word Accessibility checker to find missing Alt text. The Accessibility Checker is found on the file tab under ‘Check for issues.’
+Individually check images and non-text content. Generally, this is easily found by right clicking, selecting ‘properties’ and opening the alt text tab. Remember to make sure that the Alt text is descriptive and only the Description filed is used.
+More information
+Alt Text is listed in the Australian Government Style Manual and is further explained in section 1.1.1 Non-text Content of the Web Content Accessibility Guidelines
+Vision Australia have confirmed that decorative image alt text should be set to ‘decorative’ for Microsoft Word documents. See the decorative images section of this document for further information.
+Header rows in tables
+Requirement: Mandatory
+Description
+Tables can present complex information by allowing the user to scan headings and columns, to make associations between content. But tables without header rows can be difficult for screen readers to follow.
+Tables should only be used to present logical relationships among data (text, numbers, images, etc), never just for layout purposes.
+Column headings in tables should be set to repeat across pages, even if the table fits on a single page.
+How to
+Select the header row or multiple rows, and/or column headings.
+Navigate to the ‘Layout’ tab of the Table tools menu.
+Select ‘Repeat Header Rows’. The rows selected will be automatically repeated at the top of the table if it runs over more than one page.
+How to test
+There are two main ways to check:
+Select the header row in a table and navigate to the ‘Layout’ tab of the Table tools menu. Make sure ‘Repeat Header Rows’ is selected.
+Run the Microsoft Word Accessibility checker to find missing Header Rows. The Accessibility Checker is found on the file tab under ‘Check for issues.’
+Trouble shooting
+Merged cell tables
+Merging cells or having multiple header rows is possible, but not advisable. If it is a complex table with many header rows and merged cells, consider a new layout for the table. Other easily accessible layouts use alignment options, tabs, columns, shading or borders.
+Forms using tables
+Forms can sometimes be created using tables. In certain instances, header rows in forms are not required. If a table has two columns, the first being the question and the second being for the answer, a screen reader can determine the table without the header row.
+However due to the accessibility issues faced with Microsoft Word forms, it is advised all forms should be created as html or PDF interactive forms on online html forms.
+Please contact the Web Services team for assistance.
+More information
+Visit the Tables page of the Australian Government Style Manual for recommendations on the correct structure of tables.
+Text boxes within documents
+Requirement: Mandatory
+Description
+Text boxes can make a page look exciting but many screen readers skip text boxes altogether meaning your content is lost. There are other ways to display this information in a visually engaging way.
+How to
+Use the following options to highlight text accessibly, without the use of text boxes:
+Borders and shading: select the required text and use the borders and shading option in the ‘home’ tab.
+Text alignment: use the alignment options in the ‘home’ tab.
+Columns: use the columns option in the ‘layout’ tab.
+Tip: Do not use text boxes for titles or headings or display ISSN numbers vertically in a footer. Departmental Word templates list the ISSN and other information on the inside cover.
+How to test
+To locate text boxes and other graphics in the document, follow the steps below:
+On the Home tab, select the ‘Find’ option (or press the ctrl button and F button together). This will open the Navigation pane.
+Select the search icon or arrow next to the search icon in the search area. This will bring up a drop down list of options.
+Choose the graphics option. This will automatically highlight any graphics in the document, including text boxes. If a text box is found, you should remove it and copy the text within the body of the document.
+More information
+The Accessibility Oz website has instructions on how to insert information in an alternative way to text boxes. Visit their Text Boxes page for more information.
+Microsoft does provide screen readers with assistance on how to access text box information, but we can’t assume all users know how to do this. More information can be located on the Use a screen reader to select and read text boxes and images in Word of the Microsoft Support website.
+
+Styles to markup content
+Requirement: Mandatory
+Description
+Microsoft Word and Outlook have inbuilt ‘Styles’ (for example Heading 1, Heading 2) which, when applied to text, gives structure to a document, and helps screen readers contextualise the content. Documents which are not formatted using styles and heading levels may not contain enough structure to enable a non-sighted user to navigate through a document as quickly as a sighted user.
+How to
+The Styles panel is located on ‘Home’ tab and lists a range of different styles that can be used.
+
+Styles should be applied to content to help identify what it is. For example, you would use the ‘Heading 1’ style for your title, ‘Heading 2’ for the major headings, ‘Heading 3’ and below for additional sub headings and ‘Caption’ style for the picture captions.
+Navigate to the Styles panel on the home tab.
+Click on some text in document and choose the appropriate style that applies (noting that styles can be formatted before or after selection).
+Ensure styles are used in a way that gives levels to a document. Eg, ‘Heading 1’ is a top-level heading, ‘Heading 2’ is a level below that etc.
+‘Normal,’ the default Style for body text, is automatically applied when you start to type in a new document, unless you change the font or size of text. Normal is also what all other styles are based on.
+Other reasons styles are helpful include:
+To insert an automatic Table of Contents, Heading Styles must be used in a document for it to work.
+By using Styles, you can quickly see the document structure in the Navigation pane.
+Styles are retained when saving to other document formats. 
+The Departmental templates intranet page automatically includes accessible Styles using our departmental visual style guide.
+Trouble shooting
+If an existing style does not exist or a new custom style needs to be created, the new style must be based on an existing style that helps identify it.
+For example, if creating a new Heading 1 style that has numbers in front, ensure it is based on Heading 1, not normal. This ensures it identifies correctly when reading to a screen reader.
+How to test
+Click on text and ensure the correct style from the Styles panel is selected. It should have a grey box around the style if it is selected.
+More information
+For more information, visit:
+The Headings page of the Australian Government Style Manual
+the Apply styles or Customize or create new styles pages of the Microsoft Word support website.
+The guidance for html using similar techniques includes:
+Section 1.3.1 (Info and Relationships) of the Web Content Accessibility Guidelines advises how html content can be marked up to ensure content is accessible for those with visual disabilities. Specifically, sections:
+H42: Using h1-h6 to identify headings
+G115: Using semantic elements to markup structure
+Note
+The department of Education designed the department templates so that the ‘Title’ style is not used. This was because the title style identified by screen readers as a paragraph, not a heading. So all heading structures including the document title should start from ‘Heading 1’ and be semantically added.
+Using colour accessibility
+Requirement: Mandatory
+Description
+Some people have difficulty perceiving colour, whether it be through partial blindness, colour blindness, or age amongst other reasons. Don’t rely on colour alone to highlight or differentiate your text.
+How to
+Provide enough contrast between text and the background so that it can be read by people with moderately low vision or colour deficiencies (to check contrast, see below).
+In diagrams and graphs, don’t rely on colour alone - ensure statistical information is provided and consider using colour with patterns or textures to differentiate information.
+How to test
+The WebAim website has a Contrast checker tool which allows you to test if two colours in your document are high enough contrast to meet accessibility standards.
+In Microsoft Word, select the text or graphic and navigate to the colour formatting tools (On the Home tab, font colour is located under the ‘Font’ menu and background colour is located under the ‘Paragraph’ menu)
+Select the ‘More colours’ option.
+On the ‘Custom’ tab, the HEX value is presented at the bottom beginning with a hash (#).
+Enter the HEX value of both the background and foreground colours into the contract checker tool (noting white is #ffffff and black is #000000). 
+The contrast results will appear, presenting with a ratio and details of how the colours pass or fail.
+You can drag the slider in the foreground or background colour boxes to change the contrast of a particular colour to help achieve an accessible ratio.
+For assistance with this tool, please contact the Web Services team.
+More information
+The WCAG Guidelines provide guidance on contrast requirements and use of colour.
+The WCAG guidelines also provide a link to the Snook Colour Contrast checker to help with assessing colour contrast.
+The department also has approved branding and colours that can be used when creating new documents.
+More information is available on the Branding and Templates intranet page which also includes the Visual identity brand guidelines. These Guidelines provide colour combinations and advise which of the approved colours are and are not accessible together.
+Alt text on tables
+Requirement: Recommended
+Description
+Alt text on a table provides screen reader users the same summary information that sighted users get when quickly glancing at a table.
+How to
+Select the table by right clicking the top left corner.
+Select ‘Table properties’.
+Select the ‘Alt text’ tab. Add your descriptive text in the ‘Description’ field only.
+Tip: The ‘Title’ field should be left blank. Screen readers will skip this field on any documents which have been converted to pdf and your information will be lost.
+Tip: Do not leave the ‘Description’ field blank, as screen readers will read out the empty field, causing frustration and delay.
+How to test
+The inbuilt Microsoft Word Accessibility Checker will produce a warning if Alt text is not present on a table.
+More information
+For more information, visit the Set or change table properties page of the Microsoft Support website.
+Flatten Interactive objects (Graphs, drawings, flowcharts, smart art and other)
+Requirement: Mandatory
+Description
+Interactive objects such as graphs, charts etc can contain many individual elements that do not announce or make sense to a screen reader. The reading order of these interactive objects can also result in an unpleasant experience by not understanding what is being displayed in the document.
+All objects should be inserted as a non-interactive image with appropriate alternative text added.
+How to
+Create or insert the interactive object.
+Select the outer container of the object, right click, and select copy.
+Reinsert the object by right clicking on the page and from the paste options, select insert as image.
+Remove the old object.
+Right click the new image, select ‘properties’ and navigate to the alt text tab. Add alt text to the description field describing a summary of what is being displayed.
+How to test
+If the object is correctly converted to an image, you should not be able to click on the individual elements in the object. 
+The inbuilt Microsoft Word Accessibility Checker will produce a warning if Alt text is not present on an object.
+More information
+Flattening objects is recommended on the final version as once an object is converted to an image, it can no longer be edited. It is recommended that authors keep a copy of the original document and an accessible version to allow possible future edits to these elements.
+Note: If the object is a graph, a table equivalent should be provided below the image to present the data/information.
+Microsoft Word Forms
+Requirement: Recommended
+Description
+Online web forms are the most accessible type of form. There is more control to make them accessible and they don't require an alternate version to be supplied. The department has access to a survey tool known as Qualtrics which can be used for all types of forms which collect information to the department. 
+See the Create online surveys and forms intranet page for more information on Qualtrics.
+Online forms should be the first choice however it is understandable that document forms may be required.
+Interactive PDF forms are the second preference as enabling accessibility is easier and more effective. They have more tools than Microsoft Word to ensure forms are created accessibly. If you need an interactive PDF form created, contact your Communication account manager who can raise a Design Request to have this created for you (which is a free service to the department).
+Microsoft Word does have form-making capabilities but implementing accessibility can be tricky and cause forms to be inaccessible if not created correctly.
+The recommendation would be that if Microsoft Word forms are required, to build them using a simple table layout without using interactive controls such as text fields and check boxes. A secondary accessible format should also be provided where possible.
+How to
+Simple forms should be created using a two-column table.
+Column 1 has the question and column 2 is for the answer. There should be no merged cells or full-length cells.
+Steps
+Click on the Insert tab and select the table icon.
+Select the required rows and columns and insert the table.
+Hover the mouse over where two columns meet and drag the column to the required size.
+Add borders to required cells using the Design tab.
+Add a header row where possible.
+For further assistance, please contact the Web Services team
+Formatting
+Tables can be formatted to have the appearance of a form. The table can have borders on all sides, or borders can be applied to specific cells.
+For example, below are two simple tables with three rows and two columns. Example 1 has borders applied on all cells. Example 2 has borders only applied on the bottom of each cell in the second column.
+Example 1: Borders on all cells
+Example 2: Borders on the bottom of cells in column 2
+The same logic can be applied for other styles of tables for forms. Again, sticking to the simple table style of two columns.
+Example 3: Borders applied on the second column cells only. A sentence is added above the table for instruction.
+Type an 'X' in the box that applies:
+Tables which require an essay style response or similar can use a one cell table with borders applied.
+Example 4: Borders on single row table
+How many times a week do you go for a walk?
+Troubleshooting
+When a table is inserted, the Design tab controls the appearance of the table. To the left of the Design tab there are a list of check boxes that apply additional features to a table. Untick these to simplify the table.
+The Layout tab also has a Spacing feature which may add space above or below text. This can also be changed to 0 to allow text to sit at the bottom of a cell.
+More information
+This rule applies to simple tables only. Tables that have more complex features such as merged cells, multiple header rows, etc will need to be addressed on a case by case basis for best practice solutions.
+It is not recommended that Microsoft Word form tools be used as without the proper training as using these tools could make a form inaccessible.
+For further assistance, please contact the Web Services team
+Justified and centred text
+Requirement: Recommended
+Description
+Justified text is the spacing of text across a page or column that gives a block like appearance to the content.
+However, this form of text formatting can create major issues for some readers with specific eye conditions or cognitive or learning difficulties. Some examples include those who use text magnification or those who have dyslexia.
+Centred text is the centring of text on a page.
+Centred blocks of text may be difficult for those with reading disabilities or low vision to track sentences to the following line when it wraps.
+How to
+Click on the home menu.
+Underneath the paragraph section is where the text alignment options are displayed. Ensure the Justified text or centred text option is not selected. Use left or right aligned instead.
+More information
+Justified text will not come up in the Microsoft Word Accessibility check results. This accessibility issue needs to be identified by a human.
+Automatic Table of Contents (TOC)
+Requirement: Mandatory
+Description
+When inserting a Table of Contents (TOC) into a document, ensure it is an automated TOC and not manually typed in. This ensures the document links to the relevant section and matches the section heading it links too.
+How to
+Place the cursor in the document at the place where you would like the table of contents to sit.
+Select the ‘References’ tab and then ‘Table of Contents’.
+Choose how many heading levels you want to display – additional options are available through the options and modify button before inserting the TOC.
+Trouble shooting
+If a heading is not appearing in your TOC, this is because it has not had the heading formatted using a style from the styles bar. Select the heading, apply the correct style, and update the TOC.
+More information
+The Microsoft Support Insert a table of contents web page contains more information on how to add an automatic table of contents.
+The Accessibility Oz Headers, footers and table of contents web page also contain valuable information with additional information and instruction.
+For further assistance, please contact the Web Services team.
+Links must be descriptive
+Requirement: Mandatory
+Description
+Links should make sense out of context. Phrases such as ‘click here’ or ‘more’ etc are ambiguous when read out of context.
+Screen readers will announce the text and the link so if website addresses are typed out in a document as well as being linked too, is not very helpful for those readers.
+You should clearly identify the target of each link by linking text that tells the reader where they will be going when they select the link.
+How to
+Select text in a sentence that gives context to where the users will be taken. If the sentence doesn’t allow for this, it should be rewritten. Ensure not too much text is selected. Links should not be long.
+For example:
+Do not: 	For more information about the Department of Education, click here.
+Do not: 	For more information visit www.education.gov.au
+Do: 	For more information, visit the Department of Education website.
+Trouble shooting
+When opening a link, it is best to open it in the same window or tab where the user currently is. Opening a link in a new window causes some users issues such as:
+Screen reader users, screen magnifier users, and users with certain cognitive impairments can become disoriented when they are taken to a new window.
+The use of the back button no longer works, and the reader may struggle to get back to the page they were on previously.
+More information
+Screen reader users have limited ways to easily navigate and scan a page. One of the most common techniques is to extract a list of links and the text it links too. If the list is just a group of ‘Click here’ or ‘More’ fails to give the reader context of what the link is or where it will be taking them.
+For more information on the Australian Government Standard on hyperlinks, visit the:
+Links page section of the Australian Government Style Manual
+Link Purpose page of the WCAG Guidelines (rule 2.4.4)
+
+Plain English
+Requirement: Recommended
+Description
+Plain English is writing content in a simple and easy to read way. This ensures readers understand the information being presented, especially for those with lower reading comprehension.
+How to
+Avoid jargon so the user can understand the content the first time they read it.
+Use active voice — not passive.
+Use the shorter, plain English word, term, sentence and paragraph over the longer.
+Minimise punctuation. Use several short sentences instead of a long sentence broken up with punctuation.
+Aim for grade 7 reading level (or between 12 and 14 years old)
+More information
+To test your document reading level, there are several ways to do this:
+Open you document in Microsoft Online and use the built in Online Editor tools. Visit the Get your document's readability and level statistics page of the Microsoft Support website for further assistance.
+Utilise the departments access to the Microsoft Online readability statistics tool
+Use an online tool called Hemmingway where you can get instant readability statistics by pasting your content into the website.
+Images, charts or objects should be ‘In Line with Text’
+Requirement: Recommended
+Description
+When images, charts, or other objects are added to a document, the text wrapping should use ‘In Line with Text’. 
+If other wrapping options are used to float or position the image, screen reading software may ignore them altogether or read their Alt text in the wrong order.
+How to
+Select the image.
+On the Picture Tools format tab, select the Wrap text option.
+From the drop-down options, ensure In line with Text is chosen.
+
+Trouble shooting
+If an image/object needs to sit in a particular area of a page, use columns or alignment.
+More information
+The Microsoft support website has more information available on their Use a screen reader to select and read text boxes and images in Word page. Although it talks about how a screen reader can access images that use other types of wrapping, it does not advise if images are read in context with the content on the page.
+Additional information about images and charts can be found on the Images page of the Australian Government Style Manual.
+Document properties should be added
+Requirement: Recommended
+Description
+Document properties, also known as metadata, are details about a document that describe or identify it. This is not the content of the document, but the properties information found on the File tab.
+Document properties include details such as the title and author information. Documents can also be searched based on their properties and in most cases is the first thing search engines look for.
+This information is also the first information a screen reader will read out when opening a file.
+How to
+Click on the File tab.
+Enter a Title for the document (or replace any irrelevant information stored)
+Note: If author information is available such as a staff members name, you need to remove this via the ‘Check for Issues’ document inspector.
+Click on the File tab.
+Click on the Check for Issues button.
+Click on Inspect Document.
+Click on the Inspect button.
+Click on Remove all next to Document properties and personal information.
+This will remove ALL properties in the document so save the document and then go back and add the Title if this feature has been used.
+Trouble shooting
+As the Microsoft suite is linked to the corporate network, the author information can only select from the directory. This can be left blank, or an option selected. When converted to PDF, the author information should be updated to the Departments name.
+More information
+When documents are saved from Word to PDF, the document properties information can also be updated using Adobe Acrobat DC Pro or Kofax Power PDF. An accessibility checker can help to identify issues with the document once converted.
+Headers and footers kept to a minimum
+Requirement: Recommended
+Description
+Headers and footers are often used as a way of can hold information that gets repeated on many pages. But screen readers are not made aware of whether information is contained within a header of footer. As such, if the information can be placed outside of the header or footer, it is recommended. Only information that is of no importance should be added within those fields.
+How to
+Check the Australian Government crest, document title or any other information is not in the Header. Move them into the Body of the document.
+Page numbers or document title references within footers are ok as they are identified by screen readers elsewhere in the document.
+More information
+More information is available on the Headers, footers and table of contents page of the AccessibilityOz website.
+For assistance, please contact the Web Services team.
+
+Avoid using blank spaces or lines to create formatting or space
+Requirement: Mandatory
+Description
+Using Tab or Enter repeatedly to create additional space above or below content can be annoying for screen readers. It might give users with disabilities the impression that the document has ended. The white space is announced by some screen readers as the word blank, repeatedly announcing the word each time each blank line is identified.
+Instead, use document formatting. Rely on indentations, line spacing, and Styles to create the desired effect.
+How to
+Use the page/section break 
+Use a page or section break to force content to the next page.
+Ensure the curser is at the end of the content area.
+Under the Layout tab, select Breaks.
+Choose which break is required to force the content to the next page.
+Note: A page break pushes the information after that point onto the next page. A section break does the same as a page break but also allows you to use different margins, headers, footers etc. 
+Add space above or below a singular item
+To create extra space after lines without pressing enter, right click, and go to Paragraph.
+Under Spacing, adjust the before and after spacing options as desired to get the layout you want.
+Update a style
+Right click the selected style to modify in the Styles menu.
+Select Modify.
+On the bottom left-hand corner, select Format then Paragraph.
+In the spacing section, amend the Before or After sections to increase or decrease the space above or below that style.
+Trouble shooting
+Once spacing is applied to a paragraph, it will repeat that spacing for each enter/return for all additional paragraphs. Spacing can be adjusted manually using steps outlined above to amend spacing for each individual paragraph as required.
+More information
+Additional assistance including a video online spacing is available on the Change the line spacing in Word of the Microsoft Support website.
+PowerPoint not to be used as a desktop publishing tool
+Requirement: Mandatory
+Description
+PowerPoint is a presentation program. It offers users many ways to display information from simple presentations to complex multimedia presentations in front of an audience.
+However, some editors are using PowerPoint as a document designing tool. PowerPoint is not intended to be used in this way and results in documents that in most cases will not comply with online or print standards.
+How to
+If a document is not to be delivered as a presentation and needs to be designed in a specific way, contact the departments Design team. The Design team can create an accessible and visually appealing PDF document that meets the needs of the business area at no charge.
+Alternatively create the document in Microsoft Word, adhering to this Minimum Standards Guide.
+PowerPoint should be used only for the purpose of creating a slide show presentation that’s primary intent is to be presented to an audience in a room.
+More information
+The WebAim website gives a list of techniques and instructions on how to make a PowerPoint presentation accessible for when it is required to be published online.
+Visit the WebAim PowerPoint Accessibility page for more information.
+Microsoft Excel: Simple data tables
+Requirement: Mandatory
+Description
+Microsoft Excel is an easy way to present data to an audience. Many users add borders and shading to define the data, but this does not translate to those who use screen readers. Using formatting does not enable a screen reader to know where a table starts or ends.
+If a table is not optimised for accessibility people with a disability will find it difficult to comprehend the data.
+How to
+Highlight the cells you want to include in the table.
+On the Insert tab, click Table.
+Select the My table has headers check box.
+Select OK.
+More information
+This rule applies for simple tables only. Complex tables are unable to be made accessible. For assistance on how to improve complex tables, please contact the Web Services team.
+For more information on Microsoft Excel tables, please visit the Overview of Excel tables page of the Microsoft Support website.
+Microsoft Excel: Worksheet titles
+Requirement: Mandatory
+Description
+Ambiguous worksheet titles make navigation through a workbook difficult for everybody. Worksheet titles should briefly describe the content found on the worksheet.
+Any blank worksheets should be removed as a screen reader will identify these worksheets and not know that they are irrelevant.
+How to
+Right-click on the worksheet title located at the bottom of the document (e.g. "Sheet1").
+
+Select Rename.
+
+Enter a meaningful and accurate title.
+Remove empty worksheets by using the above steps but selecting the Delete option.
+How to test
+Locate the worksheet tabs at the bottom of the document and ensure all have appropriate titles and unused worksheets are removed.
+More information
+For more information on Microsoft Excel tables, please visit the Overview of Excel Tables page of the Microsoft Support website.
+Web Services
+The Web Services team is available to assist staff with providing advice on how to implement the standards outlined in this guide.
+Email: webservices@education.gov.au
+Phone: 02 6121 5710
+Glossary
+Helpful websites
+
+Date
+Comments
+05.11.2018
+Initial draft
+12.12.2018
+Revised. Contrast rule added
+17.12.2018
+Document updated. Accessibility checklist added. Several rules updated to ‘endorsed’.
+18.02.2018
+Added new rules for discussion at next meeting
+06.05.2019
+Updated document with rule outcomes from last meeting and proposed new rules
+15.05.2019
+Updated document to match html version of the minimum standards guide. Marked the latest proposed rule as pending more information.
+02.07.2019
+Forms, excel data tables, excel worksheet titles and flattened image rules now endorsed and added to list. Also added newly discussed rules surrounding plain English, excel layout for reading order purposes and not to include blank lines in excel documents unless necessary.
+16.08.2018
+Added new rule surrounding justified text.
+Updated guide to new department template
+03.09.2019
+Added new rules for TOC and hyperlink text
+10.09.2019
+Small style and text updates
+21.11.2019
+Updated guide to include newly approved rules. Updated the Microsoft Word accessibility checklist and added new proposed rules.
+05.02.2020
+Updated branding and email addresses to DESE
+11.11.2020
+Updated document to reflect DESE recommendations and Office 365
+31.05.2022
+Improved content, links and added helpful websites at the end
+05.07.2022
+Updated branding to joint branding with Education and DEWR
+28.11.2022
+Removed intranet links and created Web Services contact section
+01.02.2023
+Updated WCAG links to 2.1 and Web Services contact information
+06.03.2023
+Rebranded for Department of Education and ensured all guidance is up to date. Added a few missing guidance points to the accessibility checklist.
+02.04.2023
+Checked document links and added some intranet links
+16.04.2024
+Amended Heading styles to remove ‘title’ from being used
+22.05.2024
+Added centred text within justified text section
+Item
+Y/N
+Requirement
+Apply Styles to text (Heading 1, Heading 2, Normal etc). Use default styles before making new styles.
+
+Mandatory
+Apply Alt text to images. Ensure it provides a full description of what can be seen in the image.
+
+Mandatory
+Apply headings in tables. Set column headings in tables to repeat across pages, even if the table fits on a single page.
+
+Mandatory
+Don’t use text boxes within documents. Add borders to paragraphs of text.
+
+Mandatory
+Use the automatic table of contents function for large documents. Do not manually create a table of contents.
+
+Mandatory
+Graphs, drawings, flowcharts, smart art and other interactive objects must be converted to an image before being inserted into the document. Appropriate alt text must then be added to describe the contents of the image.
+
+Mandatory
+Meaningful images must be ‘In Line with text’. Do not float images or wrap text around them.
+
+Mandatory
+Decorative images (images that have a purely decorative function) must say ‘decorative’ in the Alt text Description field.
+
+Mandatory
+Describe complex images in the body text (or include a summary/caption table).
+
+Mandatory
+Never rely on colour alone to convey meaning. Combine colour with texture or pattern. Ensure high contrast colours are used.
+
+Mandatory
+Do not rely on information in headers, footers or watermarks. Always include this information in the body text first.
+
+Mandatory
+Linked text must describe where it is linking to. Don’t link to words like ‘click here’ etc.
+
+Mandatory
+PowerPoint should not be used as a desktop publishing tool. Use Microsoft Word instead.
+
+Mandatory
+Plain English text should be used when creating content
+
+Mandatory
+Document properties should be added on the File tab such as Title and Author.
+
+Recommended
+Apply alt text on tables. Ensure it gives a small overview of what the table contains.
+
+Recommended
+Do not link website address text, they should link to text with context.
+For example, 
+Visit education.gov.au should be written as:
+Visit the Department of Education website.
+For printed documents, the URL should be referenced as a footnote.
+Eg. Visit the Department of Education1 website.
+1. www.education.gov.au
+
+Recommended
+Ensure all lists have automatic numbers or bullets. Don’t manually type them.
+
+Recommended
+Don’t add extra carriage returns for white space. Use paragraph space before and space after, on the layout tab.
+
+Recommended
+Avoid merged cells in tables where possible. Create additional tables instead of merging cells or rewrite the table and ensure a header row is applied.
+ 
+Recommended
+Avoid justified or centred text. Use left or right alignment.
+
+Recommended
+Forms should be created online or as interactive PDFs. If created in Microsoft Word, ensure forms are created using simple tables with no interactive controls.
+
+Recommended
+First name
+
+Surname
+
+First name:
+
+Last name:
+
+Post code:
+
+I like cats
+
+I like dogs
+
+I like fish
+
+
+Term
+Description
+Styles
+A style is a collection of formatting instructions. You use Word styles to identify and format elements in a document to give it structure.
+URL
+Website link
+Screen Reader
+Programs used by visually impaired readers to read online information
+Website name
+Website URL
+Australian Government Style Manual
+www.stylemanual.gov.au 
+Microsoft Support website
+www.support.microsoft.com
+WebAim website
+www.webaim.org 
+Centre for Inclusive Design website
+www.centreforinclusivedesign.org.au/index.php/guidestools 
+Accessibility Oz
+www.accessibilityoz.com
+Hemmingway
+www.hemingwayapp.com

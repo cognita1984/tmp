@@ -1,0 +1,381 @@
+
+--- Page 1 ---
+
+71
+Annex 5.Indicative for 2025
+Please note that thisisanindicative timeline. Bidders arerequested toreview thetimeline andsubmit
+their own proposal for the timeline for Core 1that they find most suitable for the project
+implementation, taking into account the need for technical and content development risk
+assessments, involvement ofcountries and experts, cost efficiency and resource in
+general. Bidders areinparticular requested tointegrate activities inthetimeline related tothe
+development and testing ofnew delivery options (online delivery).
+The early Call forTender forPISA 2025, relative toother cycles, provides anopportunity to and
+update thePISA timeline oftasks. The rationale behind moving upsome tasks istogive more time forthe
+development ofnew instruments bythecontractor, national and experts and, inparticular, to
+facilitate additional time forcountries toreview thisnewly developed content, translate andadapt them,
+and prepare forimplementation. Bidders areasked toconsider this intention intheir submission ofan
+appropriately adjusted timeline, taking advantage oftheadditional time intheearly stages ofthecycle.
+Bidders areencouraged toexpand oramend theindicative timeline presented inthisAnnex. Inaddition,
+theinnovative domain 'Learning inaDigital World' under Core 4,requires acollaborative effort with the
+Core 1Contractor intheprovision ofatesting platform atanearly stage inthesurvey timeline; thisisakey
+consideration andchange forthe2025 cycle.
+Table 5.PISA 2025
+CORE 1 CORE 2 3 CORE 4
+April 2021 Provide detailed
+specifications onplatform
+toCore 4andprovide a
+training onauthoring toPresent first draft
+science
+toPGB
+Core 4.
+Define platform
+developments, in
+coordination with Core 4,
+thatarerequired for
+innovative domain
+(computer platform
+design), andcoordinate
+with OECD andCore 4on
+atimeline for
+implementing these
+developments.
+May 2021 Submit initial proposals for
+assessment design and
+computer platform design
+Submit management plan
+incollaboration with Core
+4with agreed upon
+timeline fordevelopment
+andintegration processes
+Propose andagree the
+timeline oftheFLA withPropose, in
+with
+Core 1,an
+integration and
+management plan
+detailing the
+integration ofthe
+LDW assessment
+into theworkflow
+andprocesses ofthe
+overall survey
+management and
+implementation
+
+--- Page 2 ---
+
+72—PISA 2025 Core 1
+CORE 1 CORE 2 CORE 3 CORE 4
+theOECD andtheexternal
+partner, inparticular the
+dates ofthefinal test
+design, item development
+anditemoperations ofPISA
+2025, including an
+agreed timeline for
+development and
+integration
+processes.
+June 2021 Submit consolidated
+timeline forPISA 2025
+(with contributions from all
+cores)
+Receive
+questionnaire framework
+OECDContribute to
+consolidated
+timelineContribute to
+consolidated
+timelineCollaborate with
+Core 1todevelop
+aninitial testdesign
+plan forField Trial,
+andsubmit tothe
+OECD Secretariat.
+Contribute to
+consolidated
+timeline
+July 2021 Integrate andtestoneunit
+developed byCore 4into
+platform.Contractor to
+deliver onefully
+functional testunit.
+Collaborate with
+Core 1to
+comprehensively
+testtheintegration
+ofthefirst fully
+functional testunit
+inthePISA
+platform.
+Aug 2021 Submit statement ofNPM
+roles andresponsibilities
+for countries
+with contributions
+Core 3
+Submit information on
+requirements forcountries
+toimplement PISA 2025 as
+a survey
+Submit second version of
+thePISA 2025 assessment
+design forreviewContribute to
+statement ofNPM
+roles and
+responsibilities
+Sep 2021 Administer first
+round ofcognitive
+labs inonecountry
+onthePISA
+platform
+Oct 2021 Assemble theLDW units
+forthefirst pilot ina
+form ontheDeliver testunits to
+Core 1for
+preparation oftest
+
+--- Page 3 ---
+
+I73
+CORE 1 CORE 2 CORE 3 CORE 4
+electronic platform, for
+administration byCore 1.forms inthe
+platform forthe
+round ofpilot
+studies.
+Nov 2021 Deliver data from first pilot Present second draft
+toCore 4foranalysis. science
+toPGB, including
+Support theadministration specifications for
+oftheLDW first pilot item development
+andillustrative
+Receive 2nddraftsample items
+questionnaire
+OECDAdminister thefirst
+pilot test.
+Dec 2021 Submit thefinal PISA 2025
+assessment design for
+review
+Jan 2022 Submit Field Trial NPM
+manual (with contributions
+from Core 3)Contribute toField
+Trial NPM manual
+Feb 2022 Submit PISA 2025
+Technical Standards (with
+contributions Core 3)Contribute toPISA
+2025 Technical
+Standards
+Mar 2022 Issue callforscience test
+item submission, issue item
+development and
+submission guidelines
+(including sample items)
+andprovide virtual training
+forparticipating countries
+2022
+May 2022 Submit batches ofscience
+testitems forearly country
+review
+Jun 2022 Submit batches ofscience
+testitems forearly country
+review
+Provide
+foritem submission for
+participating countriesConduct second
+round ofcognitive
+laboratories inthree
+countries.
+Jul2022 Assemble units ofthe
+LDW second pilot in
+functional testform onthe
+platform, for
+byCore 4
+andonecountry.Deliver testunits to
+Core for
+preparation oftest
+inthe
+platform forthe
+second round of
+pilot
+Aug 2022 Submit final PISA 2025
+assessment design and
+computer platform designAdminister second
+pilot intwo
+countries
+
+--- Page 4 ---
+
+74—PISA 2025 Core 1
+CORE 1 CORE 2 CORE 3 CORE 4
+Translatability assessment
+ofnew testand
+questionnaire items
+Support administration of
+theLDW second pilot
+Sep2022 Submit batches oftestand
+questionnaire items for
+country review
+Translatability assessment
+ofnew testand
+itemsProvide initial
+sampling forms and
+guidance for
+national centres
+Oct 2022 Submit batches oftestand
+questionnaire items for
+country review
+Translatability assessment
+ofnew testand
+questionnaire items
+Nov 2022 Submit batches oftestand
+questionnaire items for
+country review, including
+LDWDeliver pool of
+units toCore for
+country review and
+translatability
+assessment.
+Dec 2022 Submit batches oftestand
+questionnaire items for
+country review
+Feb 2023 Translation ofEnglish
+source versions oftests and
+questionnaires into French
+source versions
+Mar 2023 Submit final proposals for
+Field Trial tests and
+questionnaires
+Complete theintegration of
+allunits developed byCore
+4andtestthatdelivery and
+data collection work as
+expected, incoordination
+with Core 4.
+Submit translation
+andmanuals for
+nationalComplete unit
+authoring process
+andsubmit
+version oftheunits
+fortheField Trial to
+Core 1.
+
+--- Page 5 ---
+
+I75
+CORE 1 CORE 2 CORE 3 CORE 4
+Apr 2023 Release oftestand
+questionnaire items for
+translation aswell as
+translation verification
+forms andprotocols
+May 2023 Release oftestand
+questionnaire items for
+translation
+Jun 2023 Release Field Trial
+sampling forms and
+guidelines
+Jul2023
+Aug 2023
+Sep 2023 Release manuals forTest
+Administrators andSchool
+Coordinators*
+Oct 2023
+Nov 2023 Release international FT
+version oftheStudent
+testing platform
+Dec 2023 Dispatch national versions
+ofinstruments (Field Trial)
+Completion oftranslation
+verification forField Trial
+Submit Main Survey NPM
+manual (with contributions
+from Core 3)
+Jan 2024
+Field Trial Coder andData
+Manager Training
+Feb 2024
+Mar 2024
+Field Trial data collectionRelease Main
+Survey sampling
+forms and
+guidelines
+2024
+May 2024
+Jun 2024
+Jul2024
+Aug 2024
+Sep 2024
+Oct 2024 Propose Main Survey item
+selection fortests and
+questionnairesFinalise Field Trial
+Sampling dataRevise testdesign
+plan fortheMain
+Survey in
+collaboration with
+theCore 1
+contractor, and
+submit totheOECD
+Secretariat.
+
+--- Page 6 ---
+
+—PISA 2025 Core
+CORE 1 CORE 2 CORE 3 CORE 4
+Propose Main
+Survey item
+selection for
+innovative domain
+test
+Nov 2024 Final translation
+checks
+Release international MS
+version oftheStudent
+testing platform
+Dec 2024 Begin dispatch ofnational
+instruments forMain
+Survey
+Final translation
+checksSubmit final layout
+andformatted text
+ofscience
+following theField
+Trial
+Submit input on
+science
+development for
+Technical Report
+Jan 2025 Main Survey coder training
+Final translation
+verification checksImplement
+corrections needed
+intheunits selected
+fortheMain Survey
+andconduct further
+tests with theCore
+contractor in
+preparation ofthe
+Main
+administration in
+thePISA platform.
+Feb 2025 Final translation
+verification checks
+Mar 2025
+Main
+data
+collectionFinal
+translation
+verification
+checks
+Apr 2025 Final
+translation
+checks
+2025
+Jun 2025
+2025
+Aug 2025
+Sep2025
+Oct 2025 Deliver
+initial dataset
+fordata
+exploration
